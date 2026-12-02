@@ -1,0 +1,122 @@
+{
+  "status": "complete",
+  "environment": {
+    "colab_runtime_name": "runtimes/vda-dec02-gap-t4-resume4",
+    "gpu": "Tesla T4",
+    "gpu_total_mib": 14912.6875,
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "python": "3.13.16",
+    "numpy": "2.4.6",
+    "opencv": "4.14.0",
+    "xformers_installed": false
+  },
+  "videos": [
+    {
+      "sequence": "rgbd_bonn_kidnapping_box",
+      "frames": 20,
+      "verification": {
+        "status": "passed",
+        "equal_eval_frames": 20,
+        "equal_prefix_frames": 56,
+        "equal_commit_layer_fingerprints": 160,
+        "max_abs_inverse_depth_difference": 0.0
+      },
+      "cache_record_reduction_percent": 14.28571428571429,
+      "resident_byte_reduction_percent": 14.28571428571429,
+      "variants": {
+        "full_42": {
+          "steady_state_latency": {
+            "mean_ms": 82.34911920001196,
+            "p50_ms": 82.16261899997335,
+            "p95_ms": 84.62266199986743
+          },
+          "warmup_inclusive_latency": {
+            "mean_ms": 113.86737503949307,
+            "p50_ms": 83.33866449993366,
+            "p95_ms": 93.82470699989653
+          },
+          "transition_ms": 0.03646599998319289,
+          "peak_steady_state_allocated_mib": 963.89892578125,
+          "peak_warmup_inclusive_allocated_mib": 963.89892578125,
+          "resident_bytes_before_intervention": 373180416,
+          "resident_bytes_after_steady_commits_mean": 373180416.0,
+          "resident_bytes_after_steady_commits_min": 373180416,
+          "resident_bytes_after_steady_commits_max": 373180416
+        },
+        "compact_36": {
+          "steady_state_latency": {
+            "mean_ms": 77.22113120004224,
+            "p50_ms": 77.08927299995594,
+            "p95_ms": 79.04089475006231
+          },
+          "warmup_inclusive_latency": {
+            "mean_ms": 76.54511622368581,
+            "p50_ms": 76.77605450010105,
+            "p95_ms": 78.43558724994182
+          },
+          "transition_ms": 0.16422799990323256,
+          "peak_steady_state_allocated_mib": 910.73828125,
+          "peak_warmup_inclusive_allocated_mib": 957.78271484375,
+          "resident_bytes_before_intervention": 373180416,
+          "resident_bytes_after_steady_commits_mean": 319868928.0,
+          "resident_bytes_after_steady_commits_min": 319868928,
+          "resident_bytes_after_steady_commits_max": 319868928
+        }
+      }
+    },
+    {
+      "sequence": "rgbd_bonn_person_tracking",
+      "frames": 20,
+      "verification": {
+        "status": "passed",
+        "equal_eval_frames": 20,
+        "equal_prefix_frames": 113,
+        "equal_commit_layer_fingerprints": 160,
+        "max_abs_inverse_depth_difference": 0.0
+      },
+      "cache_record_reduction_percent": 14.28571428571429,
+      "resident_byte_reduction_percent": 14.28571428571429,
+      "variants": {
+        "full_42": {
+          "steady_state_latency": {
+            "mean_ms": 80.62899284994955,
+            "p50_ms": 80.5360340000334,
+            "p95_ms": 82.04162219991531
+          },
+          "warmup_inclusive_latency": {
+            "mean_ms": 80.63029757895801,
+            "p50_ms": 80.52734900002179,
+            "p95_ms": 83.35353440002109
+          },
+          "transition_ms": 0.02759999983936723,
+          "peak_steady_state_allocated_mib": 980.7392578125,
+          "peak_warmup_inclusive_allocated_mib": 980.7392578125,
+          "resident_bytes_before_intervention": 373180416,
+          "resident_bytes_after_steady_commits_mean": 373180416.0,
+          "resident_bytes_after_steady_commits_min": 373180416,
+          "resident_bytes_after_steady_commits_max": 373180416
+        },
+        "compact_36": {
+          "steady_state_latency": {
+            "mean_ms": 82.6456450000137,
+            "p50_ms": 82.35897250006019,
+            "p95_ms": 85.04537745018297
+          },
+          "warmup_inclusive_latency": {
+            "mean_ms": 82.22797710527117,
+            "p50_ms": 82.03536100018027,
+            "p95_ms": 85.68432960000791
+          },
+          "transition_ms": 0.13641500004268892,
+          "peak_steady_state_allocated_mib": 921.267578125,
+          "peak_warmup_inclusive_allocated_mib": 977.86376953125,
+          "resident_bytes_before_intervention": 373180416,
+          "resident_bytes_after_steady_commits_mean": 319868928.0,
+          "resident_bytes_after_steady_commits_min": 319868928,
+          "resident_bytes_after_steady_commits_max": 319868928
+        }
+      }
+    }
+  ]
+}

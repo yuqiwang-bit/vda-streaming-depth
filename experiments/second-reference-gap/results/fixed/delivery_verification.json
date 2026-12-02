@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "evidence": "SHA-256 verified Colab export",
+  "fixed_frames": 480,
+  "windows": [
+    {
+      "sequence": "rgbd_bonn_kidnapping_box",
+      "direct_frames": 240,
+      "strict_read_ids": "passed",
+      "single_encode_decode": "passed",
+      "exact_archive_and_same_card_parity": "passed",
+      "rescored_branches": 14,
+      "largest_colab_score_difference": 0
+    },
+    {
+      "sequence": "rgbd_bonn_person_tracking",
+      "direct_frames": 240,
+      "strict_read_ids": "passed",
+      "single_encode_decode": "passed",
+      "exact_archive_and_same_card_parity": "passed",
+      "rescored_branches": 14,
+      "largest_colab_score_difference": 0
+    }
+  ]
+}

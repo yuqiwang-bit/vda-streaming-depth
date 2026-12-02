@@ -1,0 +1,98 @@
+{
+  "experiment_id": "VDA-002",
+  "run_id": "run01",
+  "kind": "labeled_rgbd_evaluation",
+  "status": "complete",
+  "configuration": {
+    "study": "study_config.json",
+    "protocol": "common/protocol.json"
+  },
+  "model": {
+    "name": "Video Depth Anything Small",
+    "upstream_commit": "4f5ae23172ba60fd7bc11ef671cca678842c7072",
+    "checkpoint_sha256": "13379300b739e659f076a59d52e9801bd8d38c541a7e71f73bbca4dcfb013609",
+    "input_size": 518,
+    "precision": "CUDA autocast FP16"
+  },
+  "dataset": {
+    "name": "Bonn RGB-D Dynamic Dataset",
+    "development_windows": [
+      "rgbd_bonn_kidnapping_box",
+      "rgbd_bonn_person_tracking"
+    ],
+    "evaluation_frames_per_window": 20
+  },
+  "fixed_interval_scan": {
+    "status": "passed",
+    "evaluated_frames_across_fixed_intervals": 480,
+    "route": "stop_fixed_interval_expansion",
+    "passing_by_video": {
+      "rgbd_bonn_kidnapping_box": [],
+      "rgbd_bonn_person_tracking": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    "passing_both": [],
+    "ranked_fixed_comparator_k": 30,
+    "scope": "A constant second-reference interval per development window. The adaptive branch and held-out evaluation were not triggered."
+  },
+  "compact_cache": {
+    "interval": 35,
+    "gpu": "Tesla T4",
+    "capacity_before": 42,
+    "capacity_after": 36,
+    "equal_eval_frames": 40,
+    "equal_written_layer_fingerprints": 320,
+    "max_abs_inverse_depth_difference": 0.0,
+    "windows": [
+      {
+        "sequence": "rgbd_bonn_kidnapping_box",
+        "steady_state_resident_bytes_before": 373180416,
+        "steady_state_resident_bytes_after": 319868928,
+        "resident_byte_reduction_percent": 14.28571428571429,
+        "steady_state_peak_allocation_mib_before": 963.89892578125,
+        "steady_state_peak_allocation_mib_after": 910.73828125,
+        "steady_state_mean_latency_ms_before": 82.34911920001196,
+        "steady_state_mean_latency_ms_after": 77.22113120004224
+      },
+      {
+        "sequence": "rgbd_bonn_person_tracking",
+        "steady_state_resident_bytes_before": 373180416,
+        "steady_state_resident_bytes_after": 319868928,
+        "resident_byte_reduction_percent": 14.28571428571429,
+        "steady_state_peak_allocation_mib_before": 980.7392578125,
+        "steady_state_peak_allocation_mib_after": 921.267578125,
+        "steady_state_mean_latency_ms_before": 80.62899284994955,
+        "steady_state_mean_latency_ms_after": 82.6456450000137
+      }
+    ],
+    "scope": "Two 20-frame Bonn development windows on one T4. Steady-state latency changed in opposite directions across the two windows."
+  },
+  "scale_diagnosis": {
+    "status": "complete",
+    "scope": "A fixed scale and offset fitted to the first five intervention frames did not reduce inverse-depth residual MAE in the following 15 frames in either window."
+  },
+  "completed_on": "2026-12-02",
+  "reproduction": "README.md",
+  "evidence_sha256": {
+    "results/fixed/run_config.json": "5441d32c1f5c1e02efcffcdd0fb123f3c3dd1b76b61f2483a210eb01bbf258c9",
+    "results/fixed/gate.json": "246498eb5893523bae11e0720fce18cc35f59f2b4c790f7e41c02ddf24dd9dc9",
+    "results/fixed/summary.json": "7ea4488881c0a5a952c7f7c4d65419890f9ca69b1f6606c4cf9f894ea35b0af9",
+    "results/fixed/decision.json": "8d260800adcb58c463801c7824f14ec6d6ac96df01fa960d335569d35727a5e4",
+    "results/fixed/rgbd_bonn_kidnapping_box/verification.json": "64e76a78889529b5d504f9d3ed1399e153a698d941fc1a3ba33b0dfc68b914d3",
+    "results/fixed/rgbd_bonn_person_tracking/verification.json": "64e76a78889529b5d504f9d3ed1399e153a698d941fc1a3ba33b0dfc68b914d3",
+    "results/fixed/metrics.csv": "dc2b7ac514ecf1b22284f43fe4ae9421da168b7f6268cf58b7ff192fe8727bcd",
+    "results/fixed/delivery_verification.json": "b491e735e70861bc98847112eabf2bcbb97ce5a0b3130224550d31e74bff12ef",
+    "results/compact/run_config.json": "7eb75214959d37c8ad6d59c99c0753d75db6828062f8be56e5e10f61acabcedd",
+    "results/compact/summary.json": "1059c72ded9d69a21fb40b3cc6147478971df9c309e03576b44f59c2ba8d344f",
+    "results/compact/terminal.json": "65abd59015c17297f7946672043f4b05287f84e1276883c6f40b73555815e698",
+    "results/fixed/same_card_timing.json": "3e3a9b65fd03593712169e478cdcbc1597899534a98318ddb62068335e57f46f",
+    "results/fixed/absrel_by_interval.png": "0f361a535785e62064f3115a384333714f70bfd3d767c20dfed262203576b274",
+    "results/fixed/temporal_change_mae_m_by_interval.png": "c8a254c069a055a9fac3baba48202068c386a092e37da24ee10298d80d04b934"
+  }
+}

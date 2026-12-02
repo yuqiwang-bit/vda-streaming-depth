@@ -1,21 +1,18 @@
-# C 区域门控评测结果
+# C. Spatial gating benchmark results
 
-C 在两段 Bonn 开发窗口均未达到扩大验证门槛。`kidnapping_box` 两项误差接近官方基线，`person_tracking` 的深度变化 MAE 下降 0.047%，AbsRel 上升 2.267%。冻结阈值要求每段至少一项误差下降 2%，另一项上升不超过 2%。
+C missed the joint development threshold. Both errors remained close to the official baseline in `kidnapping_box`. In `person_tracking`, depth-change MAE fell by 0.047% and AbsRel rose by 2.267%. The frozen criterion requires at least a 2% decrease in one error and at most a 2% increase in the other on each window.
 
-同一行比较同一 Colab Tesla T4 上回放的官方基线和 C。每段包含 20 个评测帧，时延测量包括门控和完整解码，显存为 PyTorch 记录的峰值分配。
+Each row compares the official and C replays on the same Colab Tesla T4 over 20 frames. Latency includes gating and full decoding. Memory is PyTorch peak allocation.
 
-| Bonn 窗口 | AbsRel ↓ | 深度变化 MAE ↓（m） | 平均时延（ms） | P50（ms） | P95（ms） | 峰值（MiB） |
+| Bonn window | AbsRel ↓ | Depth-change MAE ↓ (m) | Mean latency (ms) | P50 (ms) | P95 (ms) | Peak allocation (MiB) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | kidnapping_box | 0.060236 → 0.060242 (+0.010%) | 0.056034 → 0.056052 (+0.031%) | 82.11 → 93.32 | 81.83 → 90.85 | 83.84 → 102.51 | 963.90 → 966.11 |
 | person_tracking | 0.086944 → 0.088915 (+2.267%) | 0.050282 → 0.050258 (−0.047%) | 83.24 → 83.44 | 82.66 → 83.04 | 84.83 → 87.55 | 980.74 → 981.79 |
 
-真实 Bonn 帧上的全一门控与原版深度及缓存的最大绝对差均为 0。非均匀校验在同一编码与缓存下令逆深度张量发生变化，最大绝对差为 0.155258。40 个评测帧的区域权重均有空间差异，两段分别下调 276 和 301 个网格项（每段候选 320 个）。实际参考 ID 与官方完全一致，每帧一次编码、一次解码，每次解码有 8 次原版 native attention 调用。
+On real Bonn frames, all-one weights reproduced the official depth and cache exactly. Nonuniform gating changed inverse depth by up to 0.155258 with the same encoding and cache. All 40 evaluated frames received spatially varying weights. The two clips downweighted 276 and 301 grid entries out of 320 each. C read the same reference IDs as the official baseline, with one encode and one decode per frame and eight upstream attention calls per decode.
 
-共同评测的校准前缀最大差为 0。逐帧审计从原始官方与 C 预测和对应 Bonn 真值重算两项指标，核对时延统计、参考索引和区域门控证据。
+The calibration prefix matched exactly. An independent audit recomputed both errors from saved predictions and Bonn ground truth and checked latency, reference indices, and gating records.
 
-运行按批准的 B 后 C 顺序执行。C 的工作目录为 `/content/vda-parallel-C`，只读引用 B 已核验的上游源码、权重和 Bonn 数据。运行时为 `runtimes/vda-dec01-bc-t4r`，进程 4503 退出码为 0，结束时 GPU 计算进程列表为空。两段时延各有 20 个样本，适用于此运行窗口。
+C ran after B on `runtimes/vda-dec01-bc-t4r` and reused B's verified assets. Process 4503 exited successfully. Latency covers only the two short development windows.
 
-- [完整结果](c-run/results/summary.json)
-- [独立逐帧审计和真实帧校验](c-run/audit_c.json)
-- [实际运行配置](c-run/method_config.json)
-- [原始深度导出清单](c_export_manifest.json)
+[Complete results](c-run/results/summary.json) · [Frame-by-frame audit and real-frame gate checks](c-run/audit_c.json) · [Run configuration](c-run/method_config.json) · [Raw depth manifest](c_export_manifest.json)

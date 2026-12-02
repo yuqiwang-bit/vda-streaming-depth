@@ -1,0 +1,61 @@
+{
+  "status": "passed",
+  "max_error_from_saved_npz_and_png": {
+    "official": {
+      "absrel": 0.0,
+      "temporal_change_mae_m": 0.0
+    },
+    "B": {
+      "absrel": 0.0,
+      "temporal_change_mae_m": 0.0
+    },
+    "k_30": {
+      "absrel": 0.0,
+      "temporal_change_mae_m": 0.0
+    },
+    "k_31": {
+      "absrel": 0.0,
+      "temporal_change_mae_m": 0.0
+    },
+    "k_32": {
+      "absrel": 0.0,
+      "temporal_change_mae_m": 0.0
+    },
+    "k_33": {
+      "absrel": 0.0,
+      "temporal_change_mae_m": 0.0
+    },
+    "k_34": {
+      "absrel": 0.0,
+      "temporal_change_mae_m": 0.0
+    },
+    "k_35": {
+      "absrel": 0.0,
+      "temporal_change_mae_m": 0.0
+    },
+    "k_36": {
+      "absrel": 0.0,
+      "temporal_change_mae_m": 0.0
+    },
+    "k_37": {
+      "absrel": 0.0,
+      "temporal_change_mae_m": 0.0
+    },
+    "k_38": {
+      "absrel": 0.0,
+      "temporal_change_mae_m": 0.0
+    },
+    "k_39": {
+      "absrel": 0.0,
+      "temporal_change_mae_m": 0.0
+    },
+    "k_40": {
+      "absrel": 0.0,
+      "temporal_change_mae_m": 0.0
+    },
+    "k_41": {
+      "absrel": 0.0,
+      "temporal_change_mae_m": 0.0
+    }
+  }
+}

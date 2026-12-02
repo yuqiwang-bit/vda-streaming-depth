@@ -1,0 +1,84 @@
+{
+  "route": "stop_fixed_interval_expansion",
+  "selected_fixed_k": 30,
+  "passing_by_video": {
+    "rgbd_bonn_kidnapping_box": [],
+    "rgbd_bonn_person_tracking": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ]
+  },
+  "passing_both": [],
+  "selection_scores": [
+    {
+      "k": 30,
+      "passing_windows": 1,
+      "worst_absrel_change_percent": -0.6543937196076155
+    },
+    {
+      "k": 31,
+      "passing_windows": 1,
+      "worst_absrel_change_percent": -0.5739927569435199
+    },
+    {
+      "k": 32,
+      "passing_windows": 1,
+      "worst_absrel_change_percent": -0.4967650757611408
+    },
+    {
+      "k": 33,
+      "passing_windows": 1,
+      "worst_absrel_change_percent": -0.4382249901966562
+    },
+    {
+      "k": 34,
+      "passing_windows": 1,
+      "worst_absrel_change_percent": -0.3181814897362689
+    },
+    {
+      "k": 35,
+      "passing_windows": 1,
+      "worst_absrel_change_percent": -0.22995816365699584
+    },
+    {
+      "k": 36,
+      "passing_windows": 0,
+      "worst_absrel_change_percent": -0.13156311538711218
+    },
+    {
+      "k": 37,
+      "passing_windows": 0,
+      "worst_absrel_change_percent": -0.03070846856626508
+    },
+    {
+      "k": 38,
+      "passing_windows": 0,
+      "worst_absrel_change_percent": 0.036695634520289566
+    },
+    {
+      "k": 39,
+      "passing_windows": 0,
+      "worst_absrel_change_percent": 0.05246253711628235
+    },
+    {
+      "k": 40,
+      "passing_windows": 0,
+      "worst_absrel_change_percent": 0.028587285169989762
+    },
+    {
+      "k": 41,
+      "passing_windows": 0,
+      "worst_absrel_change_percent": 0.0
+    }
+  ],
+  "tie_breaker": [
+    "most passing windows",
+    "smallest worst AbsRel relative change",
+    "closest to 35",
+    "smaller k"
+  ]
+}

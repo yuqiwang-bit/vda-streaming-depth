@@ -1,0 +1,140 @@
+{
+  "environment": {
+    "colab_runtime_name": "runtimes/vda-dec02-gap-t4-resume4",
+    "gpu": "Tesla T4",
+    "gpu_total_mib": 14912.6875,
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "python": "3.13.16",
+    "numpy": "2.4.6",
+    "opencv": "4.14.0",
+    "xformers_installed": false
+  },
+  "provenance": {
+    "upstream_commit": "4f5ae23172ba60fd7bc11ef671cca678842c7072",
+    "weight_sha256": "13379300b739e659f076a59d52e9801bd8d38c541a7e71f73bbca4dcfb013609"
+  },
+  "quality_outcome": {
+    "development_records_sha256": {
+      "run_config.json": "5441d32c1f5c1e02efcffcdd0fb123f3c3dd1b76b61f2483a210eb01bbf258c9",
+      "gate.json": "246498eb5893523bae11e0720fce18cc35f59f2b4c790f7e41c02ddf24dd9dc9",
+      "summary.json": "7ea4488881c0a5a952c7f7c4d65419890f9ca69b1f6606c4cf9f894ea35b0af9",
+      "decision.json": "8d260800adcb58c463801c7824f14ec6d6ac96df01fa960d335569d35727a5e4",
+      "rgbd_bonn_kidnapping_box/verification.json": "64e76a78889529b5d504f9d3ed1399e153a698d941fc1a3ba33b0dfc68b914d3",
+      "rgbd_bonn_person_tracking/verification.json": "64e76a78889529b5d504f9d3ed1399e153a698d941fc1a3ba33b0dfc68b914d3"
+    },
+    "development_route": "stop_fixed_interval_expansion",
+    "reason": "no_fixed_interval_passed_in_at_least_one_development_video"
+  },
+  "source_sha256": "c173adcc40a7bfaf8d8dd2399fabd8c7b1ad1f7e989f68963507e0301ddb0975",
+  "interval": 35,
+  "full_capacity": 42,
+  "compact_capacity": 36,
+  "protocol": {
+    "version": 1,
+    "upstream_commit": "4f5ae23172ba60fd7bc11ef671cca678842c7072",
+    "checkpoint_url": "https://huggingface.co/depth-anything/Video-Depth-Anything-Small/resolve/main/video_depth_anything_vits.pth",
+    "checkpoint_sha256": "13379300b739e659f076a59d52e9801bd8d38c541a7e71f73bbca4dcfb013609",
+    "input_size": 518,
+    "precision": "CUDA autocast FP16",
+    "rgb_depth_tolerance_ms": 20,
+    "calibration_frames": 30,
+    "evaluation_frames": 20,
+    "recent_frames": 29,
+    "cache_capacity": 42,
+    "descriptor_grid": 4,
+    "timing": "synchronized infer_video_depth_one for each of the 20 frames, including method features, scoring, gating, all decodes and CPU return; RGB decoding and reporting excluded",
+    "memory": "PyTorch max_memory_allocated MiB reset immediately before first evaluation forward; baseline and policy in separate replays",
+    "support_rule": {
+      "relative_error_drop_percent": 2,
+      "allowed_other_error_increase_percent": 2,
+      "apply_to_both_sequences": true
+    },
+    "sequences": [
+      {
+        "name": "rgbd_bonn_kidnapping_box",
+        "url": "https://www.ipb.uni-bonn.de/html/projects/rgbd_dynamic2019/rgbd_bonn_kidnapping_box.zip",
+        "sha256": "e38aa756291bf5e4a1a9941be60638d05d40f371f674c82b9ae4396e1a209ca5",
+        "stride": 3,
+        "event_index": 56,
+        "event_pair_index": 168,
+        "calibration_pairs": [
+          78,
+          165
+        ],
+        "evaluation_pairs": [
+          168,
+          225
+        ],
+        "b_proposals": {
+          "56": 21,
+          "57": 22,
+          "58": 23,
+          "59": 24,
+          "60": 25,
+          "61": 26,
+          "62": 27,
+          "63": 28,
+          "64": 29,
+          "65": 30,
+          "66": 31,
+          "67": 32,
+          "68": 33,
+          "69": 34,
+          "70": 35,
+          "71": 36,
+          "72": 37,
+          "73": 38,
+          "74": 39,
+          "75": 40
+        },
+        "previous_official": {
+          "absrel": 0.06023616316877284,
+          "temporal_change_mae_m": 0.056034230609579884
+        }
+      },
+      {
+        "name": "rgbd_bonn_person_tracking",
+        "url": "https://www.ipb.uni-bonn.de/html/projects/rgbd_dynamic2019/rgbd_bonn_person_tracking.zip",
+        "sha256": "a4810fd91ef2ea1d630b53fe0df5d76144c1b18d86ca91fb3a035debd0c9c5f5",
+        "stride": 3,
+        "event_index": 113,
+        "event_pair_index": 339,
+        "calibration_pairs": [
+          249,
+          336
+        ],
+        "evaluation_pairs": [
+          339,
+          396
+        ],
+        "b_proposals": {
+          "113": 78,
+          "114": 79,
+          "115": 80,
+          "116": 81,
+          "117": 82,
+          "118": 83,
+          "119": 84,
+          "120": 85,
+          "121": 86,
+          "122": 87,
+          "123": 88,
+          "124": 89,
+          "125": 90,
+          "126": 91,
+          "127": 92,
+          "128": 93,
+          "129": 94,
+          "130": 95,
+          "131": 96,
+          "132": 97
+        },
+        "previous_official": {
+          "absrel": 0.0869436118055111,
+          "temporal_change_mae_m": 0.05028172428400586
+        }
+      }
+    ]
+  }
+}

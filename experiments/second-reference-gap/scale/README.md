@@ -1,12 +1,12 @@
-# VDA B 的尺度与偏移诊断
+# Scale-and-shift diagnosis for Method B
 
-每段用干预后的第 1–5 帧拟合一次 `official ≈ scale × B + shift`。拟合使用全部预测像素，斜率须为正。后 15 帧始终使用这组参数。
+Fit `official ≈ scale × B + shift` separately for each clip on intervention frames 1–5. Use all predicted pixels and require a positive slope. Apply the same parameters to the following 15 frames.
 
-所有分支沿用归档 B 中由干预前 30 帧官方逆深度与真值拟合的共同标定。每帧计算 AbsRel 和深度变化 MAE，再对 15 帧等权平均。时序误差用相邻两帧真值都有效的像素。第一个评测帧的前驱是同一分支的第 5 帧，校正分支的前驱也用同一组参数。整段 20 帧的原始分支复算沿用共同干预前驱，用于核对归档指标。
+All branches reuse the original calibration from 30 pre-intervention official frames and ground truth. Compute AbsRel and depth-change MAE per frame and average equally over the 15 evaluation frames. For depth-change MAE, require valid ground truth in both frames. For the first evaluated transition, use frame five from the corresponding branch. Apply the same correction to that predecessor in the adjusted branch. Recompute the original 20-frame metrics with the common pre-intervention predecessor to verify the archive.
 
-## Colab 复跑
+## Reproduce on Colab
 
-在 Colab 解包源码到独立目录并令 `BASE` 指向该目录。令 `B_ZIP`、`BONN_DIR` 指向已校验的归档和两段 Bonn ZIP 所在目录。令 `RUNTIME_NAME` 指向当前 Colab 运行时资源名。
+Set `BASE` to this directory in Colab. Set `B_ZIP` to the verified prediction archive, `BONN_DIR` to the directory with the two Bonn ZIP files, and `RUNTIME_NAME` to the active Colab runtime.
 
 ~~~bash
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 \
@@ -20,6 +20,8 @@ python -u "$BASE/diagnose_scale.py" \
   --output "$BASE/run" > "$BASE/run.log" 2>&1
 ~~~
 
-`run` 输出 `summary.json`、`verification.json`、30 行 `per_frame.csv` 和两张图。空间残差为 B 或校正 B 减官方逆深度，单位沿用模型输出。四幅残差图共享对称色标，范围取图中绝对残差的 P99。汇总额外包含每视频 4 × 4 网格的有符号均值和绝对误差。给出的 `abs_gap_reduction_percent` 按两种 B 结果到官方指标的绝对差距计算。正值表示差距缩小，误差质量可由原始指标和有符号差距判断。
+The run writes `summary.json`, `verification.json`, a 30-row `per_frame.csv`, and two figures. The spatial residual is the B or adjusted B prediction minus the official inverse depth, in model output units. All four panels use a symmetric scale set by the 99th percentile of absolute residuals. The summary reports signed means and absolute errors on a 4×4 grid per clip. Positive `abs_gap_reduction_percent` indicates that the metric is closer to the official value. Use the original metric and signed difference to assess quality.
 
-官方对自身应恢复恒等映射，后 15 帧与前驱的最大预测差为零。已知仿射检验对官方预测先乘 1.35 再加 0.20，用前 5 帧恢复逆变换，校验剩余帧的预测和两项指标。校正后的残差可以同时包含像素位置差异和随时间改变的尺度或偏移。
+The official-to-official control should yield the identity and zero prediction difference on the final 15 frames and predecessor. The known-transform control first scales official predictions by 1.35 and adds 0.20. Recover the inverse transform on the first five frames and check the remaining predictions and both metrics. Residuals may include spatial differences and time-varying scale or shift.
+
+[Diagnosis results](RESULTS.md)

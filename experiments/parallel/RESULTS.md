@@ -1,42 +1,42 @@
-# 冻结 VDA-S 的三路改进实验
+# Three cache interventions in frozen VDA-S
 
-**A、B、C 均在 Colab Tesla T4 上完成并通过核验。三路都未达到两段同时改善的预定门槛。** 单段改善最明显的是 B，`person_tracking` 的 AbsRel 相对下降 2.45%，`kidnapping_box` 只下降 0.23%。
+A, B, and C completed and passed verification on Colab Tesla T4 GPUs. All three missed the joint quality threshold. B showed the largest single-window improvement, with AbsRel down 2.45% in `person_tracking` and 0.23% in `kidnapping_box`.
 
-## 共同评测协议
+## Shared evaluation protocol
 
-使用冻结的流式 VDA-S、固定 checkpoint 和上游提交 `4f5ae23172ba60fd7bc11ef671cca678842c7072`，按 518 输入尺寸与 CUDA 自动混合精度 FP16 回放官方和方法分支。两段 Bonn 视频各评估 20 帧。尺度和偏移由干预前 30 帧的官方逆深度与真值拟合一次，同一段内共用于所有分支。三路官方质量指标一致，干预前的配对预测最大差均为 0。[冻结协议](common/protocol.json)
+The official and method branches used frozen streaming VDA-S, the pinned upstream revision `4f5ae23172ba60fd7bc11ef671cca678842c7072`, input size 518, and CUDA autocast FP16. Each window contains 20 evaluation frames. Fit one inverse-depth scale and shift per sequence to the 30 pre-intervention official frames and ground truth, then share it across branches. All official metrics matched across methods and the maximum paired prefix prediction difference was zero. [Frozen protocol](common/protocol.json)
 
-A 使用原 T4。B、C 依用户批准，在替代 T4 上用独立进程顺序执行。12 月 1 日北京时间 23:49:48，B 的评测和核验全部退出，GPU 上已无计算进程。C 于 23:50:58 启动，读取 B 下载并校验过的素材。B 的结果文件回收与 C 的运行有时间重叠。延迟使用各路自己的同设备官方回放对照。
+A used its original T4. B and C ran sequentially in separate processes on a replacement T4. B's evaluation and verification finished on December 1 at 23:49:48 Beijing time. C started at 23:50:58 and reused B's verified assets. Collection of B's outputs overlapped C's run. Each method's latency is compared to its own same-device official replay.
 
-## 实测指标
+## Measured results
 
-箭头左侧为本路的官方基线，右侧为方法。括号是相对官方的变化率，误差下降为负。深度变化 MAE 衡量相邻帧的预测深度变化与真值变化之差，仅统计两帧真值均有效的像素。延迟包含特征处理、决策、解码和深度结果返回，并包含 CUDA 同步。显存为推理窗口中的 PyTorch 峰值分配。
+Each arrow goes from the official baseline to the method. Parentheses show relative changes, with negative values denoting lower error. Depth-change MAE compares adjacent-frame depth changes at pixels with valid ground truth in both frames. Latency includes feature processing, decisions, decoding, CUDA synchronization, and the depth return. Memory is peak PyTorch allocation within the evaluation window.
 
-| 方法 | Bonn 开发视频 | AbsRel ↓ | 深度变化 MAE（m）↓ | 平均延迟（ms） | P50 / P95 延迟（ms） | 峰值显存（MiB） |
+| Method | Bonn development window | AbsRel ↓ | Depth-change MAE ↓ (m) | Mean latency (ms) | P50 / P95 latency (ms) | Peak allocation (MiB) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| A · 空间覆盖选帧 | `kidnapping_box` | 0.060236 → 0.060215（−0.036%） | 0.056034 → 0.056079（+0.081%） | 86.13 → 84.96 | 87.59 → 83.56 / 92.61 → 88.46 | 963.90 → 1226.48 |
-| A · 空间覆盖选帧 | `person_tracking` | 0.086944 → 0.087012（+0.079%） | 0.050282 → 0.050252（−0.058%） | 88.88 → 91.77 | 89.26 → 91.89 / 96.78 → 94.14 | 980.74 → 1238.44 |
-| B · 同帧双解码 | `kidnapping_box` | 0.060236 → 0.060098（−0.230%） | 0.056034 → 0.056000（−0.061%） | 90.33 → 117.83 | 90.39 → 111.07 / 91.55 → 127.12 | 963.90 → 1232.04 |
-| B · 同帧双解码 | `person_tracking` | 0.086944 → 0.084816（−2.447%） | 0.050282 → 0.050060（−0.441%） | 91.01 → 120.79 | 91.18 → 120.91 / 95.19 → 124.04 | 980.74 → 1249.49 |
-| C · 区域注意力门控 | `kidnapping_box` | 0.060236 → 0.060242（+0.010%） | 0.056034 → 0.056052（+0.031%） | 82.11 → 93.32 | 81.83 → 90.85 / 83.84 → 102.51 | 963.90 → 966.11 |
-| C · 区域注意力门控 | `person_tracking` | 0.086944 → 0.088915（+2.267%） | 0.050282 → 0.050258（−0.047%） | 83.24 → 83.44 | 82.66 → 83.04 / 84.83 → 87.55 | 980.74 → 981.79 |
+| A · Spatial coverage | `kidnapping_box` | 0.060236 → 0.060215 (−0.036%) | 0.056034 → 0.056079 (+0.081%) | 86.13 → 84.96 | 87.59 → 83.56 / 92.61 → 88.46 | 963.90 → 1226.48 |
+| A · Spatial coverage | `person_tracking` | 0.086944 → 0.087012 (+0.079%) | 0.050282 → 0.050252 (−0.058%) | 88.88 → 91.77 | 89.26 → 91.89 / 96.78 → 94.14 | 980.74 → 1238.44 |
+| B · Two decodes per frame | `kidnapping_box` | 0.060236 → 0.060098 (−0.230%) | 0.056034 → 0.056000 (−0.061%) | 90.33 → 117.83 | 90.39 → 111.07 / 91.55 → 127.12 | 963.90 → 1232.04 |
+| B · Two decodes per frame | `person_tracking` | 0.086944 → 0.084816 (−2.447%) | 0.050282 → 0.050060 (−0.441%) | 91.01 → 120.79 | 91.18 → 120.91 / 95.19 → 124.04 | 980.74 → 1249.49 |
+| C · Spatial attention gating | `kidnapping_box` | 0.060236 → 0.060242 (+0.010%) | 0.056034 → 0.056052 (+0.031%) | 82.11 → 93.32 | 81.83 → 90.85 / 83.84 → 102.51 | 963.90 → 966.11 |
+| C · Spatial attention gating | `person_tracking` | 0.086944 → 0.088915 (+2.267%) | 0.050282 → 0.050258 (−0.047%) | 83.24 → 83.44 | 82.66 → 83.04 / 84.83 → 87.55 | 980.74 → 981.79 |
 
-## 扩大验证判定
+## Decision
 
-预定门槛要求每段视频至少一个误差指标相对降低 2%，另一项至多恶化 2%，两段均需满足。
+Each clip had to reduce at least one error by 2% and increase the other by at most 2%.
 
-- **A 空间覆盖选帧**在两段分别换了 8/20 和 2/20 个第二参考。两项误差的相对变化均小于 0.1%。当前缓存拼接实现的显存峰值增加约 26%–27%。
-- **B 同帧双解码**实际接受了 40/40 个预先固定的 `t−35` 候选，平均延迟增加约 30%–33%。`person_tracking` 达到单段门槛，`kidnapping_box` 的两项改善都不足 2%。本轮实测呈现的是固定候选全被采用时的效果，真实视频中的门控拒绝能力仍缺证据。
-- **C 区域注意力门控**保留官方第二参考，每段都在 20/20 帧应用了空间变化权重。两段分别有 276 和 301 个网格单元被降权。真实帧的全一门控与官方深度及缓存完全一致，非均匀门控改变了输出。实际测得 `person_tracking` AbsRel 上升 2.27%，深度变化 MAE 下降 0.05%。
+- A replaced 8/20 and 2/20 second references. Both error changes stayed below 0.1% in magnitude. Peak allocation rose by about 26–27%.
+- B accepted all 40 predetermined `t−35` proposals. Mean latency rose about 30–33%. Only `person_tracking` passed the single-window gate. Rejection on real video remains untested.
+- C used the official reference IDs and applied a spatially varying bias on all 40 frames. It downweighted 276 and 301 grid entries. On real frames, all-one gating matched official predictions and cache values exactly. Nonuniform gating changed the output. In `person_tracking`, AbsRel increased by 2.27% and depth-change MAE fell by 0.05%.
 
-现有两个开发窗口支持记录 B 的单段改善。按预定门槛，三种当前配置均暂不进入完整对照。结果对应这里固定的两段窗口、候选和门控设置。
+These conclusions apply to the frozen settings and two selected development windows. The subsequent fixed-interval study tested B's fixed proposal with one decode per frame. [Follow-up results](../second-reference-gap/RESULTS.md)
 
-## 复跑与核验
+## Reproduction and verification
 
-| 路线 | 结果与配置 | 核验与日志 |
+| Method | Results and configuration | Verification |
 | --- | --- | --- |
-| A | [汇总](A/results/summary.json) · [复跑说明](A/README.md) · [实际配置](A/code/method_config.json) | [核验](A/verification.json) |
-| B | [汇总](B/results/summary.json) · [复跑入口](B/launch_b.py) · [实际配置](B/method_config.json) | [复算](B/results/verification.json) |
-| C | [汇总](C/c-run/results/summary.json) · [复跑入口](C/run_c_pipeline.py) · [实际配置](C/c-run/method_config.json) | [复算与门控核验](C/c-run/audit_c.json) |
+| A | [Summary](A/results/summary.json) · [Reproduction](A/README.md) · [Run configuration](A/code/method_config.json) | [Checks](A/verification.json) |
+| B | [Summary](B/results/summary.json) · [Launcher](B/launch_b.py) · [Run configuration](B/method_config.json) | [Independent recalculation](B/results/verification.json) |
+| C | [Summary](C/c-run/results/summary.json) · [Launcher](C/run_c_pipeline.py) · [Run configuration](C/c-run/method_config.json) | [Recalculation and gating checks](C/c-run/audit_c.json) |
 
-B 的原始预测可从仓库的 [复现附件](https://github.com/yuqiwang-bit/vda-streaming-depth/releases/tag/reproduction-assets-2026-12-02) 下载。[归档校验](B/raw_predictions_manifest.json)
+[Method B raw prediction archive](https://github.com/yuqiwang-bit/vda-streaming-depth/releases/tag/reproduction-assets-2026-12-02) · [Archive manifest](B/raw_predictions_manifest.json)

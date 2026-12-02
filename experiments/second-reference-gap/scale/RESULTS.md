@@ -1,29 +1,29 @@
-# B 归档预测的固定尺度与偏移诊断
+# Fixed scale and shift in archived Method B predictions
 
-用干预后前 5 帧拟合的同一组尺度与偏移，未能缩小两段视频后 15 帧的逆深度残差。人物跟踪的 AbsRel 优势在校正后仍保留，且相对官方的下降幅度从 4.13% 变为 4.58%。这一窗口的优势无法由这组固定仿射映射解释。
+A scale and shift fitted on the first five intervention frames increased the inverse-depth residual MAE over the next 15 frames in both clips. In `person_tracking` the AbsRel improvement against the official branch persisted after correction, changing from 4.13% to 4.58%. The fitted affine mapping does not explain that window's gain.
 
-## 后 15 帧的深度误差
+## Depth errors over the last 15 frames
 
-| 视频 | 指标 | 官方 | B | 校正 B | B 相对官方 | 校正 B 相对官方 |
+| Sequence | Metric | Official | B | Adjusted B | B vs. official | Adjusted B vs. official |
 |---|---|---:|---:|---:|---:|---:|
 | `kidnapping_box` | AbsRel | 0.059823 | 0.059680 | 0.059760 | −0.240% | −0.105% |
-| `kidnapping_box` | 深度变化 MAE（m） | 0.048982 | 0.049071 | 0.049082 | +0.181% | +0.204% |
+| `kidnapping_box` | Depth-change MAE (m) | 0.048982 | 0.049071 | 0.049082 | +0.181% | +0.204% |
 | `person_tracking` | AbsRel | 0.071358 | 0.068411 | 0.068090 | −4.130% | −4.579% |
-| `person_tracking` | 深度变化 MAE（m） | 0.044500 | 0.044166 | 0.044188 | −0.749% | −0.700% |
+| `person_tracking` | Depth-change MAE (m) | 0.044500 | 0.044166 | 0.044188 | −0.749% | −0.700% |
 
-对每段分别拟合 `official ≈ scale × B + shift`，拟合只使用两套逆深度预测。三列使用同一组干预前 30 帧官方到米制深度的归档标定。表中首个时序步使用第 5 帧作为各分支的前驱，校正分支前驱也使用同一映射。每帧使用相邻真值共同有效像素计算深度变化 MAE，窗口对后 15 帧等权平均。[逐帧指标](results-2026-12-02/per_frame.csv) · [指标差图](results-2026-12-02/heldout_metrics.png)
+Each fit uses only the two inverse-depth prediction arrays for that clip. All branches share the archived metric-depth calibration from the 30 pre-intervention official frames. The first temporal comparison uses frame five as the predecessor, with the same correction applied in adjusted B. Depth-change MAE uses pixels with valid ground truth in both adjacent frames and weights the 15 evaluated frames equally. [Per-frame metrics](results-2026-12-02/per_frame.csv) · [Metric differences](results-2026-12-02/heldout_metrics.png)
 
-## 逆深度残差
+## Inverse-depth residuals
 
-| 视频 | 拟合尺度 | 拟合偏移 | 训练 5 帧 RMSE，B → 校正 B | 留出 15 帧 MAE，B → 校正 B | 留出 15 帧 RMSE，B → 校正 B |
+| Sequence | Fitted scale | Fitted shift | RMSE, first 5 frames, B → adjusted B | MAE, last 15 frames, B → adjusted B | RMSE, last 15 frames, B → adjusted B |
 |---|---:|---:|---:|---:|---:|
 | `kidnapping_box` | 0.99904815 | +0.00371453 | 0.007616 → 0.007530 | 0.004384 → 0.004465 | 0.005737 → 0.005972 |
 | `person_tracking` | 1.00130296 | −0.00398553 | 0.016162 → 0.015795 | 0.034715 → 0.036765 | 0.038859 → 0.041308 |
 
-残差以官方逆深度为参照，采用模型输出单位。空间图使用两段留出窗口中央的采样帧 68 和 125，四幅残差图共用一个色标。人物跟踪校正后的逐帧残差均值在时间上的标准差为 0.02820，帧内空间残差标准差的平均为 0.00834。剩余差异可能同时包含空间差异与随时间变化的尺度或偏移。[空间残差图](results-2026-12-02/spatial_residuals.png) · [空间网格统计](results-2026-12-02/summary.json)
+Residuals are measured against official inverse depth in model output units. The spatial plots use sample indices 68 and 125, with a common color scale across all four panels. For adjusted B in `person_tracking`, the standard deviation of per-frame residual means over time is 0.02820, and the mean within-frame spatial standard deviation is 0.00834. The residuals may contain spatial structure and time-varying scale or shift. [Spatial residuals](results-2026-12-02/spatial_residuals.png) · [Spatial grid statistics](results-2026-12-02/summary.json)
 
-## 校验与复跑
+## Verification
 
-两段完整 20 帧的官方和 B 指标均与归档逐帧一致，最大差为 0。官方对自身恢复 `(scale, shift) = (1, 0)`，逆深度及两项指标的最大差均为 0。已知变换对两段均恢复，留出帧及前驱的逆深度重建最大差为 \(1.78 \times 10^{-14}\)。
+Recomputing the original official and B metrics across both 20-frame windows reproduced every saved value. The identity control recovered scale 1 and shift 0, with zero change in inverse depth or either metric. The known affine control recovered the transform in both clips, with maximum reconstruction error of about `1.78 × 10⁻¹⁴` over the final frames and their predecessor.
 
-拟合、指标、控制检查和出图都在 Colab CPU 完成。进程 PID 8245 于 2026-12-01 17:28:23 UTC 以退出码 0 结束。[校验明细](results-2026-12-02/verification.json) · [复跑说明](README.md)
+Fitting, metric computation, controls, and plotting ran on Colab CPU. Process 8245 exited successfully on December 1, 2026, at 17:28:23 UTC. [Detailed checks](results-2026-12-02/verification.json) · [Reproduction](README.md)

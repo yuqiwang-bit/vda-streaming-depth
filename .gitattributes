@@ -2,3 +2,4 @@
 *.json -text
 *.py -text
 *.sh text eol=lf
+experiments/second-reference-gap/results/fixed/metrics.csv -text

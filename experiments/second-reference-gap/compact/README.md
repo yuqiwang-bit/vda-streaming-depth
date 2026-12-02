@@ -1,6 +1,6 @@
-# 固定 k=35 的紧凑缓存对照
+# Compact cache at fixed k=35
 
-本入口用于质量方案走完并未达到保留条件后的可选实验。它读取已通过等价核对和预测重算的开发结果，根据开发路线核对需要的后续证据。若开发集要求先测试运动规则，提供 `--motion-dev-evidence`。若策略进入留出验证，提供该次完成的 `--heldout-run`。入口在打开开发视频前确认质量结果允许启动紧凑对照。
+This optional evaluation follows the development quality decision. It reads the verified development output and checks whether the route permits a compact-cache comparison. Supply `--motion-dev-evidence` for a path that required a motion experiment or `--heldout-run` when the selected method advanced to held-out evaluation. The completed study stopped at the development stage. [Decision and results](../RESULTS.md)
 
 ```bash
 python -u run_compact_35.py \
@@ -10,11 +10,10 @@ python -u run_compact_35.py \
   --output /content/vda-compact/run
 ```
 
-关于后续证据，`--heldout-run` 指向包含 `lock.json`、`summary.json` 和两个已核验评测子目录的原运行。`--motion-dev-evidence` 使用留出入口所定义的运动开发证据格式。
+A `--heldout-run` directory must include `lock.json`, `summary.json`, and the two completed video subdirectories. Motion evidence follows the [held-out runner's format](../heldout/HELDOUT.md).
 
-两段沿用开发集选择的帧和原官方前缀。两条分支在干预后均采用固定 t−35 和同一单解码拼接函数。完整分支持续保留 42 条。紧凑分支在干预开始时保留首帧和最近 35 帧，之后每帧写回并淘汰最旧非首帧。
+Both branches use the same development frames, the same official prefix, and the same single-decode concatenation with `t−35`. The full cache retains 42 records. At intervention, the compact cache keeps the first frame plus the 35 most recent frames. After each commit it drops the oldest non-first frame.
 
-每个窗口分别执行两条低干扰计时回放和两条等价审核回放。审核保存两分支逆深度，逐帧核对采样帧、输入配对、读取 ID、编解码次数，以及所有新写回缓存张量的原始字节 SHA-256、形状和 dtype。性能记录按 GPU 设备和存储地址对常驻缓存的底层分配去重。它分别给出稳态和从首帧预热到窗口结束的 PyTorch 峰值分配，以及同步端到端平均、P50、P95。裁剪边界的时间计入整段统计并单独记录。模型加载和素材解码在计时前完成。
+Run two timing replays and two verification replays per window. Verification saves raw inverse depth and checks sample indices, paired inputs, read IDs, encode and decode counts, and the SHA-256, shape, and dtype of every newly written cache tensor. Storage is deduplicated by GPU device and storage address. Report steady-state and warmup-inclusive peak PyTorch allocation with synchronized end-to-end mean, P50, and P95 latency. The intervention clipping time is included and reported separately. Load the model and decode the source videos before timing.
 
-`summary.json` 汇总两段的等价检查、驻留记忆量和运行开销。每段目录保存独立的性能记录、逐层审核结果和两份原始逆深度。全部执行和核验在 Colab 完成。
-
+`summary.json` gives the verification, resident cache bytes, and performance results for both windows. Each window has a separate timing record, a layer audit, and raw predictions for both cache capacities. [Published summary](../results/compact/summary.json)

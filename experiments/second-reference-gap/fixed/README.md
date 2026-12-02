@@ -1,6 +1,6 @@
-# 冻结 VDA-S 固定间隔评测
+# Fixed-interval evaluation in frozen VDA-S
 
-在 Colab CUDA 上运行。将源码包解到独立目录。共同资产目录包含已校验的 `upstream/`、VDA-S 权重和 `data/rgbd_bonn_kidnapping_box.zip`、`data/rgbd_bonn_person_tracking.zip`。用上一轮 B 结果目录里的两份 `*_raw.npz` 或原始预测归档作为比对输入。
+Run this from the `fixed` directory on a Colab CUDA runtime. The shared asset directory must contain a verified upstream checkout, the VDA-S checkpoint, and the `rgbd_bonn_kidnapping_box.zip` and `rgbd_bonn_person_tracking.zip` archives under `data/`. Use the original Method B prediction ZIP or its two `*_raw.npz` files.
 
 ```bash
 python -u run_fixed_dev.py \
@@ -10,23 +10,24 @@ python -u run_fixed_dev.py \
   --output /content/vda-fixed-dev/run
 ```
 
-用 `--archive-b-root /content/previous-B/results` 可直接读取已保存的 NPZ。B 的冻结配置、官方和 B 的逐帧参考记录、预测文件散列都随源码包提供。评测脚本检查归档、数据和冻结上游的散列。输出目录必须新建。
+Pass `--archive-b-root /content/previous-B/results` to use the extracted NPZ files. The repository includes B's frozen configuration, per-frame official and B reference records, and prediction hashes. The runner checks the archive, data, and pinned upstream source. Choose a fresh output directory.
 
-## 等价核对
+## Equivalence gate
 
-两段分别在同一块 GPU 上回放官方两次、原 B 两次、固定 41 和固定 35 各一次。原 B 的提案读取保留在原 B 的回放路径。固定分支从实际缓存选取首帧、当前采样索引减 k、最近 29 帧，并用一次按层拼接和一次解码得到写回状态。分支各自完整重跑共同官方前缀，从而保留相同初始状态，也避免显存测量包含额外保存的 GPU 快照。固定路径沿用冻结版本的输入变换、插值和写回规则。[上游流式实现](https://github.com/DepthAnything/Video-Depth-Anything/blob/4f5ae23172ba60fd7bc11ef671cca678842c7072/video_depth_anything/video_depth_stream.py)
+Replay the official branch twice, the original B branch twice, and fixed 41 and fixed 35 once each on the same GPU. The archived proposal table is used during B's replay. The fixed branch reads the first frame, sample index `t−k`, and the 29 most recent frames from its live cache. It concatenates entries by layer and decodes once to obtain the next state. Each branch replays the entire official prefix to start from the same state and to keep saved GPU snapshots outside the memory measurement. The input transforms, interpolation, and cache updates follow the pinned implementation. [Upstream streaming source](https://github.com/DepthAnything/Video-Depth-Anything/blob/4f5ae23172ba60fd7bc11ef671cca678842c7072/video_depth_anything/video_depth_stream.py)
 
-`gate.json` 给出同卡原始方法的两次逐帧最大差、固定和两次原始回放的差值、与旧归档的差值以及参考 ID 是否一致。同卡重复的最大差为零时，固定路径也必须逐帧完全一致。跨实例的归档比对以两次同卡原始回放各自与归档的差为逐帧上界。任何一项未过，评测停在等价核对。
+`gate.json` records framewise differences between the repeated official or B runs, between each fixed branch and its corresponding native replays, and against the saved predictions. It also checks the reference IDs. If same-device repetition is exact, the fixed branch must match exactly. For cross-instance archive checks, bound the permitted framewise error by the larger difference between a native replay and the archive. Both comparisons must pass before the sweep starts.
 
-## 结果文件
+## Outputs
 
-- `metrics.csv` 与 `summary.json` 保存每段官方、B 和 12 个固定间隔的两项误差与资源开销。
-- `same_card_timing.json` 保存官方、B、固定 35 与开发集选出的固定策略的平均、P50、P95 延迟和 PyTorch 峰值分配。
-- `decision.json` 保存各段达标 k、四级排序结果及下一路线。
-- 两张 `*_by_interval.png` 显示误差相对官方的变化。
-- 每段子目录保存官方标定的上一帧预测、长续跑的逐帧记录、原始逆深度和从保存预测与 PNG 真值重算的核验。时序误差含干预边界。
+- `metrics.csv` and `summary.json` contain both errors and resource measurements for the official branch, B, and all 12 fixed intervals.
+- `same_card_timing.json` records mean, P50, and P95 latency and peak PyTorch allocation for the official branch, B, fixed 35, and the top-ranked fixed control.
+- `decision.json` records which intervals passed each window, the ranking, and the development route.
+- The two `*_by_interval.png` plots show relative changes against the official replay.
+- Each video directory contains the shared pre-intervention prediction, frame records, raw inverse-depth predictions, and a verification report from predictions and ground-truth PNGs. The temporal metric includes the intervention boundary.
 
-## 留出复用
+## Reuse for held-out evaluation
 
-新评测入口可调用 `fixed_stream.load_holdout_window(data_dir, name, expected_sha256, protocol)`，只接受两个冻结的留出名称。每 3 对帧取 1，采样帧 60 开始，评 120 帧或到片末。用 `replay_stream` 运行各分支，用 `fit_official_prefix` 拟合当前视频的官方共同标定，再把 `official.prefix[-1]` 与同一组系数传给 `evaluate`。直接分支可接收一个固定整数间隔，或接收只读取当前 RGB 和自身状态的 `select_interval(index, rgb)`。开发集入口只打开冻结协议的两段开发数据。
+`fixed_stream.load_holdout_window(data_dir, name, expected_sha256, protocol)` reads the two predeclared holdout sequences. It uses every third paired frame and evaluates from sample 60 for up to 120 frames. Replay each branch with `replay_stream`, fit the shared calibration with `fit_official_prefix`, and pass `official.prefix[-1]` and the shared coefficients to `evaluate`. The direct path accepts either an integer interval or a causal `select_interval(index, rgb)` policy. The development entry point reads the two frozen development clips.
 
+[Completed sweep and verification](../RESULTS.md)
