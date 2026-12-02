@@ -17,5 +17,6 @@ checkpoints/
 upstream/
 prior/
 runs/
+/outputs/
 .DS_Store
 Thumbs.db
