@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "prediction_archive": {
+    "bytes": 82890013,
+    "sha256": "ca5fcb193315a67470bec6307cc5760d42a334c2ccef6bc68d4c2b682ea5bb09",
+    "entries": {
+      "rgbd_bonn_kidnapping_box": 41427290,
+      "rgbd_bonn_person_tracking": 41462387
+    }
+  },
+  "protocol_sha256": "44177ba83d8571f2e48cd23c4a7323c81f38ca398afe7e5ebe3118fc25d3625c",
+  "b_results_sha256": {
+    "summary.json": "6feb2d53f37a5c8f2f25f56f551fc66a681779ee6f101f03514dd71f3d7dca0b",
+    "rgbd_bonn_kidnapping_box_frames.json": "bf3f03af29cb7998b04d0505d7f8d79f900f5a490647560463dbee37a632246b",
+    "rgbd_bonn_person_tracking_frames.json": "51a27f93fa49ea82acb1a592e19478f23824eb1afe6748d6ec06246c646eaab7"
+  },
+  "fit_frames": 5,
+  "heldout_frames": 15,
+  "fit_method": "ordinary least squares over all prediction pixels, requiring a strictly positive slope",
+  "calibration": "copy each verified B run's official pre-intervention 30-frame mapping",
+  "heldout_temporal_predecessor": "the previous frame of each branch, using the same mapping on that frame for the aligned branch",
+  "spatial_tiles_per_side": 4,
+  "residual_map_clip_percentile": 99,
+  "synthetic_source_transform": {
+    "scale": 1.35,
+    "shift": 0.2
+  },
+  "synthetic_atol": 1e-10,
+  "archived_metric_atol": 1e-12
+}

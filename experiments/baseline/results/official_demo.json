@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "frames": 60,
+  "height": 540,
+  "width": 960,
+  "size_bytes": 740838,
+  "path": "/content/vda-baseline-20261128/official-demo/davis_rollercoaster_vis.mp4",
+  "cli": [
+    "run_streaming.py",
+    "--encoder",
+    "vits",
+    "--input_video",
+    "assets/example_videos/davis_rollercoaster.mp4",
+    "--output_dir",
+    "/content/vda-baseline-20261128/official-demo",
+    "--input_size",
+    "518",
+    "--max_len",
+    "60"
+  ]
+}

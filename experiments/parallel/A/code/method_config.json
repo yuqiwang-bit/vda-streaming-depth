@@ -1,0 +1,18 @@
+{
+  "method": "A",
+  "description": "Choose the second long reference by distributed spatial support",
+  "descriptor_grid": 4,
+  "min_cell_similarity": 0.55,
+  "min_cell_advantage": 0.025,
+  "min_support_cells": 6,
+  "min_quadrant_cells": 2,
+  "min_support_quadrants": 3,
+  "min_median_advantage": 0.005,
+  "rank": [
+    "support_quadrants",
+    "support_cells",
+    "median_advantage",
+    "earlier_frame_id"
+  ],
+  "colab_runtime_name": "runtimes/vda-dec01-a"
+}

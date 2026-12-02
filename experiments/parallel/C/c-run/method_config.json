@@ -1,0 +1,7 @@
+{
+  "method": "region_gate_official_second_reference",
+  "similarity_low": 0.5,
+  "similarity_high": 0.9,
+  "weight_floor": 0.1,
+  "colab_runtime_name": "runtimes/vda-dec01-bc-t4r"
+}

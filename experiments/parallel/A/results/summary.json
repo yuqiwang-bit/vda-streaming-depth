@@ -1,0 +1,205 @@
+{
+  "status": "complete",
+  "label": "A",
+  "environment": {
+    "gpu": "Tesla T4",
+    "gpu_total_mib": 14912.6875,
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "python": "3.13.16",
+    "numpy": "2.4.6",
+    "opencv": "4.14.0",
+    "xformers_installed": false,
+    "colab_runtime_name": "runtimes/vda-dec01-a"
+  },
+  "upstream_commit": "4f5ae23172ba60fd7bc11ef671cca678842c7072",
+  "weight_sha256": "13379300b739e659f076a59d52e9801bd8d38c541a7e71f73bbca4dcfb013609",
+  "protocol_sha256": "44177ba83d8571f2e48cd23c4a7323c81f38ca398afe7e5ebe3118fc25d3625c",
+  "method_sha256": "8edfc44849b7b7c4face345e796270ddb39dbf0daf8c0d19e924be90a06e6ef4",
+  "method_config_sha256": "cfae86f36bfc31eb24df8a4c4c5d9e9d85ee039b5cb4ae9765e0b5e9a7bd29fb",
+  "runner_sha256": "dfea43ee263299d56d27849255f0165b750ba0cf15d30aa98cc888a6425d6545",
+  "videos": [
+    {
+      "sequence": "rgbd_bonn_kidnapping_box",
+      "archive_sha256": "e38aa756291bf5e4a1a9941be60638d05d40f371f674c82b9ae4396e1a209ca5",
+      "frames": 20,
+      "start_sample": 56,
+      "stride": 3,
+      "prefix_max_abs": 0.0,
+      "shared_scale_shift": [
+        0.0515675993029243,
+        0.22549793039272492
+      ],
+      "second_reference_changes": 8,
+      "encoder_calls": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "decode_calls": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "metrics": {
+        "absrel": {
+          "official": 0.06023616316877284,
+          "method": 0.06021471215059887,
+          "relative_change_percent": -0.03561152810126478,
+          "previous_official": 0.06023616316877284
+        },
+        "temporal_change_mae_m": {
+          "official": 0.056034230609579884,
+          "method": 0.05607943126344531,
+          "relative_change_percent": 0.0806661452717572,
+          "previous_official": 0.056034230609579884
+        },
+        "mean_ms": {
+          "official": 86.12850059999744,
+          "method": 84.96298019999813,
+          "relative_change_percent": -1.3532342858402768
+        },
+        "p50_ms": {
+          "official": 87.58979350000118,
+          "method": 83.56294350002713,
+          "relative_change_percent": -4.59739638497263
+        },
+        "p95_ms": {
+          "official": 92.61493310001754,
+          "method": 88.45538959999432,
+          "relative_change_percent": -4.491223348972473
+        },
+        "peak_cuda_allocated_mib": {
+          "official": 963.89892578125,
+          "method": 1226.48046875,
+          "relative_change_percent": 27.241605519575085
+        }
+      }
+    },
+    {
+      "sequence": "rgbd_bonn_person_tracking",
+      "archive_sha256": "a4810fd91ef2ea1d630b53fe0df5d76144c1b18d86ca91fb3a035debd0c9c5f5",
+      "frames": 20,
+      "start_sample": 113,
+      "stride": 3,
+      "prefix_max_abs": 0.0,
+      "shared_scale_shift": [
+        0.05564904781100087,
+        0.19725853685312839
+      ],
+      "second_reference_changes": 2,
+      "encoder_calls": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "decode_calls": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "metrics": {
+        "absrel": {
+          "official": 0.0869436118055111,
+          "method": 0.08701241821735613,
+          "relative_change_percent": 0.07913912295125503,
+          "previous_official": 0.0869436118055111
+        },
+        "temporal_change_mae_m": {
+          "official": 0.05028172428400586,
+          "method": 0.05025245130864259,
+          "relative_change_percent": -0.058217922674907996,
+          "previous_official": 0.05028172428400586
+        },
+        "mean_ms": {
+          "official": 88.87579870000195,
+          "method": 91.772475550016,
+          "relative_change_percent": 3.2592414272323067
+        },
+        "p50_ms": {
+          "official": 89.26276700003655,
+          "method": 91.88684800000146,
+          "relative_change_percent": 2.939726257829145
+        },
+        "p95_ms": {
+          "official": 96.77957759997753,
+          "method": 94.14225100006774,
+          "relative_change_percent": -2.725085875876354
+        },
+        "peak_cuda_allocated_mib": {
+          "official": 980.7392578125,
+          "method": 1238.44189453125,
+          "relative_change_percent": 26.276365982692028
+        }
+      }
+    }
+  ]
+}

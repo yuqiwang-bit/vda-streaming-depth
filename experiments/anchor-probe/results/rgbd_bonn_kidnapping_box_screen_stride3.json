@@ -1,0 +1,542 @@
+[
+  {
+    "index": 3,
+    "pair_index": 9,
+    "anchor_similarity": 0.9823250770568848,
+    "recent_similarity": 0.9840412735939026,
+    "previous_similarity": 0.9893805980682373,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 4,
+    "pair_index": 12,
+    "anchor_similarity": 0.9644239544868469,
+    "recent_similarity": 0.9843353033065796,
+    "previous_similarity": 0.9858291745185852,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 5,
+    "pair_index": 15,
+    "anchor_similarity": 0.9704247713088989,
+    "recent_similarity": 0.9853157997131348,
+    "previous_similarity": 0.9853157997131348,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 6,
+    "pair_index": 18,
+    "anchor_similarity": 0.9637044668197632,
+    "recent_similarity": 0.9872329831123352,
+    "previous_similarity": 0.9909769296646118,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 7,
+    "pair_index": 21,
+    "anchor_similarity": 0.9535847902297974,
+    "recent_similarity": 0.9799675345420837,
+    "previous_similarity": 0.9884145855903625,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 8,
+    "pair_index": 24,
+    "anchor_similarity": 0.9562060832977295,
+    "recent_similarity": 0.9797016978263855,
+    "previous_similarity": 0.9917538166046143,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 9,
+    "pair_index": 27,
+    "anchor_similarity": 0.9531530141830444,
+    "recent_similarity": 0.9872276782989502,
+    "previous_similarity": 0.9922897815704346,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 10,
+    "pair_index": 30,
+    "anchor_similarity": 0.9496994018554688,
+    "recent_similarity": 0.987538754940033,
+    "previous_similarity": 0.9946166276931763,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 11,
+    "pair_index": 33,
+    "anchor_similarity": 0.9465705752372742,
+    "recent_similarity": 0.9920570850372314,
+    "previous_similarity": 0.9937838315963745,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 12,
+    "pair_index": 36,
+    "anchor_similarity": 0.9506216645240784,
+    "recent_similarity": 0.9931486248970032,
+    "previous_similarity": 0.9936891794204712,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 13,
+    "pair_index": 39,
+    "anchor_similarity": 0.9447041749954224,
+    "recent_similarity": 0.9895336031913757,
+    "previous_similarity": 0.9896275997161865,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 14,
+    "pair_index": 42,
+    "anchor_similarity": 0.9152268171310425,
+    "recent_similarity": 0.9756691455841064,
+    "previous_similarity": 0.9756691455841064,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 15,
+    "pair_index": 45,
+    "anchor_similarity": 0.9264190793037415,
+    "recent_similarity": 0.9806339740753174,
+    "previous_similarity": 0.9806339740753174,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 16,
+    "pair_index": 48,
+    "anchor_similarity": 0.915775716304779,
+    "recent_similarity": 0.9790856838226318,
+    "previous_similarity": 0.9929111003875732,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 17,
+    "pair_index": 51,
+    "anchor_similarity": 0.9189029932022095,
+    "recent_similarity": 0.987650990486145,
+    "previous_similarity": 0.9899605512619019,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 18,
+    "pair_index": 54,
+    "anchor_similarity": 0.9163495898246765,
+    "recent_similarity": 0.9856252670288086,
+    "previous_similarity": 0.993928074836731,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 19,
+    "pair_index": 57,
+    "anchor_similarity": 0.9070271253585815,
+    "recent_similarity": 0.9928828477859497,
+    "previous_similarity": 0.9960628747940063,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 20,
+    "pair_index": 60,
+    "anchor_similarity": 0.8923362493515015,
+    "recent_similarity": 0.993489146232605,
+    "previous_similarity": 0.9944906234741211,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 21,
+    "pair_index": 63,
+    "anchor_similarity": 0.8919931054115295,
+    "recent_similarity": 0.9929823875427246,
+    "previous_similarity": 0.9974976778030396,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 22,
+    "pair_index": 66,
+    "anchor_similarity": 0.9019269943237305,
+    "recent_similarity": 0.9957436323165894,
+    "previous_similarity": 0.9956172704696655,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 23,
+    "pair_index": 69,
+    "anchor_similarity": 0.9079837799072266,
+    "recent_similarity": 0.9926762580871582,
+    "previous_similarity": 0.9949525594711304,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 24,
+    "pair_index": 72,
+    "anchor_similarity": 0.9040540456771851,
+    "recent_similarity": 0.9935596585273743,
+    "previous_similarity": 0.9979007840156555,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 25,
+    "pair_index": 75,
+    "anchor_similarity": 0.9128067493438721,
+    "recent_similarity": 0.9943122863769531,
+    "previous_similarity": 0.9956079721450806,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 26,
+    "pair_index": 78,
+    "anchor_similarity": 0.9174830317497253,
+    "recent_similarity": 0.992438018321991,
+    "previous_similarity": 0.9942036867141724,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 27,
+    "pair_index": 81,
+    "anchor_similarity": 0.9230759143829346,
+    "recent_similarity": 0.9933302998542786,
+    "previous_similarity": 0.9962136745452881,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 28,
+    "pair_index": 84,
+    "anchor_similarity": 0.9216508269309998,
+    "recent_similarity": 0.9930709004402161,
+    "previous_similarity": 0.994846761226654,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 29,
+    "pair_index": 87,
+    "anchor_similarity": 0.9310556650161743,
+    "recent_similarity": 0.9871469736099243,
+    "previous_similarity": 0.9939766526222229,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 30,
+    "pair_index": 90,
+    "anchor_similarity": 0.9412471055984497,
+    "recent_similarity": 0.9881538152694702,
+    "previous_similarity": 0.9949663281440735,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 31,
+    "pair_index": 93,
+    "anchor_similarity": 0.9471584558486938,
+    "recent_similarity": 0.9869725704193115,
+    "previous_similarity": 0.9945113658905029,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 32,
+    "pair_index": 96,
+    "anchor_similarity": 0.9490410089492798,
+    "recent_similarity": 0.9926539659500122,
+    "previous_similarity": 0.9961482286453247,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 33,
+    "pair_index": 99,
+    "anchor_similarity": 0.9440382719039917,
+    "recent_similarity": 0.9959677457809448,
+    "previous_similarity": 0.9977390170097351,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 34,
+    "pair_index": 102,
+    "anchor_similarity": 0.9388507604598999,
+    "recent_similarity": 0.9953908920288086,
+    "previous_similarity": 0.9955782890319824,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 35,
+    "pair_index": 105,
+    "anchor_similarity": 0.9300279021263123,
+    "recent_similarity": 0.9947727918624878,
+    "previous_similarity": 0.995196521282196,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 36,
+    "pair_index": 108,
+    "anchor_similarity": 0.9014172554016113,
+    "recent_similarity": 0.9881392121315002,
+    "previous_similarity": 0.9931002259254456,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 37,
+    "pair_index": 111,
+    "anchor_similarity": 0.8845024704933167,
+    "recent_similarity": 0.9821094274520874,
+    "previous_similarity": 0.9891372323036194,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 38,
+    "pair_index": 114,
+    "anchor_similarity": 0.8675874471664429,
+    "recent_similarity": 0.9733578562736511,
+    "previous_similarity": 0.987257182598114,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 39,
+    "pair_index": 117,
+    "anchor_similarity": 0.8640040159225464,
+    "recent_similarity": 0.9760537147521973,
+    "previous_similarity": 0.9847621321678162,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 40,
+    "pair_index": 120,
+    "anchor_similarity": 0.8633762001991272,
+    "recent_similarity": 0.9792085886001587,
+    "previous_similarity": 0.9941169023513794,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 41,
+    "pair_index": 123,
+    "anchor_similarity": 0.8594176769256592,
+    "recent_similarity": 0.9926391839981079,
+    "previous_similarity": 0.9960981607437134,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 42,
+    "pair_index": 126,
+    "anchor_similarity": 0.8365774154663086,
+    "recent_similarity": 0.9807741641998291,
+    "previous_similarity": 0.9836754202842712,
+    "candidate_index": null,
+    "candidate_similarity": null,
+    "eligible": false
+  },
+  {
+    "index": 43,
+    "pair_index": 129,
+    "anchor_similarity": 0.8137032985687256,
+    "recent_similarity": 0.977512538433075,
+    "previous_similarity": 0.9828013181686401,
+    "candidate_index": 1,
+    "candidate_similarity": 0.8105828762054443,
+    "eligible": false
+  },
+  {
+    "index": 44,
+    "pair_index": 132,
+    "anchor_similarity": 0.8059896230697632,
+    "recent_similarity": 0.9824914932250977,
+    "previous_similarity": 0.9824914932250977,
+    "candidate_index": 2,
+    "candidate_similarity": 0.798782229423523,
+    "eligible": false
+  },
+  {
+    "index": 45,
+    "pair_index": 135,
+    "anchor_similarity": 0.7833583354949951,
+    "recent_similarity": 0.9817885160446167,
+    "previous_similarity": 0.9911147356033325,
+    "candidate_index": 3,
+    "candidate_similarity": 0.8224026560783386,
+    "eligible": false
+  },
+  {
+    "index": 46,
+    "pair_index": 138,
+    "anchor_similarity": 0.8029181957244873,
+    "recent_similarity": 0.9885001182556152,
+    "previous_similarity": 0.9909687042236328,
+    "candidate_index": 4,
+    "candidate_similarity": 0.8354717493057251,
+    "eligible": false
+  },
+  {
+    "index": 47,
+    "pair_index": 141,
+    "anchor_similarity": 0.8429796695709229,
+    "recent_similarity": 0.9844546318054199,
+    "previous_similarity": 0.9885777831077576,
+    "candidate_index": 5,
+    "candidate_similarity": 0.8948485851287842,
+    "eligible": false
+  },
+  {
+    "index": 48,
+    "pair_index": 144,
+    "anchor_similarity": 0.8716274499893188,
+    "recent_similarity": 0.9696717262268066,
+    "previous_similarity": 0.9885924458503723,
+    "candidate_index": 6,
+    "candidate_similarity": 0.910753607749939,
+    "eligible": false
+  },
+  {
+    "index": 49,
+    "pair_index": 147,
+    "anchor_similarity": 0.9014556407928467,
+    "recent_similarity": 0.966269850730896,
+    "previous_similarity": 0.9889847040176392,
+    "candidate_index": 7,
+    "candidate_similarity": 0.926608145236969,
+    "eligible": false
+  },
+  {
+    "index": 50,
+    "pair_index": 150,
+    "anchor_similarity": 0.9257926344871521,
+    "recent_similarity": 0.9696668386459351,
+    "previous_similarity": 0.9892187118530273,
+    "candidate_index": 8,
+    "candidate_similarity": 0.941426157951355,
+    "eligible": false
+  },
+  {
+    "index": 51,
+    "pair_index": 153,
+    "anchor_similarity": 0.9358234405517578,
+    "recent_similarity": 0.9738726615905762,
+    "previous_similarity": 0.9910714626312256,
+    "candidate_index": 9,
+    "candidate_similarity": 0.9472330808639526,
+    "eligible": false
+  },
+  {
+    "index": 52,
+    "pair_index": 156,
+    "anchor_similarity": 0.9296791553497314,
+    "recent_similarity": 0.9635658264160156,
+    "previous_similarity": 0.9848447442054749,
+    "candidate_index": 10,
+    "candidate_similarity": 0.9576194286346436,
+    "eligible": false
+  },
+  {
+    "index": 53,
+    "pair_index": 159,
+    "anchor_similarity": 0.901160717010498,
+    "recent_similarity": 0.9536192417144775,
+    "previous_similarity": 0.9826054573059082,
+    "candidate_index": 11,
+    "candidate_similarity": 0.9601534008979797,
+    "eligible": false
+  },
+  {
+    "index": 54,
+    "pair_index": 162,
+    "anchor_similarity": 0.8541504144668579,
+    "recent_similarity": 0.942301869392395,
+    "previous_similarity": 0.9734436273574829,
+    "candidate_index": 12,
+    "candidate_similarity": 0.9324936866760254,
+    "eligible": false
+  },
+  {
+    "index": 55,
+    "pair_index": 165,
+    "anchor_similarity": 0.7980101108551025,
+    "recent_similarity": 0.9365732669830322,
+    "previous_similarity": 0.9739819765090942,
+    "candidate_index": 13,
+    "candidate_similarity": 0.8996759653091431,
+    "eligible": true
+  },
+  {
+    "index": 56,
+    "pair_index": 168,
+    "anchor_similarity": 0.7815716862678528,
+    "recent_similarity": 0.9328609704971313,
+    "previous_similarity": 0.9762909412384033,
+    "candidate_index": 14,
+    "candidate_similarity": 0.871753454208374,
+    "eligible": true
+  }
+]

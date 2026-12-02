@@ -1,0 +1,37 @@
+{
+  "synthetic_cases": 5,
+  "synthetic_status": "passed",
+  "status": "passed",
+  "videos": {
+    "rgbd_bonn_kidnapping_box": {
+      "accepted": 20,
+      "rejected": {},
+      "identical_inverse_depth_frames": 0,
+      "max_score_difference_from_raw_and_png": {
+        "official": {
+          "absrel": 0.0,
+          "temporal_change_mae_m": 0.0
+        },
+        "method": {
+          "absrel": 0.0,
+          "temporal_change_mae_m": 0.0
+        }
+      }
+    },
+    "rgbd_bonn_person_tracking": {
+      "accepted": 20,
+      "rejected": {},
+      "identical_inverse_depth_frames": 0,
+      "max_score_difference_from_raw_and_png": {
+        "official": {
+          "absrel": 0.0,
+          "temporal_change_mae_m": 0.0
+        },
+        "method": {
+          "absrel": 0.0,
+          "temporal_change_mae_m": 0.0
+        }
+      }
+    }
+  }
+}

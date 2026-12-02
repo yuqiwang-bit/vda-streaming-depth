@@ -1,0 +1,7 @@
+{
+  "sample_stride": 8,
+  "scale_factor_limit": 1.05,
+  "shift_fraction_limit": 0.03,
+  "relative_spread_floor": 0.001,
+  "reference_median_floor": 0.000001
+}

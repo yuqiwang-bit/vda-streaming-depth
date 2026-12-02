@@ -1,0 +1,86 @@
+{
+  "status": "passed",
+  "parity": {
+    "status": "passed",
+    "gpu": "Tesla T4",
+    "sequence": "rgbd_bonn_kidnapping_box",
+    "sample_index": 56,
+    "backend_mask_layouts_match": true,
+    "unit_attention_max_abs": 0,
+    "second_value_probability_max_abs": 3.876164555549622e-06,
+    "spatial_grid_floor": 0.10000000149011612,
+    "spatial_grid_max": 1.0,
+    "official_second_id": 15,
+    "cached_frame_ids": [
+      0,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "unit_attention_calls": {
+      "native": 8,
+      "xformers": 0
+    },
+    "unit_depth_max_abs": 0.0,
+    "unit_cache_max_abs": 0.0,
+    "spatial_attention_calls": {
+      "native": 8,
+      "xformers": 0
+    },
+    "spatial_depth_max_abs": 0.1552577018737793,
+    "hook_restored_after_success_and_exception": true,
+    "cache_ids_preserved": true
+  },
+  "sequences": [
+    {
+      "sequence": "rgbd_bonn_kidnapping_box",
+      "downweighted_regions": 276,
+      "spatially_varying_frames": 20,
+      "verified_frames": 20
+    },
+    {
+      "sequence": "rgbd_bonn_person_tracking",
+      "downweighted_regions": 301,
+      "spatially_varying_frames": 20,
+      "verified_frames": 20
+    }
+  ]
+}

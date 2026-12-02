@@ -1,0 +1,442 @@
+[
+  {
+    "offset": 0,
+    "input": {
+      "rgb_time": 1548265483.73428,
+      "depth_time": 1548265483.74237,
+      "rgb_member": "rgbd_bonn_kidnapping_box/rgb/1548265483.73428.png",
+      "depth_member": "rgbd_bonn_kidnapping_box/depth/1548265483.74237.png",
+      "pair_index": 168
+    },
+    "official": {
+      "absrel": 0.04344299769915552,
+      "temporal_change_mae_m": 0.07698628671089022,
+      "valid_pixels": 268687,
+      "common_valid_pixels": 263811
+    },
+    "replacement": {
+      "absrel": 0.042443184491368344,
+      "temporal_change_mae_m": 0.07782795057645756,
+      "valid_pixels": 268687,
+      "common_valid_pixels": 263811
+    }
+  },
+  {
+    "offset": 1,
+    "input": {
+      "rgb_time": 1548265483.83483,
+      "depth_time": 1548265483.84247,
+      "rgb_member": "rgbd_bonn_kidnapping_box/rgb/1548265483.83483.png",
+      "depth_member": "rgbd_bonn_kidnapping_box/depth/1548265483.84247.png",
+      "pair_index": 171
+    },
+    "official": {
+      "absrel": 0.05241138434939544,
+      "temporal_change_mae_m": 0.07641030046431366,
+      "valid_pixels": 268835,
+      "common_valid_pixels": 264401
+    },
+    "replacement": {
+      "absrel": 0.05147103078699431,
+      "temporal_change_mae_m": 0.07652430624460571,
+      "valid_pixels": 268835,
+      "common_valid_pixels": 264401
+    }
+  },
+  {
+    "offset": 2,
+    "input": {
+      "rgb_time": 1548265483.93545,
+      "depth_time": 1548265483.9426,
+      "rgb_member": "rgbd_bonn_kidnapping_box/rgb/1548265483.93545.png",
+      "depth_member": "rgbd_bonn_kidnapping_box/depth/1548265483.94260.png",
+      "pair_index": 174
+    },
+    "official": {
+      "absrel": 0.06915613193260284,
+      "temporal_change_mae_m": 0.0984742450661807,
+      "valid_pixels": 265081,
+      "common_valid_pixels": 260371
+    },
+    "replacement": {
+      "absrel": 0.06791849596020427,
+      "temporal_change_mae_m": 0.0981056872615505,
+      "valid_pixels": 265081,
+      "common_valid_pixels": 260371
+    }
+  },
+  {
+    "offset": 3,
+    "input": {
+      "rgb_time": 1548265484.03664,
+      "depth_time": 1548265484.04271,
+      "rgb_member": "rgbd_bonn_kidnapping_box/rgb/1548265484.03664.png",
+      "depth_member": "rgbd_bonn_kidnapping_box/depth/1548265484.04271.png",
+      "pair_index": 177
+    },
+    "official": {
+      "absrel": 0.06684124152533404,
+      "temporal_change_mae_m": 0.06107671871754114,
+      "valid_pixels": 263886,
+      "common_valid_pixels": 257610
+    },
+    "replacement": {
+      "absrel": 0.06591669025337107,
+      "temporal_change_mae_m": 0.060994537443175845,
+      "valid_pixels": 263886,
+      "common_valid_pixels": 257610
+    }
+  },
+  {
+    "offset": 4,
+    "input": {
+      "rgb_time": 1548265484.13718,
+      "depth_time": 1548265484.14281,
+      "rgb_member": "rgbd_bonn_kidnapping_box/rgb/1548265484.13718.png",
+      "depth_member": "rgbd_bonn_kidnapping_box/depth/1548265484.14281.png",
+      "pair_index": 180
+    },
+    "official": {
+      "absrel": 0.07552404619764398,
+      "temporal_change_mae_m": 0.07300397417883364,
+      "valid_pixels": 264066,
+      "common_valid_pixels": 255886
+    },
+    "replacement": {
+      "absrel": 0.0746453613969222,
+      "temporal_change_mae_m": 0.07313915844981216,
+      "valid_pixels": 264066,
+      "common_valid_pixels": 255886
+    }
+  },
+  {
+    "offset": 5,
+    "input": {
+      "rgb_time": 1548265484.23764,
+      "depth_time": 1548265484.2429,
+      "rgb_member": "rgbd_bonn_kidnapping_box/rgb/1548265484.23764.png",
+      "depth_member": "rgbd_bonn_kidnapping_box/depth/1548265484.24290.png",
+      "pair_index": 183
+    },
+    "official": {
+      "absrel": 0.07381538738969319,
+      "temporal_change_mae_m": 0.056826720834046565,
+      "valid_pixels": 264379,
+      "common_valid_pixels": 257021
+    },
+    "replacement": {
+      "absrel": 0.07306204169245217,
+      "temporal_change_mae_m": 0.05691796867763659,
+      "valid_pixels": 264379,
+      "common_valid_pixels": 257021
+    }
+  },
+  {
+    "offset": 6,
+    "input": {
+      "rgb_time": 1548265484.33676,
+      "depth_time": 1548265484.343,
+      "rgb_member": "rgbd_bonn_kidnapping_box/rgb/1548265484.33676.png",
+      "depth_member": "rgbd_bonn_kidnapping_box/depth/1548265484.34300.png",
+      "pair_index": 186
+    },
+    "official": {
+      "absrel": 0.06968626637309144,
+      "temporal_change_mae_m": 0.048797849863025,
+      "valid_pixels": 264800,
+      "common_valid_pixels": 258196
+    },
+    "replacement": {
+      "absrel": 0.06909285720501632,
+      "temporal_change_mae_m": 0.04854999278038908,
+      "valid_pixels": 264800,
+      "common_valid_pixels": 258196
+    }
+  },
+  {
+    "offset": 7,
+    "input": {
+      "rgb_time": 1548265484.43723,
+      "depth_time": 1548265484.44305,
+      "rgb_member": "rgbd_bonn_kidnapping_box/rgb/1548265484.43723.png",
+      "depth_member": "rgbd_bonn_kidnapping_box/depth/1548265484.44305.png",
+      "pair_index": 189
+    },
+    "official": {
+      "absrel": 0.06623692222350622,
+      "temporal_change_mae_m": 0.04529488939679286,
+      "valid_pixels": 264746,
+      "common_valid_pixels": 259181
+    },
+    "replacement": {
+      "absrel": 0.06556737581885663,
+      "temporal_change_mae_m": 0.0453841487222548,
+      "valid_pixels": 264746,
+      "common_valid_pixels": 259181
+    }
+  },
+  {
+    "offset": 8,
+    "input": {
+      "rgb_time": 1548265484.53778,
+      "depth_time": 1548265484.54319,
+      "rgb_member": "rgbd_bonn_kidnapping_box/rgb/1548265484.53778.png",
+      "depth_member": "rgbd_bonn_kidnapping_box/depth/1548265484.54319.png",
+      "pair_index": 192
+    },
+    "official": {
+      "absrel": 0.06637139644486093,
+      "temporal_change_mae_m": 0.038879440412497725,
+      "valid_pixels": 263718,
+      "common_valid_pixels": 258126
+    },
+    "replacement": {
+      "absrel": 0.06561071568353312,
+      "temporal_change_mae_m": 0.038796366841141225,
+      "valid_pixels": 263718,
+      "common_valid_pixels": 258126
+    }
+  },
+  {
+    "offset": 9,
+    "input": {
+      "rgb_time": 1548265484.63868,
+      "depth_time": 1548265484.6433,
+      "rgb_member": "rgbd_bonn_kidnapping_box/rgb/1548265484.63868.png",
+      "depth_member": "rgbd_bonn_kidnapping_box/depth/1548265484.64330.png",
+      "pair_index": 195
+    },
+    "official": {
+      "absrel": 0.0625470566492219,
+      "temporal_change_mae_m": 0.03708759903444321,
+      "valid_pixels": 264103,
+      "common_valid_pixels": 258271
+    },
+    "replacement": {
+      "absrel": 0.061659499678784375,
+      "temporal_change_mae_m": 0.037237913569969326,
+      "valid_pixels": 264103,
+      "common_valid_pixels": 258271
+    }
+  },
+  {
+    "offset": 10,
+    "input": {
+      "rgb_time": 1548265484.7395,
+      "depth_time": 1548265484.74342,
+      "rgb_member": "rgbd_bonn_kidnapping_box/rgb/1548265484.73950.png",
+      "depth_member": "rgbd_bonn_kidnapping_box/depth/1548265484.74342.png",
+      "pair_index": 198
+    },
+    "official": {
+      "absrel": 0.05983670456558878,
+      "temporal_change_mae_m": 0.03825484962312615,
+      "valid_pixels": 263495,
+      "common_valid_pixels": 257898
+    },
+    "replacement": {
+      "absrel": 0.05895612935624833,
+      "temporal_change_mae_m": 0.03819896939997307,
+      "valid_pixels": 263495,
+      "common_valid_pixels": 257898
+    }
+  },
+  {
+    "offset": 11,
+    "input": {
+      "rgb_time": 1548265484.84008,
+      "depth_time": 1548265484.84352,
+      "rgb_member": "rgbd_bonn_kidnapping_box/rgb/1548265484.84008.png",
+      "depth_member": "rgbd_bonn_kidnapping_box/depth/1548265484.84352.png",
+      "pair_index": 201
+    },
+    "official": {
+      "absrel": 0.05688637796688407,
+      "temporal_change_mae_m": 0.04137686766365378,
+      "valid_pixels": 264753,
+      "common_valid_pixels": 258057
+    },
+    "replacement": {
+      "absrel": 0.05600551512579808,
+      "temporal_change_mae_m": 0.04125004568613738,
+      "valid_pixels": 264753,
+      "common_valid_pixels": 258057
+    }
+  },
+  {
+    "offset": 12,
+    "input": {
+      "rgb_time": 1548265484.94102,
+      "depth_time": 1548265484.94362,
+      "rgb_member": "rgbd_bonn_kidnapping_box/rgb/1548265484.94102.png",
+      "depth_member": "rgbd_bonn_kidnapping_box/depth/1548265484.94362.png",
+      "pair_index": 204
+    },
+    "official": {
+      "absrel": 0.05926168873200664,
+      "temporal_change_mae_m": 0.048320070041050066,
+      "valid_pixels": 264119,
+      "common_valid_pixels": 257509
+    },
+    "replacement": {
+      "absrel": 0.05830760673105272,
+      "temporal_change_mae_m": 0.04816193040625823,
+      "valid_pixels": 264119,
+      "common_valid_pixels": 257509
+    }
+  },
+  {
+    "offset": 13,
+    "input": {
+      "rgb_time": 1548265485.04163,
+      "depth_time": 1548265485.04373,
+      "rgb_member": "rgbd_bonn_kidnapping_box/rgb/1548265485.04163.png",
+      "depth_member": "rgbd_bonn_kidnapping_box/depth/1548265485.04373.png",
+      "pair_index": 207
+    },
+    "official": {
+      "absrel": 0.05829397619210062,
+      "temporal_change_mae_m": 0.047568869208676506,
+      "valid_pixels": 266650,
+      "common_valid_pixels": 260335
+    },
+    "replacement": {
+      "absrel": 0.05741662728616997,
+      "temporal_change_mae_m": 0.04742208835674699,
+      "valid_pixels": 266650,
+      "common_valid_pixels": 260335
+    }
+  },
+  {
+    "offset": 14,
+    "input": {
+      "rgb_time": 1548265485.14217,
+      "depth_time": 1548265485.14382,
+      "rgb_member": "rgbd_bonn_kidnapping_box/rgb/1548265485.14217.png",
+      "depth_member": "rgbd_bonn_kidnapping_box/depth/1548265485.14382.png",
+      "pair_index": 210
+    },
+    "official": {
+      "absrel": 0.059934129954321624,
+      "temporal_change_mae_m": 0.07051770795677063,
+      "valid_pixels": 264700,
+      "common_valid_pixels": 258878
+    },
+    "replacement": {
+      "absrel": 0.05904151903182264,
+      "temporal_change_mae_m": 0.07014070309245327,
+      "valid_pixels": 264700,
+      "common_valid_pixels": 258878
+    }
+  },
+  {
+    "offset": 15,
+    "input": {
+      "rgb_time": 1548265485.24269,
+      "depth_time": 1548265485.24393,
+      "rgb_member": "rgbd_bonn_kidnapping_box/rgb/1548265485.24269.png",
+      "depth_member": "rgbd_bonn_kidnapping_box/depth/1548265485.24393.png",
+      "pair_index": 213
+    },
+    "official": {
+      "absrel": 0.057990690411975535,
+      "temporal_change_mae_m": 0.06653109657627722,
+      "valid_pixels": 265935,
+      "common_valid_pixels": 258172
+    },
+    "replacement": {
+      "absrel": 0.05723153570565661,
+      "temporal_change_mae_m": 0.06620850039077483,
+      "valid_pixels": 265935,
+      "common_valid_pixels": 258172
+    }
+  },
+  {
+    "offset": 16,
+    "input": {
+      "rgb_time": 1548265485.34321,
+      "depth_time": 1548265485.34403,
+      "rgb_member": "rgbd_bonn_kidnapping_box/rgb/1548265485.34321.png",
+      "depth_member": "rgbd_bonn_kidnapping_box/depth/1548265485.34403.png",
+      "pair_index": 216
+    },
+    "official": {
+      "absrel": 0.05203560352584106,
+      "temporal_change_mae_m": 0.07805106824614463,
+      "valid_pixels": 265227,
+      "common_valid_pixels": 260534
+    },
+    "replacement": {
+      "absrel": 0.05134069102693701,
+      "temporal_change_mae_m": 0.07827028040921066,
+      "valid_pixels": 265227,
+      "common_valid_pixels": 260534
+    }
+  },
+  {
+    "offset": 17,
+    "input": {
+      "rgb_time": 1548265485.44376,
+      "depth_time": 1548265485.44415,
+      "rgb_member": "rgbd_bonn_kidnapping_box/rgb/1548265485.44376.png",
+      "depth_member": "rgbd_bonn_kidnapping_box/depth/1548265485.44415.png",
+      "pair_index": 219
+    },
+    "official": {
+      "absrel": 0.05188833720033032,
+      "temporal_change_mae_m": 0.03528799441455617,
+      "valid_pixels": 264506,
+      "common_valid_pixels": 259886
+    },
+    "replacement": {
+      "absrel": 0.05124598746115648,
+      "temporal_change_mae_m": 0.03524423129566231,
+      "valid_pixels": 264506,
+      "common_valid_pixels": 259886
+    }
+  },
+  {
+    "offset": 18,
+    "input": {
+      "rgb_time": 1548265485.54431,
+      "depth_time": 1548265485.54425,
+      "rgb_member": "rgbd_bonn_kidnapping_box/rgb/1548265485.54431.png",
+      "depth_member": "rgbd_bonn_kidnapping_box/depth/1548265485.54425.png",
+      "pair_index": 222
+    },
+    "official": {
+      "absrel": 0.051596059526511376,
+      "temporal_change_mae_m": 0.03215178159534804,
+      "valid_pixels": 266497,
+      "common_valid_pixels": 260478
+    },
+    "replacement": {
+      "absrel": 0.0509837453999855,
+      "temporal_change_mae_m": 0.03214355314172226,
+      "valid_pixels": 266497,
+      "common_valid_pixels": 260478
+    }
+  },
+  {
+    "offset": 19,
+    "input": {
+      "rgb_time": 1548265485.64488,
+      "depth_time": 1548265485.64436,
+      "rgb_member": "rgbd_bonn_kidnapping_box/rgb/1548265485.64488.png",
+      "depth_member": "rgbd_bonn_kidnapping_box/depth/1548265485.64436.png",
+      "pair_index": 225
+    },
+    "official": {
+      "absrel": 0.0509668645153912,
+      "temporal_change_mae_m": 0.04978628218742981,
+      "valid_pixels": 265062,
+      "common_valid_pixels": 259174
+    },
+    "replacement": {
+      "absrel": 0.05039365242607975,
+      "temporal_change_mae_m": 0.04964024231545432,
+      "valid_pixels": 265062,
+      "common_valid_pixels": 259174
+    }
+  }
+]

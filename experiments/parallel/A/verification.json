@@ -1,0 +1,30 @@
+{
+  "runtime": "runtimes/vda-dec01-a",
+  "gpu": "Tesla T4",
+  "result": "passed",
+  "videos": [
+    {
+      "sequence": "rgbd_bonn_kidnapping_box",
+      "frames": 20,
+      "second_reference_changes": 8,
+      "cache_selection": "passed",
+      "raw_quality_and_latency_aggregates": "passed"
+    },
+    {
+      "sequence": "rgbd_bonn_person_tracking",
+      "frames": 20,
+      "second_reference_changes": 2,
+      "cache_selection": "passed",
+      "raw_quality_and_latency_aggregates": "passed"
+    }
+  ],
+  "source_sha256": {
+    "launch_A.py": "ee0ff443108e9acb9a859955424905e6a44281b48d625066e51fe0e4ed9c9baa",
+    "method.py": "8edfc44849b7b7c4face345e796270ddb39dbf0daf8c0d19e924be90a06e6ef4",
+    "method_config.json": "cfae86f36bfc31eb24df8a4c4c5d9e9d85ee039b5cb4ae9765e0b5e9a7bd29fb",
+    "protocol.json": "44177ba83d8571f2e48cd23c4a7323c81f38ca398afe7e5ebe3118fc25d3625c",
+    "run_parallel.py": "dfea43ee263299d56d27849255f0165b750ba0cf15d30aa98cc888a6425d6545",
+    "run_anchor_probe.py": "b83408cbf85258f310df7390472a75b0f840360d0d221a4d3053d5935ff44b52",
+    "run_bonn_baseline.py": "d6414686da9e97f6ac26454e16bb81045fd5f17926674f0adffef2b10d1b2af9"
+  }
+}

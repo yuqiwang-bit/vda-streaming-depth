@@ -1,0 +1,24 @@
+{
+  "dataset_sequences": [
+    "rgbd_bonn_kidnapping_box",
+    "rgbd_bonn_person_tracking"
+  ],
+  "input_size": 518,
+  "rgb_depth_tolerance_ms": 20,
+  "scan_stride_order": [
+    3,
+    2,
+    1
+  ],
+  "event_selection": "chronologically first qualifying event; RGB features only",
+  "descriptor_grid": 4,
+  "recent_frames_for_screen": 3,
+  "consecutive_eligible": 2,
+  "min_recent_similarity": 0.72,
+  "min_recent_minus_anchor": 0.1,
+  "min_candidate_similarity": 0.55,
+  "min_candidate_minus_anchor": 0.07,
+  "branch_window_frames": 20,
+  "shared_calibration_frames": 30,
+  "decision_relative_change_percent": 2
+}

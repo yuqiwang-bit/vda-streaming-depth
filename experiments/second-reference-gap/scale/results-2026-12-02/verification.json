@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "videos": {
+    "rgbd_bonn_kidnapping_box": {
+      "archived_scores": {
+        "official": {
+          "absrel": {
+            "max_abs_per_frame": 0.0,
+            "abs_window_mean": 0.0
+          },
+          "temporal_change_mae_m": {
+            "max_abs_per_frame": 0.0,
+            "abs_window_mean": 0.0
+          }
+        },
+        "method": {
+          "absrel": {
+            "max_abs_per_frame": 0.0,
+            "abs_window_mean": 0.0
+          },
+          "temporal_change_mae_m": {
+            "max_abs_per_frame": 0.0,
+            "abs_window_mean": 0.0
+          }
+        }
+      },
+      "official_to_self": {
+        "fitted_scale_shift": [
+          1.0,
+          0.0
+        ],
+        "expected_scale_shift": [
+          1.0,
+          0.0
+        ],
+        "failed_tolerance_if_above": 0.0,
+        "max_abs_inverse_depth_with_predecessor": 0.0,
+        "max_abs_heldout_scores": {
+          "absrel": 0.0,
+          "temporal_change_mae_m": 0.0
+        }
+      },
+      "known_affine_recovery": {
+        "fitted_scale_shift": [
+          0.7407407407407387,
+          -0.1481481481481386
+        ],
+        "expected_scale_shift": [
+          0.7407407407407407,
+          -0.14814814814814814
+        ],
+        "failed_tolerance_if_above": 1e-10,
+        "max_abs_inverse_depth_with_predecessor": 1.5987211554602254e-14,
+        "max_abs_heldout_scores": {
+          "absrel": 3.2612801348363973e-16,
+          "temporal_change_mae_m": 1.249000902703301e-16
+        }
+      }
+    },
+    "rgbd_bonn_person_tracking": {
+      "archived_scores": {
+        "official": {
+          "absrel": {
+            "max_abs_per_frame": 0.0,
+            "abs_window_mean": 0.0
+          },
+          "temporal_change_mae_m": {
+            "max_abs_per_frame": 0.0,
+            "abs_window_mean": 0.0
+          }
+        },
+        "method": {
+          "absrel": {
+            "max_abs_per_frame": 0.0,
+            "abs_window_mean": 0.0
+          },
+          "temporal_change_mae_m": {
+            "max_abs_per_frame": 0.0,
+            "abs_window_mean": 0.0
+          }
+        }
+      },
+      "official_to_self": {
+        "fitted_scale_shift": [
+          1.0,
+          0.0
+        ],
+        "expected_scale_shift": [
+          1.0,
+          0.0
+        ],
+        "failed_tolerance_if_above": 0.0,
+        "max_abs_inverse_depth_with_predecessor": 0.0,
+        "max_abs_heldout_scores": {
+          "absrel": 0.0,
+          "temporal_change_mae_m": 0.0
+        }
+      },
+      "known_affine_recovery": {
+        "fitted_scale_shift": [
+          0.740740740740739,
+          -0.14814814814813548
+        ],
+        "expected_scale_shift": [
+          0.7407407407407407,
+          -0.14814814814814814
+        ],
+        "failed_tolerance_if_above": 1e-10,
+        "max_abs_inverse_depth_with_predecessor": 1.7763568394002505e-14,
+        "max_abs_heldout_scores": {
+          "absrel": 1.5959455978986625e-16,
+          "temporal_change_mae_m": 1.6653345369377348e-16
+        }
+      }
+    }
+  }
+}

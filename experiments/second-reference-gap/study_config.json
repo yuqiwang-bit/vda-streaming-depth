@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "scientific_question": "Can changing only the age of the second long reference improve frozen streaming VDA-S with one encoding and one decoding per frame?",
+  "parent_protocol": {
+    "path": "common/protocol.json",
+    "sha256": "44177ba83d8571f2e48cd23c4a7323c81f38ca398afe7e5ebe3118fc25d3625c"
+  },
+  "stream": {
+    "anchors": [
+      0,
+      "t-k"
+    ],
+    "recent_frames": 29,
+    "stored_frames": 42,
+    "first_gap": 30,
+    "last_gap": 41,
+    "official_gap": 41,
+    "b_control_gap": 35,
+    "common_pre_frames": 30,
+    "decode_calls": 1,
+    "encoder_calls": 1
+  },
+  "development": {
+    "sequence_names": [
+      "rgbd_bonn_kidnapping_box",
+      "rgbd_bonn_person_tracking"
+    ],
+    "intervention_sample_indices": [
+      56,
+      113
+    ],
+    "stride": 3,
+    "evaluation_frames": 20,
+    "gates": {
+      "improvement_percent": 2,
+      "other_metric_max_increase_percent": 2,
+      "must_pass_both_windows": true
+    },
+    "rank_fixed_by": [
+      "passing_window_count_desc",
+      "worst_window_absrel_relative_change_asc",
+      "distance_from_35_asc",
+      "k_asc"
+    ],
+    "branch_rule": {
+      "shared_passing_fixed": "freeze_selected_fixed_then_holdout",
+      "disjoint_passing_fixed": "fit_causal_motion_rule_on_blind_rgb_prefix_then_development_gate",
+      "any_window_has_no_passing_fixed": "stop_expanding_interval_selection_and_explain"
+    }
+  },
+  "held_out": {
+    "locked_before_evaluation": true,
+    "start_sample_index": 60,
+    "max_evaluation_frames": 120,
+    "stride": 3,
+    "calibration_frames": 30,
+    "rgb_depth_tolerance_ms": 20,
+    "sequences": [
+      {
+        "name": "rgbd_bonn_balloon",
+        "url": "https://www.ipb.uni-bonn.de/html/projects/rgbd_dynamic2019/rgbd_bonn_balloon.zip"
+      },
+      {
+        "name": "rgbd_bonn_placing_nonobstructing_box",
+        "url": "https://www.ipb.uni-bonn.de/html/projects/rgbd_dynamic2019/rgbd_bonn_placing_nonobstructing_box.zip"
+      }
+    ],
+    "required_fixed_controls": [
+      41,
+      35,
+      "development_rank_1"
+    ],
+    "conditional_motion_control": "circular_schedule_shift_floor_half_window"
+  },
+  "diagnostic": {
+    "archive_sha256": "ca5fcb193315a67470bec6307cc5760d42a334c2ccef6bc68d4c2b682ea5bb09",
+    "fit_frame_count": 5,
+    "evaluation_frame_count": 15,
+    "fit_direction": "archived_B_inverse_depth_to_archived_official_inverse_depth",
+    "uses_ground_truth_to_fit_affine": false,
+    "must_keep_original_pre30_calibration": true
+  },
+  "deadlines_asia_shanghai": {
+    "experiment_freeze": "2026-12-10",
+    "submission_draft": "2026-12-14",
+    "report_due": "2026-12-15"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "runtime": "runtimes/vda-dec01-bc-t4r",
+  "files": [
+    {
+      "remote_path": "content/vda-parallel-C/c_export_metadata.zip",
+      "local_relative": "c_export_metadata.zip",
+      "bytes": 26160,
+      "sha256": "7b7ea464d26acb83619495b2614764567f38b335ff13c7f6236c2d306ad08fa3",
+      "is_metadata_zip": true
+    },
+    {
+      "remote_path": "content/vda-parallel-C/c-run/results/rgbd_bonn_kidnapping_box_raw.npz",
+      "local_relative": "c-run/results/rgbd_bonn_kidnapping_box_raw.npz",
+      "bytes": 41422365,
+      "sha256": "438674e755607c635d092e4a9989cbcb3eb867196411c1df58e53af2845e0a17",
+      "is_metadata_zip": false
+    },
+    {
+      "remote_path": "content/vda-parallel-C/c-run/results/rgbd_bonn_person_tracking_raw.npz",
+      "local_relative": "c-run/results/rgbd_bonn_person_tracking_raw.npz",
+      "bytes": 41458695,
+      "sha256": "85e714c956024318bdf77c64152fa8ba977bf5f8adc491998a5900559395922f",
+      "is_metadata_zip": false
+    }
+  ]
+}

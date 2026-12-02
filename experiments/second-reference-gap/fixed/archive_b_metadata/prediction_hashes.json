@@ -1,0 +1,13 @@
+{
+  "zip_sha256": "ca5fcb193315a67470bec6307cc5760d42a334c2ccef6bc68d4c2b682ea5bb09",
+  "files": {
+    "rgbd_bonn_kidnapping_box_raw.npz": {
+      "sha256": "ad92162b74ab5ae61b64496a606f20df40bb2971f832b1752e42672468713110",
+      "bytes": 41427290
+    },
+    "rgbd_bonn_person_tracking_raw.npz": {
+      "sha256": "c3bdf0837c9f71ce1ecadabcc02ed77f9cc0df37ea8e333ab30542ba296c65d0",
+      "bytes": 41462387
+    }
+  }
+}

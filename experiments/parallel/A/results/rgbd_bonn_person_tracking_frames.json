@@ -1,0 +1,5182 @@
+[
+  {
+    "sample_index": 113,
+    "input": {
+      "rgb_time": 1548265893.85945,
+      "depth_time": 1548265893.8505,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265893.85945.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265893.85050.png",
+      "pair_index": 339
+    },
+    "official": {
+      "absrel": 0.1824680298151823,
+      "temporal_change_mae_m": 0.07437105607299623,
+      "valid_pixels": 271233,
+      "common_valid_pixels": 268246,
+      "latency_ms": 90.75364199998148
+    },
+    "method": {
+      "absrel": 0.1817074041598714,
+      "temporal_change_mae_m": 0.0751315230574852,
+      "valid_pixels": 271233,
+      "common_valid_pixels": 268246,
+      "latency_ms": 91.89973599995938
+    },
+    "decision": {
+      "selected_second_id": 76,
+      "reason": "distributed_support",
+      "candidates": [
+        {
+          "frame_id": 73,
+          "support_cells_by_quadrant": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "support_cells": 7,
+          "support_quadrants": 3,
+          "median_advantage": 0.016874849796295166,
+          "passes": true
+        },
+        {
+          "frame_id": 74,
+          "support_cells_by_quadrant": [
+            4,
+            2,
+            2,
+            2
+          ],
+          "support_cells": 10,
+          "support_quadrants": 4,
+          "median_advantage": 0.02875804901123047,
+          "passes": true
+        },
+        {
+          "frame_id": 75,
+          "support_cells_by_quadrant": [
+            3,
+            2,
+            3,
+            2
+          ],
+          "support_cells": 10,
+          "support_quadrants": 4,
+          "median_advantage": 0.027573108673095703,
+          "passes": true
+        },
+        {
+          "frame_id": 76,
+          "support_cells_by_quadrant": [
+            3,
+            2,
+            3,
+            2
+          ],
+          "support_cells": 10,
+          "support_quadrants": 4,
+          "median_advantage": 0.04238736629486084,
+          "passes": true
+        },
+        {
+          "frame_id": 77,
+          "support_cells_by_quadrant": [
+            3,
+            2,
+            3,
+            2
+          ],
+          "support_cells": 10,
+          "support_quadrants": 4,
+          "median_advantage": 0.029294371604919434,
+          "passes": true
+        },
+        {
+          "frame_id": 78,
+          "support_cells_by_quadrant": [
+            3,
+            2,
+            3,
+            2
+          ],
+          "support_cells": 10,
+          "support_quadrants": 4,
+          "median_advantage": 0.03761303424835205,
+          "passes": true
+        },
+        {
+          "frame_id": 79,
+          "support_cells_by_quadrant": [
+            0,
+            2,
+            1,
+            2
+          ],
+          "support_cells": 5,
+          "support_quadrants": 2,
+          "median_advantage": 0.011350452899932861,
+          "passes": false
+        },
+        {
+          "frame_id": 80,
+          "support_cells_by_quadrant": [
+            1,
+            2,
+            1,
+            2
+          ],
+          "support_cells": 6,
+          "support_quadrants": 2,
+          "median_advantage": 0.0011677742004394531,
+          "passes": false
+        },
+        {
+          "frame_id": 81,
+          "support_cells_by_quadrant": [
+            1,
+            2,
+            1,
+            3
+          ],
+          "support_cells": 7,
+          "support_quadrants": 2,
+          "median_advantage": -0.0006104707717895508,
+          "passes": false
+        },
+        {
+          "frame_id": 82,
+          "support_cells_by_quadrant": [
+            1,
+            2,
+            1,
+            3
+          ],
+          "support_cells": 7,
+          "support_quadrants": 2,
+          "median_advantage": -0.018306493759155273,
+          "passes": false
+        },
+        {
+          "frame_id": 83,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "support_cells": 5,
+          "support_quadrants": 1,
+          "median_advantage": -0.011023402214050293,
+          "passes": false
+        }
+      ],
+      "official_reference_ids": [
+        0,
+        72,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112
+      ],
+      "actual_reference_ids": [
+        0,
+        76,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112
+      ],
+      "eligible_ids": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "decode_second_ids": [
+        76
+      ],
+      "decode_calls": 1,
+      "encoder_calls": 1,
+      "cache_count_after_commit": 42
+    }
+  },
+  {
+    "sample_index": 114,
+    "input": {
+      "rgb_time": 1548265893.95997,
+      "depth_time": 1548265893.9506,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265893.95997.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265893.95060.png",
+      "pair_index": 342
+    },
+    "official": {
+      "absrel": 0.1433862014945567,
+      "temporal_change_mae_m": 0.1036871878673941,
+      "valid_pixels": 270960,
+      "common_valid_pixels": 267730,
+      "latency_ms": 88.04635100000269
+    },
+    "method": {
+      "absrel": 0.1446147158121142,
+      "temporal_change_mae_m": 0.10072922734071556,
+      "valid_pixels": 270960,
+      "common_valid_pixels": 267730,
+      "latency_ms": 93.98490199998832
+    },
+    "decision": {
+      "selected_second_id": 76,
+      "reason": "distributed_support",
+      "candidates": [
+        {
+          "frame_id": 74,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            2
+          ],
+          "support_cells": 4,
+          "support_quadrants": 1,
+          "median_advantage": 0.01470959186553955,
+          "passes": false
+        },
+        {
+          "frame_id": 75,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "support_cells": 5,
+          "support_quadrants": 1,
+          "median_advantage": 0.009234428405761719,
+          "passes": false
+        },
+        {
+          "frame_id": 76,
+          "support_cells_by_quadrant": [
+            2,
+            2,
+            1,
+            2
+          ],
+          "support_cells": 7,
+          "support_quadrants": 3,
+          "median_advantage": 0.024242818355560303,
+          "passes": true
+        },
+        {
+          "frame_id": 77,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "support_cells": 4,
+          "support_quadrants": 1,
+          "median_advantage": 0.0010532140731811523,
+          "passes": false
+        },
+        {
+          "frame_id": 78,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "support_cells": 4,
+          "support_quadrants": 1,
+          "median_advantage": -0.00014317035675048828,
+          "passes": false
+        },
+        {
+          "frame_id": 79,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": -0.03750312328338623,
+          "passes": false
+        },
+        {
+          "frame_id": 80,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": -0.04385650157928467,
+          "passes": false
+        },
+        {
+          "frame_id": 81,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": -0.03482186794281006,
+          "passes": false
+        },
+        {
+          "frame_id": 82,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            2
+          ],
+          "support_cells": 4,
+          "support_quadrants": 1,
+          "median_advantage": -0.05242478847503662,
+          "passes": false
+        },
+        {
+          "frame_id": 83,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            2
+          ],
+          "support_cells": 4,
+          "support_quadrants": 1,
+          "median_advantage": -0.05662572383880615,
+          "passes": false
+        },
+        {
+          "frame_id": 84,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            2
+          ],
+          "support_cells": 4,
+          "support_quadrants": 1,
+          "median_advantage": -0.096443772315979,
+          "passes": false
+        }
+      ],
+      "official_reference_ids": [
+        0,
+        73,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113
+      ],
+      "actual_reference_ids": [
+        0,
+        76,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113
+      ],
+      "eligible_ids": [
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84
+      ],
+      "decode_second_ids": [
+        76
+      ],
+      "decode_calls": 1,
+      "encoder_calls": 1,
+      "cache_count_after_commit": 42
+    }
+  },
+  {
+    "sample_index": 115,
+    "input": {
+      "rgb_time": 1548265894.06051,
+      "depth_time": 1548265894.05071,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265894.06051.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265894.05071.png",
+      "pair_index": 345
+    },
+    "official": {
+      "absrel": 0.11971131600907077,
+      "temporal_change_mae_m": 0.07069944297633339,
+      "valid_pixels": 270822,
+      "common_valid_pixels": 267318,
+      "latency_ms": 91.22351799999251
+    },
+    "method": {
+      "absrel": 0.12009704465472192,
+      "temporal_change_mae_m": 0.07201982100552107,
+      "valid_pixels": 270822,
+      "common_valid_pixels": 267318,
+      "latency_ms": 91.44845599996643
+    },
+    "decision": {
+      "selected_second_id": 74,
+      "reason": "insufficient_distributed_support",
+      "candidates": [
+        {
+          "frame_id": 75,
+          "support_cells_by_quadrant": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "support_cells": 0,
+          "support_quadrants": 0,
+          "median_advantage": -0.007158041000366211,
+          "passes": false
+        },
+        {
+          "frame_id": 76,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": 0.0009819865226745605,
+          "passes": false
+        },
+        {
+          "frame_id": 77,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.017284691333770752,
+          "passes": false
+        },
+        {
+          "frame_id": 78,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.025313973426818848,
+          "passes": false
+        },
+        {
+          "frame_id": 79,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.06338667869567871,
+          "passes": false
+        },
+        {
+          "frame_id": 80,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.08463704586029053,
+          "passes": false
+        },
+        {
+          "frame_id": 81,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.05604672431945801,
+          "passes": false
+        },
+        {
+          "frame_id": 82,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": -0.0558549165725708,
+          "passes": false
+        },
+        {
+          "frame_id": 83,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": -0.12248939275741577,
+          "passes": false
+        },
+        {
+          "frame_id": 84,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": -0.16785740852355957,
+          "passes": false
+        },
+        {
+          "frame_id": 85,
+          "support_cells_by_quadrant": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.15221357345581055,
+          "passes": false
+        }
+      ],
+      "official_reference_ids": [
+        0,
+        74,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114
+      ],
+      "actual_reference_ids": [
+        0,
+        74,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114
+      ],
+      "eligible_ids": [
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85
+      ],
+      "decode_second_ids": [
+        74
+      ],
+      "decode_calls": 1,
+      "encoder_calls": 1,
+      "cache_count_after_commit": 42
+    }
+  },
+  {
+    "sample_index": 116,
+    "input": {
+      "rgb_time": 1548265894.16095,
+      "depth_time": 1548265894.15081,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265894.16095.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265894.15081.png",
+      "pair_index": 348
+    },
+    "official": {
+      "absrel": 0.11325521843084162,
+      "temporal_change_mae_m": 0.046770879629090545,
+      "valid_pixels": 270803,
+      "common_valid_pixels": 267092,
+      "latency_ms": 89.2994280000039
+    },
+    "method": {
+      "absrel": 0.11343564942608632,
+      "temporal_change_mae_m": 0.046890760386276195,
+      "valid_pixels": 270803,
+      "common_valid_pixels": 267092,
+      "latency_ms": 89.13791499992385
+    },
+    "decision": {
+      "selected_second_id": 75,
+      "reason": "insufficient_distributed_support",
+      "candidates": [
+        {
+          "frame_id": 76,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": 0.002669811248779297,
+          "passes": false
+        },
+        {
+          "frame_id": 77,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": -0.012987971305847168,
+          "passes": false
+        },
+        {
+          "frame_id": 78,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            2
+          ],
+          "support_cells": 4,
+          "support_quadrants": 1,
+          "median_advantage": -0.021866917610168457,
+          "passes": false
+        },
+        {
+          "frame_id": 79,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": -0.05478334426879883,
+          "passes": false
+        },
+        {
+          "frame_id": 80,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.05902963876724243,
+          "passes": false
+        },
+        {
+          "frame_id": 81,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": -0.06143391132354736,
+          "passes": false
+        },
+        {
+          "frame_id": 82,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": -0.08085781335830688,
+          "passes": false
+        },
+        {
+          "frame_id": 83,
+          "support_cells_by_quadrant": [
+            1,
+            2,
+            0,
+            2
+          ],
+          "support_cells": 5,
+          "support_quadrants": 2,
+          "median_advantage": -0.08592182397842407,
+          "passes": false
+        },
+        {
+          "frame_id": 84,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            2
+          ],
+          "support_cells": 4,
+          "support_quadrants": 1,
+          "median_advantage": -0.12287294864654541,
+          "passes": false
+        },
+        {
+          "frame_id": 85,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            2
+          ],
+          "support_cells": 4,
+          "support_quadrants": 1,
+          "median_advantage": -0.14872926473617554,
+          "passes": false
+        },
+        {
+          "frame_id": 86,
+          "support_cells_by_quadrant": [
+            1,
+            2,
+            0,
+            2
+          ],
+          "support_cells": 5,
+          "support_quadrants": 2,
+          "median_advantage": -0.13764166831970215,
+          "passes": false
+        }
+      ],
+      "official_reference_ids": [
+        0,
+        75,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115
+      ],
+      "actual_reference_ids": [
+        0,
+        75,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115
+      ],
+      "eligible_ids": [
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+      ],
+      "decode_second_ids": [
+        75
+      ],
+      "decode_calls": 1,
+      "encoder_calls": 1,
+      "cache_count_after_commit": 42
+    }
+  },
+  {
+    "sample_index": 117,
+    "input": {
+      "rgb_time": 1548265894.26122,
+      "depth_time": 1548265894.25092,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265894.26122.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265894.25092.png",
+      "pair_index": 351
+    },
+    "official": {
+      "absrel": 0.10968385704498736,
+      "temporal_change_mae_m": 0.042612794124742004,
+      "valid_pixels": 271362,
+      "common_valid_pixels": 267562,
+      "latency_ms": 89.08035100000689
+    },
+    "method": {
+      "absrel": 0.10979644994709141,
+      "temporal_change_mae_m": 0.04266452984555021,
+      "valid_pixels": 271362,
+      "common_valid_pixels": 267562,
+      "latency_ms": 90.8425800000714
+    },
+    "decision": {
+      "selected_second_id": 76,
+      "reason": "insufficient_distributed_support",
+      "candidates": [
+        {
+          "frame_id": 77,
+          "support_cells_by_quadrant": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "support_cells": 0,
+          "support_quadrants": 0,
+          "median_advantage": -0.015612542629241943,
+          "passes": false
+        },
+        {
+          "frame_id": 78,
+          "support_cells_by_quadrant": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "support_cells": 0,
+          "support_quadrants": 0,
+          "median_advantage": -0.026706397533416748,
+          "passes": false
+        },
+        {
+          "frame_id": 79,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 1,
+          "support_quadrants": 0,
+          "median_advantage": -0.05512946844100952,
+          "passes": false
+        },
+        {
+          "frame_id": 80,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 1,
+          "support_quadrants": 0,
+          "median_advantage": -0.06764465570449829,
+          "passes": false
+        },
+        {
+          "frame_id": 81,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": -0.06559252738952637,
+          "passes": false
+        },
+        {
+          "frame_id": 82,
+          "support_cells_by_quadrant": [
+            1,
+            2,
+            0,
+            1
+          ],
+          "support_cells": 4,
+          "support_quadrants": 1,
+          "median_advantage": -0.062355756759643555,
+          "passes": false
+        },
+        {
+          "frame_id": 83,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": -0.07271003723144531,
+          "passes": false
+        },
+        {
+          "frame_id": 84,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": -0.11437886953353882,
+          "passes": false
+        },
+        {
+          "frame_id": 85,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.16005998849868774,
+          "passes": false
+        },
+        {
+          "frame_id": 86,
+          "support_cells_by_quadrant": [
+            1,
+            2,
+            0,
+            1
+          ],
+          "support_cells": 4,
+          "support_quadrants": 1,
+          "median_advantage": -0.14750438928604126,
+          "passes": false
+        },
+        {
+          "frame_id": 87,
+          "support_cells_by_quadrant": [
+            1,
+            2,
+            0,
+            1
+          ],
+          "support_cells": 4,
+          "support_quadrants": 1,
+          "median_advantage": -0.14241421222686768,
+          "passes": false
+        }
+      ],
+      "official_reference_ids": [
+        0,
+        76,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116
+      ],
+      "actual_reference_ids": [
+        0,
+        76,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116
+      ],
+      "eligible_ids": [
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87
+      ],
+      "decode_second_ids": [
+        76
+      ],
+      "decode_calls": 1,
+      "encoder_calls": 1,
+      "cache_count_after_commit": 42
+    }
+  },
+  {
+    "sample_index": 118,
+    "input": {
+      "rgb_time": 1548265894.36192,
+      "depth_time": 1548265894.35103,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265894.36192.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265894.35103.png",
+      "pair_index": 354
+    },
+    "official": {
+      "absrel": 0.11688345461253441,
+      "temporal_change_mae_m": 0.046249487604007884,
+      "valid_pixels": 270893,
+      "common_valid_pixels": 267540,
+      "latency_ms": 99.89887599999747
+    },
+    "method": {
+      "absrel": 0.1169687355459253,
+      "temporal_change_mae_m": 0.04622572137534378,
+      "valid_pixels": 270893,
+      "common_valid_pixels": 267540,
+      "latency_ms": 91.4954109999826
+    },
+    "decision": {
+      "selected_second_id": 77,
+      "reason": "insufficient_distributed_support",
+      "candidates": [
+        {
+          "frame_id": 78,
+          "support_cells_by_quadrant": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "support_cells": 0,
+          "support_quadrants": 0,
+          "median_advantage": -0.010007917881011963,
+          "passes": false
+        },
+        {
+          "frame_id": 79,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 1,
+          "support_quadrants": 0,
+          "median_advantage": -0.042414963245391846,
+          "passes": false
+        },
+        {
+          "frame_id": 80,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": -0.04990577697753906,
+          "passes": false
+        },
+        {
+          "frame_id": 81,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": -0.05594569444656372,
+          "passes": false
+        },
+        {
+          "frame_id": 82,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": -0.07681059837341309,
+          "passes": false
+        },
+        {
+          "frame_id": 83,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": -0.06479758024215698,
+          "passes": false
+        },
+        {
+          "frame_id": 84,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.1073804497718811,
+          "passes": false
+        },
+        {
+          "frame_id": 85,
+          "support_cells_by_quadrant": [
+            1,
+            2,
+            0,
+            0
+          ],
+          "support_cells": 3,
+          "support_quadrants": 1,
+          "median_advantage": -0.1141200065612793,
+          "passes": false
+        },
+        {
+          "frame_id": 86,
+          "support_cells_by_quadrant": [
+            1,
+            2,
+            0,
+            0
+          ],
+          "support_cells": 3,
+          "support_quadrants": 1,
+          "median_advantage": -0.10313671827316284,
+          "passes": false
+        },
+        {
+          "frame_id": 87,
+          "support_cells_by_quadrant": [
+            1,
+            2,
+            0,
+            0
+          ],
+          "support_cells": 3,
+          "support_quadrants": 1,
+          "median_advantage": -0.08788210153579712,
+          "passes": false
+        },
+        {
+          "frame_id": 88,
+          "support_cells_by_quadrant": [
+            1,
+            2,
+            0,
+            0
+          ],
+          "support_cells": 3,
+          "support_quadrants": 1,
+          "median_advantage": -0.07832127809524536,
+          "passes": false
+        }
+      ],
+      "official_reference_ids": [
+        0,
+        77,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117
+      ],
+      "actual_reference_ids": [
+        0,
+        77,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117
+      ],
+      "eligible_ids": [
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88
+      ],
+      "decode_second_ids": [
+        77
+      ],
+      "decode_calls": 1,
+      "encoder_calls": 1,
+      "cache_count_after_commit": 42
+    }
+  },
+  {
+    "sample_index": 119,
+    "input": {
+      "rgb_time": 1548265894.46246,
+      "depth_time": 1548265894.45115,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265894.46246.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265894.45115.png",
+      "pair_index": 357
+    },
+    "official": {
+      "absrel": 0.11222920440462582,
+      "temporal_change_mae_m": 0.04314657277733405,
+      "valid_pixels": 271542,
+      "common_valid_pixels": 267920,
+      "latency_ms": 89.088390000029
+    },
+    "method": {
+      "absrel": 0.11228736399633758,
+      "temporal_change_mae_m": 0.043166027701806275,
+      "valid_pixels": 271542,
+      "common_valid_pixels": 267920,
+      "latency_ms": 92.32706800003143
+    },
+    "decision": {
+      "selected_second_id": 78,
+      "reason": "insufficient_distributed_support",
+      "candidates": [
+        {
+          "frame_id": 79,
+          "support_cells_by_quadrant": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "support_cells": 0,
+          "support_quadrants": 0,
+          "median_advantage": -0.02558082342147827,
+          "passes": false
+        },
+        {
+          "frame_id": 80,
+          "support_cells_by_quadrant": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "support_cells": 0,
+          "support_quadrants": 0,
+          "median_advantage": -0.03297078609466553,
+          "passes": false
+        },
+        {
+          "frame_id": 81,
+          "support_cells_by_quadrant": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "support_cells": 1,
+          "support_quadrants": 0,
+          "median_advantage": -0.05002272129058838,
+          "passes": false
+        },
+        {
+          "frame_id": 82,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": -0.060496509075164795,
+          "passes": false
+        },
+        {
+          "frame_id": 83,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.07064354419708252,
+          "passes": false
+        },
+        {
+          "frame_id": 84,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.08866465091705322,
+          "passes": false
+        },
+        {
+          "frame_id": 85,
+          "support_cells_by_quadrant": [
+            1,
+            2,
+            0,
+            0
+          ],
+          "support_cells": 3,
+          "support_quadrants": 1,
+          "median_advantage": -0.07310521602630615,
+          "passes": false
+        },
+        {
+          "frame_id": 86,
+          "support_cells_by_quadrant": [
+            1,
+            2,
+            0,
+            0
+          ],
+          "support_cells": 3,
+          "support_quadrants": 1,
+          "median_advantage": -0.06243753433227539,
+          "passes": false
+        },
+        {
+          "frame_id": 87,
+          "support_cells_by_quadrant": [
+            1,
+            2,
+            0,
+            0
+          ],
+          "support_cells": 3,
+          "support_quadrants": 1,
+          "median_advantage": -0.061537325382232666,
+          "passes": false
+        },
+        {
+          "frame_id": 88,
+          "support_cells_by_quadrant": [
+            1,
+            2,
+            0,
+            0
+          ],
+          "support_cells": 3,
+          "support_quadrants": 1,
+          "median_advantage": -0.05696672201156616,
+          "passes": false
+        },
+        {
+          "frame_id": 89,
+          "support_cells_by_quadrant": [
+            1,
+            2,
+            0,
+            0
+          ],
+          "support_cells": 3,
+          "support_quadrants": 1,
+          "median_advantage": -0.04725736379623413,
+          "passes": false
+        }
+      ],
+      "official_reference_ids": [
+        0,
+        78,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118
+      ],
+      "actual_reference_ids": [
+        0,
+        78,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118
+      ],
+      "eligible_ids": [
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89
+      ],
+      "decode_second_ids": [
+        78
+      ],
+      "decode_calls": 1,
+      "encoder_calls": 1,
+      "cache_count_after_commit": 42
+    }
+  },
+  {
+    "sample_index": 120,
+    "input": {
+      "rgb_time": 1548265894.56297,
+      "depth_time": 1548265894.55122,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265894.56297.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265894.55122.png",
+      "pair_index": 360
+    },
+    "official": {
+      "absrel": 0.10678603859734011,
+      "temporal_change_mae_m": 0.05426157490272195,
+      "valid_pixels": 272249,
+      "common_valid_pixels": 269311,
+      "latency_ms": 89.42342300008477
+    },
+    "method": {
+      "absrel": 0.10683940349645939,
+      "temporal_change_mae_m": 0.05428204355282071,
+      "valid_pixels": 272249,
+      "common_valid_pixels": 269311,
+      "latency_ms": 91.13198900001862
+    },
+    "decision": {
+      "selected_second_id": 79,
+      "reason": "insufficient_distributed_support",
+      "candidates": [
+        {
+          "frame_id": 80,
+          "support_cells_by_quadrant": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "support_cells": 1,
+          "support_quadrants": 0,
+          "median_advantage": -0.007536709308624268,
+          "passes": false
+        },
+        {
+          "frame_id": 81,
+          "support_cells_by_quadrant": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "support_cells": 1,
+          "support_quadrants": 0,
+          "median_advantage": -0.026690244674682617,
+          "passes": false
+        },
+        {
+          "frame_id": 82,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.03227651119232178,
+          "passes": false
+        },
+        {
+          "frame_id": 83,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.021164357662200928,
+          "passes": false
+        },
+        {
+          "frame_id": 84,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.02311694622039795,
+          "passes": false
+        },
+        {
+          "frame_id": 85,
+          "support_cells_by_quadrant": [
+            2,
+            1,
+            1,
+            0
+          ],
+          "support_cells": 4,
+          "support_quadrants": 1,
+          "median_advantage": -0.04488363862037659,
+          "passes": false
+        },
+        {
+          "frame_id": 86,
+          "support_cells_by_quadrant": [
+            2,
+            2,
+            2,
+            0
+          ],
+          "support_cells": 6,
+          "support_quadrants": 3,
+          "median_advantage": -0.03301692008972168,
+          "passes": false
+        },
+        {
+          "frame_id": 87,
+          "support_cells_by_quadrant": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "support_cells": 7,
+          "support_quadrants": 3,
+          "median_advantage": -0.03477048873901367,
+          "passes": false
+        },
+        {
+          "frame_id": 88,
+          "support_cells_by_quadrant": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "support_cells": 6,
+          "support_quadrants": 2,
+          "median_advantage": -0.03691914677619934,
+          "passes": false
+        },
+        {
+          "frame_id": 89,
+          "support_cells_by_quadrant": [
+            2,
+            2,
+            1,
+            0
+          ],
+          "support_cells": 5,
+          "support_quadrants": 2,
+          "median_advantage": -0.05070263147354126,
+          "passes": false
+        },
+        {
+          "frame_id": 90,
+          "support_cells_by_quadrant": [
+            2,
+            1,
+            2,
+            1
+          ],
+          "support_cells": 6,
+          "support_quadrants": 2,
+          "median_advantage": -0.04877829551696777,
+          "passes": false
+        }
+      ],
+      "official_reference_ids": [
+        0,
+        79,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119
+      ],
+      "actual_reference_ids": [
+        0,
+        79,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119
+      ],
+      "eligible_ids": [
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "decode_second_ids": [
+        79
+      ],
+      "decode_calls": 1,
+      "encoder_calls": 1,
+      "cache_count_after_commit": 42
+    }
+  },
+  {
+    "sample_index": 121,
+    "input": {
+      "rgb_time": 1548265894.66367,
+      "depth_time": 1548265894.65137,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265894.66367.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265894.65137.png",
+      "pair_index": 363
+    },
+    "official": {
+      "absrel": 0.10449294409479565,
+      "temporal_change_mae_m": 0.042479257298205016,
+      "valid_pixels": 271956,
+      "common_valid_pixels": 269825,
+      "latency_ms": 89.2261060000692
+    },
+    "method": {
+      "absrel": 0.10452849740110169,
+      "temporal_change_mae_m": 0.042504255514391215,
+      "valid_pixels": 271956,
+      "common_valid_pixels": 269825,
+      "latency_ms": 92.24331899997651
+    },
+    "decision": {
+      "selected_second_id": 80,
+      "reason": "insufficient_distributed_support",
+      "candidates": [
+        {
+          "frame_id": 81,
+          "support_cells_by_quadrant": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "support_cells": 0,
+          "support_quadrants": 0,
+          "median_advantage": -0.011548876762390137,
+          "passes": false
+        },
+        {
+          "frame_id": 82,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 1,
+          "support_quadrants": 0,
+          "median_advantage": -0.018968582153320312,
+          "passes": false
+        },
+        {
+          "frame_id": 83,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": -0.021384716033935547,
+          "passes": false
+        },
+        {
+          "frame_id": 84,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": -0.04672509431838989,
+          "passes": false
+        },
+        {
+          "frame_id": 85,
+          "support_cells_by_quadrant": [
+            2,
+            1,
+            2,
+            0
+          ],
+          "support_cells": 5,
+          "support_quadrants": 2,
+          "median_advantage": -0.07126271724700928,
+          "passes": false
+        },
+        {
+          "frame_id": 86,
+          "support_cells_by_quadrant": [
+            2,
+            1,
+            2,
+            1
+          ],
+          "support_cells": 6,
+          "support_quadrants": 2,
+          "median_advantage": -0.06152141094207764,
+          "passes": false
+        },
+        {
+          "frame_id": 87,
+          "support_cells_by_quadrant": [
+            2,
+            1,
+            2,
+            1
+          ],
+          "support_cells": 6,
+          "support_quadrants": 2,
+          "median_advantage": -0.06222963333129883,
+          "passes": false
+        },
+        {
+          "frame_id": 88,
+          "support_cells_by_quadrant": [
+            2,
+            1,
+            2,
+            1
+          ],
+          "support_cells": 6,
+          "support_quadrants": 2,
+          "median_advantage": -0.0618443489074707,
+          "passes": false
+        },
+        {
+          "frame_id": 89,
+          "support_cells_by_quadrant": [
+            2,
+            1,
+            2,
+            1
+          ],
+          "support_cells": 6,
+          "support_quadrants": 2,
+          "median_advantage": -0.07546797394752502,
+          "passes": false
+        },
+        {
+          "frame_id": 90,
+          "support_cells_by_quadrant": [
+            2,
+            1,
+            2,
+            1
+          ],
+          "support_cells": 6,
+          "support_quadrants": 2,
+          "median_advantage": -0.07328006625175476,
+          "passes": false
+        },
+        {
+          "frame_id": 91,
+          "support_cells_by_quadrant": [
+            2,
+            0,
+            2,
+            1
+          ],
+          "support_cells": 5,
+          "support_quadrants": 2,
+          "median_advantage": -0.0766853392124176,
+          "passes": false
+        }
+      ],
+      "official_reference_ids": [
+        0,
+        80,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "actual_reference_ids": [
+        0,
+        80,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "eligible_ids": [
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91
+      ],
+      "decode_second_ids": [
+        80
+      ],
+      "decode_calls": 1,
+      "encoder_calls": 1,
+      "cache_count_after_commit": 42
+    }
+  },
+  {
+    "sample_index": 122,
+    "input": {
+      "rgb_time": 1548265894.76428,
+      "depth_time": 1548265894.75144,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265894.76428.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265894.75144.png",
+      "pair_index": 366
+    },
+    "official": {
+      "absrel": 0.09056332995306202,
+      "temporal_change_mae_m": 0.04896876991154381,
+      "valid_pixels": 271949,
+      "common_valid_pixels": 269798,
+      "latency_ms": 91.0446849999289
+    },
+    "method": {
+      "absrel": 0.09057926015710241,
+      "temporal_change_mae_m": 0.04899546618548691,
+      "valid_pixels": 271949,
+      "common_valid_pixels": 269798,
+      "latency_ms": 89.46454400006587
+    },
+    "decision": {
+      "selected_second_id": 81,
+      "reason": "insufficient_distributed_support",
+      "candidates": [
+        {
+          "frame_id": 82,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 1,
+          "support_quadrants": 0,
+          "median_advantage": -0.013433575630187988,
+          "passes": false
+        },
+        {
+          "frame_id": 83,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            2,
+            1
+          ],
+          "support_cells": 5,
+          "support_quadrants": 1,
+          "median_advantage": -0.022571563720703125,
+          "passes": false
+        },
+        {
+          "frame_id": 84,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            2,
+            1
+          ],
+          "support_cells": 5,
+          "support_quadrants": 1,
+          "median_advantage": -0.04187041521072388,
+          "passes": false
+        },
+        {
+          "frame_id": 85,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            2,
+            1
+          ],
+          "support_cells": 5,
+          "support_quadrants": 1,
+          "median_advantage": -0.06438645720481873,
+          "passes": false
+        },
+        {
+          "frame_id": 86,
+          "support_cells_by_quadrant": [
+            2,
+            1,
+            2,
+            1
+          ],
+          "support_cells": 6,
+          "support_quadrants": 2,
+          "median_advantage": -0.055570513010025024,
+          "passes": false
+        },
+        {
+          "frame_id": 87,
+          "support_cells_by_quadrant": [
+            2,
+            1,
+            2,
+            1
+          ],
+          "support_cells": 6,
+          "support_quadrants": 2,
+          "median_advantage": -0.05621743202209473,
+          "passes": false
+        },
+        {
+          "frame_id": 88,
+          "support_cells_by_quadrant": [
+            2,
+            1,
+            2,
+            1
+          ],
+          "support_cells": 6,
+          "support_quadrants": 2,
+          "median_advantage": -0.05714598298072815,
+          "passes": false
+        },
+        {
+          "frame_id": 89,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            2,
+            1
+          ],
+          "support_cells": 5,
+          "support_quadrants": 1,
+          "median_advantage": -0.07090845704078674,
+          "passes": false
+        },
+        {
+          "frame_id": 90,
+          "support_cells_by_quadrant": [
+            2,
+            1,
+            2,
+            1
+          ],
+          "support_cells": 6,
+          "support_quadrants": 2,
+          "median_advantage": -0.06856310367584229,
+          "passes": false
+        },
+        {
+          "frame_id": 91,
+          "support_cells_by_quadrant": [
+            2,
+            0,
+            2,
+            1
+          ],
+          "support_cells": 5,
+          "support_quadrants": 2,
+          "median_advantage": -0.06946313381195068,
+          "passes": false
+        },
+        {
+          "frame_id": 92,
+          "support_cells_by_quadrant": [
+            2,
+            0,
+            2,
+            1
+          ],
+          "support_cells": 5,
+          "support_quadrants": 2,
+          "median_advantage": -0.05718529224395752,
+          "passes": false
+        }
+      ],
+      "official_reference_ids": [
+        0,
+        81,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121
+      ],
+      "actual_reference_ids": [
+        0,
+        81,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121
+      ],
+      "eligible_ids": [
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92
+      ],
+      "decode_second_ids": [
+        81
+      ],
+      "decode_calls": 1,
+      "encoder_calls": 1,
+      "cache_count_after_commit": 42
+    }
+  },
+  {
+    "sample_index": 123,
+    "input": {
+      "rgb_time": 1548265894.86467,
+      "depth_time": 1548265894.85153,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265894.86467.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265894.85153.png",
+      "pair_index": 369
+    },
+    "official": {
+      "absrel": 0.07573803547482709,
+      "temporal_change_mae_m": 0.051713857226954436,
+      "valid_pixels": 271877,
+      "common_valid_pixels": 269865,
+      "latency_ms": 90.4808379999622
+    },
+    "method": {
+      "absrel": 0.07574655968343773,
+      "temporal_change_mae_m": 0.051722425569995095,
+      "valid_pixels": 271877,
+      "common_valid_pixels": 269865,
+      "latency_ms": 89.25792400009414
+    },
+    "decision": {
+      "selected_second_id": 82,
+      "reason": "insufficient_distributed_support",
+      "candidates": [
+        {
+          "frame_id": 83,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": -0.007177531719207764,
+          "passes": false
+        },
+        {
+          "frame_id": 84,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "support_cells": 4,
+          "support_quadrants": 0,
+          "median_advantage": -0.037570297718048096,
+          "passes": false
+        },
+        {
+          "frame_id": 85,
+          "support_cells_by_quadrant": [
+            2,
+            1,
+            2,
+            1
+          ],
+          "support_cells": 6,
+          "support_quadrants": 2,
+          "median_advantage": -0.05444777011871338,
+          "passes": false
+        },
+        {
+          "frame_id": 86,
+          "support_cells_by_quadrant": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "support_cells": 7,
+          "support_quadrants": 3,
+          "median_advantage": -0.05130147933959961,
+          "passes": false
+        },
+        {
+          "frame_id": 87,
+          "support_cells_by_quadrant": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "support_cells": 7,
+          "support_quadrants": 3,
+          "median_advantage": -0.05230557918548584,
+          "passes": false
+        },
+        {
+          "frame_id": 88,
+          "support_cells_by_quadrant": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "support_cells": 6,
+          "support_quadrants": 2,
+          "median_advantage": -0.052984029054641724,
+          "passes": false
+        },
+        {
+          "frame_id": 89,
+          "support_cells_by_quadrant": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "support_cells": 7,
+          "support_quadrants": 3,
+          "median_advantage": -0.06730780005455017,
+          "passes": false
+        },
+        {
+          "frame_id": 90,
+          "support_cells_by_quadrant": [
+            2,
+            0,
+            2,
+            1
+          ],
+          "support_cells": 5,
+          "support_quadrants": 2,
+          "median_advantage": -0.06350263953208923,
+          "passes": false
+        },
+        {
+          "frame_id": 91,
+          "support_cells_by_quadrant": [
+            2,
+            0,
+            2,
+            1
+          ],
+          "support_cells": 5,
+          "support_quadrants": 2,
+          "median_advantage": -0.06512641906738281,
+          "passes": false
+        },
+        {
+          "frame_id": 92,
+          "support_cells_by_quadrant": [
+            2,
+            0,
+            2,
+            1
+          ],
+          "support_cells": 5,
+          "support_quadrants": 2,
+          "median_advantage": -0.035021185874938965,
+          "passes": false
+        },
+        {
+          "frame_id": 93,
+          "support_cells_by_quadrant": [
+            2,
+            0,
+            2,
+            2
+          ],
+          "support_cells": 6,
+          "support_quadrants": 3,
+          "median_advantage": -0.053346216678619385,
+          "passes": false
+        }
+      ],
+      "official_reference_ids": [
+        0,
+        82,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122
+      ],
+      "actual_reference_ids": [
+        0,
+        82,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122
+      ],
+      "eligible_ids": [
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93
+      ],
+      "decode_second_ids": [
+        82
+      ],
+      "decode_calls": 1,
+      "encoder_calls": 1,
+      "cache_count_after_commit": 42
+    }
+  },
+  {
+    "sample_index": 124,
+    "input": {
+      "rgb_time": 1548265894.96536,
+      "depth_time": 1548265894.95164,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265894.96536.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265894.95164.png",
+      "pair_index": 372
+    },
+    "official": {
+      "absrel": 0.07019153934262776,
+      "temporal_change_mae_m": 0.04058519767909566,
+      "valid_pixels": 272485,
+      "common_valid_pixels": 270380,
+      "latency_ms": 89.99824800002898
+    },
+    "method": {
+      "absrel": 0.07019369528653822,
+      "temporal_change_mae_m": 0.040593881073468535,
+      "valid_pixels": 272485,
+      "common_valid_pixels": 270380,
+      "latency_ms": 89.67313699997703
+    },
+    "decision": {
+      "selected_second_id": 83,
+      "reason": "insufficient_distributed_support",
+      "candidates": [
+        {
+          "frame_id": 84,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 1,
+          "support_quadrants": 0,
+          "median_advantage": -0.02294611930847168,
+          "passes": false
+        },
+        {
+          "frame_id": 85,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.03177407383918762,
+          "passes": false
+        },
+        {
+          "frame_id": 86,
+          "support_cells_by_quadrant": [
+            1,
+            2,
+            1,
+            0
+          ],
+          "support_cells": 4,
+          "support_quadrants": 1,
+          "median_advantage": -0.02091735601425171,
+          "passes": false
+        },
+        {
+          "frame_id": 87,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "support_cells": 4,
+          "support_quadrants": 0,
+          "median_advantage": -0.03277343511581421,
+          "passes": false
+        },
+        {
+          "frame_id": 88,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "support_cells": 4,
+          "support_quadrants": 0,
+          "median_advantage": -0.036272019147872925,
+          "passes": false
+        },
+        {
+          "frame_id": 89,
+          "support_cells_by_quadrant": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.0455893874168396,
+          "passes": false
+        },
+        {
+          "frame_id": 90,
+          "support_cells_by_quadrant": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": -0.025360703468322754,
+          "passes": false
+        },
+        {
+          "frame_id": 91,
+          "support_cells_by_quadrant": [
+            2,
+            0,
+            1,
+            1
+          ],
+          "support_cells": 4,
+          "support_quadrants": 1,
+          "median_advantage": -0.03179377317428589,
+          "passes": false
+        },
+        {
+          "frame_id": 92,
+          "support_cells_by_quadrant": [
+            2,
+            0,
+            1,
+            1
+          ],
+          "support_cells": 4,
+          "support_quadrants": 1,
+          "median_advantage": -0.03198808431625366,
+          "passes": false
+        },
+        {
+          "frame_id": 93,
+          "support_cells_by_quadrant": [
+            2,
+            0,
+            0,
+            2
+          ],
+          "support_cells": 4,
+          "support_quadrants": 2,
+          "median_advantage": -0.04335698485374451,
+          "passes": false
+        },
+        {
+          "frame_id": 94,
+          "support_cells_by_quadrant": [
+            2,
+            0,
+            1,
+            2
+          ],
+          "support_cells": 5,
+          "support_quadrants": 2,
+          "median_advantage": -0.036976158618927,
+          "passes": false
+        }
+      ],
+      "official_reference_ids": [
+        0,
+        83,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123
+      ],
+      "actual_reference_ids": [
+        0,
+        83,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123
+      ],
+      "eligible_ids": [
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94
+      ],
+      "decode_second_ids": [
+        83
+      ],
+      "decode_calls": 1,
+      "encoder_calls": 1,
+      "cache_count_after_commit": 42
+    }
+  },
+  {
+    "sample_index": 125,
+    "input": {
+      "rgb_time": 1548265895.06591,
+      "depth_time": 1548265895.05175,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265895.06591.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265895.05175.png",
+      "pair_index": 375
+    },
+    "official": {
+      "absrel": 0.06755907228122365,
+      "temporal_change_mae_m": 0.03491024737628682,
+      "valid_pixels": 272038,
+      "common_valid_pixels": 270430,
+      "latency_ms": 90.84013400001822
+    },
+    "method": {
+      "absrel": 0.06756292859427145,
+      "temporal_change_mae_m": 0.03491322578795683,
+      "valid_pixels": 272038,
+      "common_valid_pixels": 270430,
+      "latency_ms": 92.6915510000299
+    },
+    "decision": {
+      "selected_second_id": 84,
+      "reason": "insufficient_distributed_support",
+      "candidates": [
+        {
+          "frame_id": 85,
+          "support_cells_by_quadrant": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "support_cells": 1,
+          "support_quadrants": 0,
+          "median_advantage": -0.008025884628295898,
+          "passes": false
+        },
+        {
+          "frame_id": 86,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.005633115768432617,
+          "passes": false
+        },
+        {
+          "frame_id": 87,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.006090760231018066,
+          "passes": false
+        },
+        {
+          "frame_id": 88,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.0022495388984680176,
+          "passes": false
+        },
+        {
+          "frame_id": 89,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.019094645977020264,
+          "passes": false
+        },
+        {
+          "frame_id": 90,
+          "support_cells_by_quadrant": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": 0.00019091367721557617,
+          "passes": false
+        },
+        {
+          "frame_id": 91,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": -0.005994021892547607,
+          "passes": false
+        },
+        {
+          "frame_id": 92,
+          "support_cells_by_quadrant": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.004978656768798828,
+          "passes": false
+        },
+        {
+          "frame_id": 93,
+          "support_cells_by_quadrant": [
+            1,
+            0,
+            0,
+            2
+          ],
+          "support_cells": 3,
+          "support_quadrants": 1,
+          "median_advantage": 0.0017871260643005371,
+          "passes": false
+        },
+        {
+          "frame_id": 94,
+          "support_cells_by_quadrant": [
+            1,
+            0,
+            0,
+            2
+          ],
+          "support_cells": 3,
+          "support_quadrants": 1,
+          "median_advantage": 0.008243203163146973,
+          "passes": false
+        },
+        {
+          "frame_id": 95,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            2
+          ],
+          "support_cells": 4,
+          "support_quadrants": 1,
+          "median_advantage": -0.000774383544921875,
+          "passes": false
+        }
+      ],
+      "official_reference_ids": [
+        0,
+        84,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124
+      ],
+      "actual_reference_ids": [
+        0,
+        84,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124
+      ],
+      "eligible_ids": [
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "decode_second_ids": [
+        84
+      ],
+      "decode_calls": 1,
+      "encoder_calls": 1,
+      "cache_count_after_commit": 42
+    }
+  },
+  {
+    "sample_index": 126,
+    "input": {
+      "rgb_time": 1548265895.16646,
+      "depth_time": 1548265895.15186,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265895.16646.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265895.15186.png",
+      "pair_index": 378
+    },
+    "official": {
+      "absrel": 0.07924255144058528,
+      "temporal_change_mae_m": 0.04138942943256455,
+      "valid_pixels": 271329,
+      "common_valid_pixels": 269682,
+      "latency_ms": 96.61540399997648
+    },
+    "method": {
+      "absrel": 0.07923966955754312,
+      "temporal_change_mae_m": 0.04138274456998,
+      "valid_pixels": 271329,
+      "common_valid_pixels": 269682,
+      "latency_ms": 94.84072899999774
+    },
+    "decision": {
+      "selected_second_id": 85,
+      "reason": "insufficient_distributed_support",
+      "candidates": [
+        {
+          "frame_id": 86,
+          "support_cells_by_quadrant": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "support_cells": 0,
+          "support_quadrants": 0,
+          "median_advantage": 0.006076425313949585,
+          "passes": false
+        },
+        {
+          "frame_id": 87,
+          "support_cells_by_quadrant": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": 0.006740272045135498,
+          "passes": false
+        },
+        {
+          "frame_id": 88,
+          "support_cells_by_quadrant": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": 0.003981113433837891,
+          "passes": false
+        },
+        {
+          "frame_id": 89,
+          "support_cells_by_quadrant": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": 0.003524184226989746,
+          "passes": false
+        },
+        {
+          "frame_id": 90,
+          "support_cells_by_quadrant": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": 0.006386935710906982,
+          "passes": false
+        },
+        {
+          "frame_id": 91,
+          "support_cells_by_quadrant": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": 0.015200555324554443,
+          "passes": false
+        },
+        {
+          "frame_id": 92,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": 0.018627285957336426,
+          "passes": false
+        },
+        {
+          "frame_id": 93,
+          "support_cells_by_quadrant": [
+            2,
+            1,
+            0,
+            2
+          ],
+          "support_cells": 5,
+          "support_quadrants": 2,
+          "median_advantage": 0.015880733728408813,
+          "passes": false
+        },
+        {
+          "frame_id": 94,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            2
+          ],
+          "support_cells": 4,
+          "support_quadrants": 1,
+          "median_advantage": 0.01604709029197693,
+          "passes": false
+        },
+        {
+          "frame_id": 95,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            2
+          ],
+          "support_cells": 4,
+          "support_quadrants": 1,
+          "median_advantage": 0.003232121467590332,
+          "passes": false
+        },
+        {
+          "frame_id": 96,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            2
+          ],
+          "support_cells": 4,
+          "support_quadrants": 1,
+          "median_advantage": 0.0017171800136566162,
+          "passes": false
+        }
+      ],
+      "official_reference_ids": [
+        0,
+        85,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125
+      ],
+      "actual_reference_ids": [
+        0,
+        85,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125
+      ],
+      "eligible_ids": [
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96
+      ],
+      "decode_second_ids": [
+        85
+      ],
+      "decode_calls": 1,
+      "encoder_calls": 1,
+      "cache_count_after_commit": 42
+    }
+  },
+  {
+    "sample_index": 127,
+    "input": {
+      "rgb_time": 1548265895.26712,
+      "depth_time": 1548265895.25197,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265895.26712.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265895.25197.png",
+      "pair_index": 381
+    },
+    "official": {
+      "absrel": 0.07274570131935386,
+      "temporal_change_mae_m": 0.03267157813160399,
+      "valid_pixels": 272064,
+      "common_valid_pixels": 270015,
+      "latency_ms": 83.86214300003303
+    },
+    "method": {
+      "absrel": 0.07274128899988742,
+      "temporal_change_mae_m": 0.03267673476803722,
+      "valid_pixels": 272064,
+      "common_valid_pixels": 270015,
+      "latency_ms": 91.93604699999014
+    },
+    "decision": {
+      "selected_second_id": 86,
+      "reason": "insufficient_distributed_support",
+      "candidates": [
+        {
+          "frame_id": 87,
+          "support_cells_by_quadrant": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "support_cells": 0,
+          "support_quadrants": 0,
+          "median_advantage": -0.0025003552436828613,
+          "passes": false
+        },
+        {
+          "frame_id": 88,
+          "support_cells_by_quadrant": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "support_cells": 0,
+          "support_quadrants": 0,
+          "median_advantage": -0.0049169063568115234,
+          "passes": false
+        },
+        {
+          "frame_id": 89,
+          "support_cells_by_quadrant": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "support_cells": 1,
+          "support_quadrants": 0,
+          "median_advantage": -0.008050203323364258,
+          "passes": false
+        },
+        {
+          "frame_id": 90,
+          "support_cells_by_quadrant": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.00010603666305541992,
+          "passes": false
+        },
+        {
+          "frame_id": 91,
+          "support_cells_by_quadrant": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": 0.003416895866394043,
+          "passes": false
+        },
+        {
+          "frame_id": 92,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": 0.005411088466644287,
+          "passes": false
+        },
+        {
+          "frame_id": 93,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": 0.009455472230911255,
+          "passes": false
+        },
+        {
+          "frame_id": 94,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            2
+          ],
+          "support_cells": 4,
+          "support_quadrants": 1,
+          "median_advantage": 0.005395650863647461,
+          "passes": false
+        },
+        {
+          "frame_id": 95,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            2
+          ],
+          "support_cells": 3,
+          "support_quadrants": 1,
+          "median_advantage": -0.0053961873054504395,
+          "passes": false
+        },
+        {
+          "frame_id": 96,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            2
+          ],
+          "support_cells": 3,
+          "support_quadrants": 1,
+          "median_advantage": -0.011979877948760986,
+          "passes": false
+        },
+        {
+          "frame_id": 97,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            2
+          ],
+          "support_cells": 3,
+          "support_quadrants": 1,
+          "median_advantage": -0.010596930980682373,
+          "passes": false
+        }
+      ],
+      "official_reference_ids": [
+        0,
+        86,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126
+      ],
+      "actual_reference_ids": [
+        0,
+        86,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126
+      ],
+      "eligible_ids": [
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97
+      ],
+      "decode_second_ids": [
+        86
+      ],
+      "decode_calls": 1,
+      "encoder_calls": 1,
+      "cache_count_after_commit": 42
+    }
+  },
+  {
+    "sample_index": 128,
+    "input": {
+      "rgb_time": 1548265895.3677,
+      "depth_time": 1548265895.35207,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265895.36770.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265895.35207.png",
+      "pair_index": 384
+    },
+    "official": {
+      "absrel": 0.04070719226108383,
+      "temporal_change_mae_m": 0.07211769309030668,
+      "valid_pixels": 272349,
+      "common_valid_pixels": 270754,
+      "latency_ms": 82.07700599996315
+    },
+    "method": {
+      "absrel": 0.04070217885939687,
+      "temporal_change_mae_m": 0.07212390683811185,
+      "valid_pixels": 272349,
+      "common_valid_pixels": 270754,
+      "latency_ms": 91.87396000004355
+    },
+    "decision": {
+      "selected_second_id": 87,
+      "reason": "insufficient_distributed_support",
+      "candidates": [
+        {
+          "frame_id": 88,
+          "support_cells_by_quadrant": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "support_cells": 0,
+          "support_quadrants": 0,
+          "median_advantage": 3.573298454284668e-05,
+          "passes": false
+        },
+        {
+          "frame_id": 89,
+          "support_cells_by_quadrant": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "support_cells": 0,
+          "support_quadrants": 0,
+          "median_advantage": -0.006865978240966797,
+          "passes": false
+        },
+        {
+          "frame_id": 90,
+          "support_cells_by_quadrant": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "support_cells": 0,
+          "support_quadrants": 0,
+          "median_advantage": -0.0018492937088012695,
+          "passes": false
+        },
+        {
+          "frame_id": 91,
+          "support_cells_by_quadrant": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": 0.0027097463607788086,
+          "passes": false
+        },
+        {
+          "frame_id": 92,
+          "support_cells_by_quadrant": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": 0.005785226821899414,
+          "passes": false
+        },
+        {
+          "frame_id": 93,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": 0.010174930095672607,
+          "passes": false
+        },
+        {
+          "frame_id": 94,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": 0.004720807075500488,
+          "passes": false
+        },
+        {
+          "frame_id": 95,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.008809506893157959,
+          "passes": false
+        },
+        {
+          "frame_id": 96,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.013683497905731201,
+          "passes": false
+        },
+        {
+          "frame_id": 97,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.013009190559387207,
+          "passes": false
+        },
+        {
+          "frame_id": 98,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": 0.0019032657146453857,
+          "passes": false
+        }
+      ],
+      "official_reference_ids": [
+        0,
+        87,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127
+      ],
+      "actual_reference_ids": [
+        0,
+        87,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127
+      ],
+      "eligible_ids": [
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98
+      ],
+      "decode_second_ids": [
+        87
+      ],
+      "decode_calls": 1,
+      "encoder_calls": 1,
+      "cache_count_after_commit": 42
+    }
+  },
+  {
+    "sample_index": 129,
+    "input": {
+      "rgb_time": 1548265895.46787,
+      "depth_time": 1548265895.45219,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265895.46787.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265895.45219.png",
+      "pair_index": 387
+    },
+    "official": {
+      "absrel": 0.03231388576162985,
+      "temporal_change_mae_m": 0.04149338810312267,
+      "valid_pixels": 272933,
+      "common_valid_pixels": 271589,
+      "latency_ms": 83.7480619999269
+    },
+    "method": {
+      "absrel": 0.032309094372463217,
+      "temporal_change_mae_m": 0.04151026106028736,
+      "valid_pixels": 272933,
+      "common_valid_pixels": 271589,
+      "latency_ms": 91.96447400006491
+    },
+    "decision": {
+      "selected_second_id": 88,
+      "reason": "insufficient_distributed_support",
+      "candidates": [
+        {
+          "frame_id": 89,
+          "support_cells_by_quadrant": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "support_cells": 0,
+          "support_quadrants": 0,
+          "median_advantage": -0.004900872707366943,
+          "passes": false
+        },
+        {
+          "frame_id": 90,
+          "support_cells_by_quadrant": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "support_cells": 0,
+          "support_quadrants": 0,
+          "median_advantage": -0.0012248754501342773,
+          "passes": false
+        },
+        {
+          "frame_id": 91,
+          "support_cells_by_quadrant": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "support_cells": 0,
+          "support_quadrants": 0,
+          "median_advantage": 0.009351551532745361,
+          "passes": false
+        },
+        {
+          "frame_id": 92,
+          "support_cells_by_quadrant": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "support_cells": 0,
+          "support_quadrants": 0,
+          "median_advantage": 0.00833672285079956,
+          "passes": false
+        },
+        {
+          "frame_id": 93,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": 0.004718184471130371,
+          "passes": false
+        },
+        {
+          "frame_id": 94,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": 0.007219940423965454,
+          "passes": false
+        },
+        {
+          "frame_id": 95,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.005038797855377197,
+          "passes": false
+        },
+        {
+          "frame_id": 96,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.011845290660858154,
+          "passes": false
+        },
+        {
+          "frame_id": 97,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 1,
+          "support_quadrants": 0,
+          "median_advantage": -0.00903940200805664,
+          "passes": false
+        },
+        {
+          "frame_id": 98,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 1,
+          "support_quadrants": 0,
+          "median_advantage": 0.006035923957824707,
+          "passes": false
+        },
+        {
+          "frame_id": 99,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 1,
+          "support_quadrants": 0,
+          "median_advantage": 0.01886618137359619,
+          "passes": false
+        }
+      ],
+      "official_reference_ids": [
+        0,
+        88,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128
+      ],
+      "actual_reference_ids": [
+        0,
+        88,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128
+      ],
+      "eligible_ids": [
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ],
+      "decode_second_ids": [
+        88
+      ],
+      "decode_calls": 1,
+      "encoder_calls": 1,
+      "cache_count_after_commit": 42
+    }
+  },
+  {
+    "sample_index": 130,
+    "input": {
+      "rgb_time": 1548265895.56842,
+      "depth_time": 1548265895.55228,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265895.56842.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265895.55228.png",
+      "pair_index": 390
+    },
+    "official": {
+      "absrel": 0.02330144020794072,
+      "temporal_change_mae_m": 0.03209313187304927,
+      "valid_pixels": 272811,
+      "common_valid_pixels": 272006,
+      "latency_ms": 87.56403299992144
+    },
+    "method": {
+      "absrel": 0.023293647414100845,
+      "temporal_change_mae_m": 0.032096386542814256,
+      "valid_pixels": 272811,
+      "common_valid_pixels": 272006,
+      "latency_ms": 94.10548900007143
+    },
+    "decision": {
+      "selected_second_id": 89,
+      "reason": "insufficient_distributed_support",
+      "candidates": [
+        {
+          "frame_id": 90,
+          "support_cells_by_quadrant": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "support_cells": 0,
+          "support_quadrants": 0,
+          "median_advantage": 0.003202080726623535,
+          "passes": false
+        },
+        {
+          "frame_id": 91,
+          "support_cells_by_quadrant": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "support_cells": 0,
+          "support_quadrants": 0,
+          "median_advantage": 0.010716259479522705,
+          "passes": false
+        },
+        {
+          "frame_id": 92,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 1,
+          "support_quadrants": 0,
+          "median_advantage": 0.0035949349403381348,
+          "passes": false
+        },
+        {
+          "frame_id": 93,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": 0.008379459381103516,
+          "passes": false
+        },
+        {
+          "frame_id": 94,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": 0.007506012916564941,
+          "passes": false
+        },
+        {
+          "frame_id": 95,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": 0.002108246088027954,
+          "passes": false
+        },
+        {
+          "frame_id": 96,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.011575102806091309,
+          "passes": false
+        },
+        {
+          "frame_id": 97,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.010300129652023315,
+          "passes": false
+        },
+        {
+          "frame_id": 98,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.005596816539764404,
+          "passes": false
+        },
+        {
+          "frame_id": 99,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": 0.0059070587158203125,
+          "passes": false
+        },
+        {
+          "frame_id": 100,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": 0.0018044710159301758,
+          "passes": false
+        }
+      ],
+      "official_reference_ids": [
+        0,
+        89,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129
+      ],
+      "actual_reference_ids": [
+        0,
+        89,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129
+      ],
+      "eligible_ids": [
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100
+      ],
+      "decode_second_ids": [
+        89
+      ],
+      "decode_calls": 1,
+      "encoder_calls": 1,
+      "cache_count_after_commit": 42
+    }
+  },
+  {
+    "sample_index": 131,
+    "input": {
+      "rgb_time": 1548265895.66893,
+      "depth_time": 1548265895.65239,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265895.66893.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265895.65239.png",
+      "pair_index": 393
+    },
+    "official": {
+      "absrel": 0.02560480223694748,
+      "temporal_change_mae_m": 0.02982218743461022,
+      "valid_pixels": 272608,
+      "common_valid_pixels": 271693,
+      "latency_ms": 81.45336100005807
+    },
+    "method": {
+      "absrel": 0.025602333710756174,
+      "temporal_change_mae_m": 0.029830667988185403,
+      "valid_pixels": 272608,
+      "common_valid_pixels": 271693,
+      "latency_ms": 91.7054440000129
+    },
+    "decision": {
+      "selected_second_id": 90,
+      "reason": "insufficient_distributed_support",
+      "candidates": [
+        {
+          "frame_id": 91,
+          "support_cells_by_quadrant": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "support_cells": 0,
+          "support_quadrants": 0,
+          "median_advantage": 0.002058863639831543,
+          "passes": false
+        },
+        {
+          "frame_id": 92,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 1,
+          "support_quadrants": 0,
+          "median_advantage": -0.0006124973297119141,
+          "passes": false
+        },
+        {
+          "frame_id": 93,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.0036136209964752197,
+          "passes": false
+        },
+        {
+          "frame_id": 94,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.0017716288566589355,
+          "passes": false
+        },
+        {
+          "frame_id": 95,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.009141802787780762,
+          "passes": false
+        },
+        {
+          "frame_id": 96,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.017232179641723633,
+          "passes": false
+        },
+        {
+          "frame_id": 97,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.018056005239486694,
+          "passes": false
+        },
+        {
+          "frame_id": 98,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.00203704833984375,
+          "passes": false
+        },
+        {
+          "frame_id": 99,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": 0.008807599544525146,
+          "passes": false
+        },
+        {
+          "frame_id": 100,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": 0.004005730152130127,
+          "passes": false
+        },
+        {
+          "frame_id": 101,
+          "support_cells_by_quadrant": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 3,
+          "support_quadrants": 0,
+          "median_advantage": 0.0015082955360412598,
+          "passes": false
+        }
+      ],
+      "official_reference_ids": [
+        0,
+        90,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130
+      ],
+      "actual_reference_ids": [
+        0,
+        90,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130
+      ],
+      "eligible_ids": [
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101
+      ],
+      "decode_second_ids": [
+        90
+      ],
+      "decode_calls": 1,
+      "encoder_calls": 1,
+      "cache_count_after_commit": 42
+    }
+  },
+  {
+    "sample_index": 132,
+    "input": {
+      "rgb_time": 1548265895.76948,
+      "depth_time": 1548265895.78585,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265895.76948.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265895.78585.png",
+      "pair_index": 396
+    },
+    "official": {
+      "absrel": 0.0520084213270058,
+      "temporal_change_mae_m": 0.05559075216815389,
+      "valid_pixels": 272621,
+      "common_valid_pixels": 271637,
+      "latency_ms": 83.79197500005375
+    },
+    "method": {
+      "absrel": 0.05200244327191552,
+      "temporal_change_mae_m": 0.05558941600861807,
+      "valid_pixels": 272621,
+      "common_valid_pixels": 271637,
+      "latency_ms": 93.4248360000538
+    },
+    "decision": {
+      "selected_second_id": 91,
+      "reason": "insufficient_distributed_support",
+      "candidates": [
+        {
+          "frame_id": 92,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 1,
+          "support_quadrants": 0,
+          "median_advantage": 5.412101745605469e-05,
+          "passes": false
+        },
+        {
+          "frame_id": 93,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 1,
+          "support_quadrants": 0,
+          "median_advantage": 0.002113938331604004,
+          "passes": false
+        },
+        {
+          "frame_id": 94,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": 0.0029428303241729736,
+          "passes": false
+        },
+        {
+          "frame_id": 95,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.014679908752441406,
+          "passes": false
+        },
+        {
+          "frame_id": 96,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.020729899406433105,
+          "passes": false
+        },
+        {
+          "frame_id": 97,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "support_cells": 1,
+          "support_quadrants": 0,
+          "median_advantage": -0.025532126426696777,
+          "passes": false
+        },
+        {
+          "frame_id": 98,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.007332205772399902,
+          "passes": false
+        },
+        {
+          "frame_id": 99,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": 0.0029228925704956055,
+          "passes": false
+        },
+        {
+          "frame_id": 100,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.001837015151977539,
+          "passes": false
+        },
+        {
+          "frame_id": 101,
+          "support_cells_by_quadrant": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "support_cells": 2,
+          "support_quadrants": 0,
+          "median_advantage": -0.0057086944580078125,
+          "passes": false
+        },
+        {
+          "frame_id": 102,
+          "support_cells_by_quadrant": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "support_cells": 1,
+          "support_quadrants": 0,
+          "median_advantage": -0.007413238286972046,
+          "passes": false
+        }
+      ],
+      "official_reference_ids": [
+        0,
+        91,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131
+      ],
+      "actual_reference_ids": [
+        0,
+        91,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131
+      ],
+      "eligible_ids": [
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102
+      ],
+      "decode_second_ids": [
+        91
+      ],
+      "decode_calls": 1,
+      "encoder_calls": 1,
+      "cache_count_after_commit": 42
+    }
+  }
+]

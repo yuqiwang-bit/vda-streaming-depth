@@ -1,0 +1,442 @@
+[
+  {
+    "offset": 0,
+    "input": {
+      "rgb_time": 1548265893.85945,
+      "depth_time": 1548265893.8505,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265893.85945.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265893.85050.png",
+      "pair_index": 339
+    },
+    "official": {
+      "absrel": 0.1824680298151823,
+      "temporal_change_mae_m": 0.07437105607299623,
+      "valid_pixels": 271233,
+      "common_valid_pixels": 268246
+    },
+    "replacement": {
+      "absrel": 0.19463336199321868,
+      "temporal_change_mae_m": 0.06645734718024936,
+      "valid_pixels": 271233,
+      "common_valid_pixels": 268246
+    }
+  },
+  {
+    "offset": 1,
+    "input": {
+      "rgb_time": 1548265893.95997,
+      "depth_time": 1548265893.9506,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265893.95997.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265893.95060.png",
+      "pair_index": 342
+    },
+    "official": {
+      "absrel": 0.1433862014945567,
+      "temporal_change_mae_m": 0.1036871878673941,
+      "valid_pixels": 270960,
+      "common_valid_pixels": 267730
+    },
+    "replacement": {
+      "absrel": 0.15630610442307508,
+      "temporal_change_mae_m": 0.10369312746813415,
+      "valid_pixels": 270960,
+      "common_valid_pixels": 267730
+    }
+  },
+  {
+    "offset": 2,
+    "input": {
+      "rgb_time": 1548265894.06051,
+      "depth_time": 1548265894.05071,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265894.06051.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265894.05071.png",
+      "pair_index": 345
+    },
+    "official": {
+      "absrel": 0.11971131600907077,
+      "temporal_change_mae_m": 0.07069944297633339,
+      "valid_pixels": 270822,
+      "common_valid_pixels": 267318
+    },
+    "replacement": {
+      "absrel": 0.13350545630506988,
+      "temporal_change_mae_m": 0.069937644971372,
+      "valid_pixels": 270822,
+      "common_valid_pixels": 267318
+    }
+  },
+  {
+    "offset": 3,
+    "input": {
+      "rgb_time": 1548265894.16095,
+      "depth_time": 1548265894.15081,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265894.16095.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265894.15081.png",
+      "pair_index": 348
+    },
+    "official": {
+      "absrel": 0.11325521843084162,
+      "temporal_change_mae_m": 0.046770879629090545,
+      "valid_pixels": 270803,
+      "common_valid_pixels": 267092
+    },
+    "replacement": {
+      "absrel": 0.1277510968957978,
+      "temporal_change_mae_m": 0.0475312058204088,
+      "valid_pixels": 270803,
+      "common_valid_pixels": 267092
+    }
+  },
+  {
+    "offset": 4,
+    "input": {
+      "rgb_time": 1548265894.26122,
+      "depth_time": 1548265894.25092,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265894.26122.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265894.25092.png",
+      "pair_index": 351
+    },
+    "official": {
+      "absrel": 0.10968385704498736,
+      "temporal_change_mae_m": 0.042612794124742004,
+      "valid_pixels": 271362,
+      "common_valid_pixels": 267562
+    },
+    "replacement": {
+      "absrel": 0.12552151840623663,
+      "temporal_change_mae_m": 0.042902017361358874,
+      "valid_pixels": 271362,
+      "common_valid_pixels": 267562
+    }
+  },
+  {
+    "offset": 5,
+    "input": {
+      "rgb_time": 1548265894.36192,
+      "depth_time": 1548265894.35103,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265894.36192.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265894.35103.png",
+      "pair_index": 354
+    },
+    "official": {
+      "absrel": 0.11688345461253441,
+      "temporal_change_mae_m": 0.046249487604007884,
+      "valid_pixels": 270893,
+      "common_valid_pixels": 267540
+    },
+    "replacement": {
+      "absrel": 0.13368511711775635,
+      "temporal_change_mae_m": 0.0481181652403314,
+      "valid_pixels": 270893,
+      "common_valid_pixels": 267540
+    }
+  },
+  {
+    "offset": 6,
+    "input": {
+      "rgb_time": 1548265894.46246,
+      "depth_time": 1548265894.45115,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265894.46246.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265894.45115.png",
+      "pair_index": 357
+    },
+    "official": {
+      "absrel": 0.11222920440462582,
+      "temporal_change_mae_m": 0.04314657277733405,
+      "valid_pixels": 271542,
+      "common_valid_pixels": 267920
+    },
+    "replacement": {
+      "absrel": 0.1292432149397387,
+      "temporal_change_mae_m": 0.0440823876097788,
+      "valid_pixels": 271542,
+      "common_valid_pixels": 267920
+    }
+  },
+  {
+    "offset": 7,
+    "input": {
+      "rgb_time": 1548265894.56297,
+      "depth_time": 1548265894.55122,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265894.56297.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265894.55122.png",
+      "pair_index": 360
+    },
+    "official": {
+      "absrel": 0.10678603859734011,
+      "temporal_change_mae_m": 0.05426157490272195,
+      "valid_pixels": 272249,
+      "common_valid_pixels": 269311
+    },
+    "replacement": {
+      "absrel": 0.12357239760466011,
+      "temporal_change_mae_m": 0.05601641067083069,
+      "valid_pixels": 272249,
+      "common_valid_pixels": 269311
+    }
+  },
+  {
+    "offset": 8,
+    "input": {
+      "rgb_time": 1548265894.66367,
+      "depth_time": 1548265894.65137,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265894.66367.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265894.65137.png",
+      "pair_index": 363
+    },
+    "official": {
+      "absrel": 0.10449294409479565,
+      "temporal_change_mae_m": 0.042479257298205016,
+      "valid_pixels": 271956,
+      "common_valid_pixels": 269825
+    },
+    "replacement": {
+      "absrel": 0.12241848224099935,
+      "temporal_change_mae_m": 0.04328078167320554,
+      "valid_pixels": 271956,
+      "common_valid_pixels": 269825
+    }
+  },
+  {
+    "offset": 9,
+    "input": {
+      "rgb_time": 1548265894.76428,
+      "depth_time": 1548265894.75144,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265894.76428.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265894.75144.png",
+      "pair_index": 366
+    },
+    "official": {
+      "absrel": 0.09056332995306202,
+      "temporal_change_mae_m": 0.04896876991154381,
+      "valid_pixels": 271949,
+      "common_valid_pixels": 269798
+    },
+    "replacement": {
+      "absrel": 0.10939510805412418,
+      "temporal_change_mae_m": 0.048723583174810625,
+      "valid_pixels": 271949,
+      "common_valid_pixels": 269798
+    }
+  },
+  {
+    "offset": 10,
+    "input": {
+      "rgb_time": 1548265894.86467,
+      "depth_time": 1548265894.85153,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265894.86467.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265894.85153.png",
+      "pair_index": 369
+    },
+    "official": {
+      "absrel": 0.07573803547482709,
+      "temporal_change_mae_m": 0.051713857226954436,
+      "valid_pixels": 271877,
+      "common_valid_pixels": 269865
+    },
+    "replacement": {
+      "absrel": 0.09527738295820422,
+      "temporal_change_mae_m": 0.051442089705503256,
+      "valid_pixels": 271877,
+      "common_valid_pixels": 269865
+    }
+  },
+  {
+    "offset": 11,
+    "input": {
+      "rgb_time": 1548265894.96536,
+      "depth_time": 1548265894.95164,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265894.96536.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265894.95164.png",
+      "pair_index": 372
+    },
+    "official": {
+      "absrel": 0.07019153934262776,
+      "temporal_change_mae_m": 0.04058519767909566,
+      "valid_pixels": 272485,
+      "common_valid_pixels": 270380
+    },
+    "replacement": {
+      "absrel": 0.0909858755835895,
+      "temporal_change_mae_m": 0.04144379571106027,
+      "valid_pixels": 272485,
+      "common_valid_pixels": 270380
+    }
+  },
+  {
+    "offset": 12,
+    "input": {
+      "rgb_time": 1548265895.06591,
+      "depth_time": 1548265895.05175,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265895.06591.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265895.05175.png",
+      "pair_index": 375
+    },
+    "official": {
+      "absrel": 0.06755907228122365,
+      "temporal_change_mae_m": 0.03491024737628682,
+      "valid_pixels": 272038,
+      "common_valid_pixels": 270430
+    },
+    "replacement": {
+      "absrel": 0.08860464204291635,
+      "temporal_change_mae_m": 0.03637897937318512,
+      "valid_pixels": 272038,
+      "common_valid_pixels": 270430
+    }
+  },
+  {
+    "offset": 13,
+    "input": {
+      "rgb_time": 1548265895.16646,
+      "depth_time": 1548265895.15186,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265895.16646.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265895.15186.png",
+      "pair_index": 378
+    },
+    "official": {
+      "absrel": 0.07924255144058528,
+      "temporal_change_mae_m": 0.04138942943256455,
+      "valid_pixels": 271329,
+      "common_valid_pixels": 269682
+    },
+    "replacement": {
+      "absrel": 0.10179762589471054,
+      "temporal_change_mae_m": 0.04331052417589038,
+      "valid_pixels": 271329,
+      "common_valid_pixels": 269682
+    }
+  },
+  {
+    "offset": 14,
+    "input": {
+      "rgb_time": 1548265895.26712,
+      "depth_time": 1548265895.25197,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265895.26712.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265895.25197.png",
+      "pair_index": 381
+    },
+    "official": {
+      "absrel": 0.07274570131935386,
+      "temporal_change_mae_m": 0.03267157813160399,
+      "valid_pixels": 272064,
+      "common_valid_pixels": 270015
+    },
+    "replacement": {
+      "absrel": 0.09415027176268759,
+      "temporal_change_mae_m": 0.03476802410434608,
+      "valid_pixels": 272064,
+      "common_valid_pixels": 270015
+    }
+  },
+  {
+    "offset": 15,
+    "input": {
+      "rgb_time": 1548265895.3677,
+      "depth_time": 1548265895.35207,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265895.36770.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265895.35207.png",
+      "pair_index": 384
+    },
+    "official": {
+      "absrel": 0.04070719226108383,
+      "temporal_change_mae_m": 0.07211769309030668,
+      "valid_pixels": 272349,
+      "common_valid_pixels": 270754
+    },
+    "replacement": {
+      "absrel": 0.05632450270402675,
+      "temporal_change_mae_m": 0.07510222638439515,
+      "valid_pixels": 272349,
+      "common_valid_pixels": 270754
+    }
+  },
+  {
+    "offset": 16,
+    "input": {
+      "rgb_time": 1548265895.46787,
+      "depth_time": 1548265895.45219,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265895.46787.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265895.45219.png",
+      "pair_index": 387
+    },
+    "official": {
+      "absrel": 0.03231388576162985,
+      "temporal_change_mae_m": 0.04149338810312267,
+      "valid_pixels": 272933,
+      "common_valid_pixels": 271589
+    },
+    "replacement": {
+      "absrel": 0.04189882593523105,
+      "temporal_change_mae_m": 0.04362296129285056,
+      "valid_pixels": 272933,
+      "common_valid_pixels": 271589
+    }
+  },
+  {
+    "offset": 17,
+    "input": {
+      "rgb_time": 1548265895.56842,
+      "depth_time": 1548265895.55228,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265895.56842.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265895.55228.png",
+      "pair_index": 390
+    },
+    "official": {
+      "absrel": 0.02330144020794072,
+      "temporal_change_mae_m": 0.03209313187304927,
+      "valid_pixels": 272811,
+      "common_valid_pixels": 272006
+    },
+    "replacement": {
+      "absrel": 0.033336211341197255,
+      "temporal_change_mae_m": 0.032862768795745546,
+      "valid_pixels": 272811,
+      "common_valid_pixels": 272006
+    }
+  },
+  {
+    "offset": 18,
+    "input": {
+      "rgb_time": 1548265895.66893,
+      "depth_time": 1548265895.65239,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265895.66893.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265895.65239.png",
+      "pair_index": 393
+    },
+    "official": {
+      "absrel": 0.02560480223694748,
+      "temporal_change_mae_m": 0.02982218743461022,
+      "valid_pixels": 272608,
+      "common_valid_pixels": 271693
+    },
+    "replacement": {
+      "absrel": 0.04128437359817587,
+      "temporal_change_mae_m": 0.030241242403118065,
+      "valid_pixels": 272608,
+      "common_valid_pixels": 271693
+    }
+  },
+  {
+    "offset": 19,
+    "input": {
+      "rgb_time": 1548265895.76948,
+      "depth_time": 1548265895.78585,
+      "rgb_member": "rgbd_bonn_person_tracking/rgb/1548265895.76948.png",
+      "depth_member": "rgbd_bonn_person_tracking/depth/1548265895.78585.png",
+      "pair_index": 396
+    },
+    "official": {
+      "absrel": 0.0520084213270058,
+      "temporal_change_mae_m": 0.05559075216815389,
+      "valid_pixels": 272621,
+      "common_valid_pixels": 271637
+    },
+    "replacement": {
+      "absrel": 0.07319158771373946,
+      "temporal_change_mae_m": 0.057824196960322594,
+      "valid_pixels": 272621,
+      "common_valid_pixels": 271637
+    }
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "upstream_commit": "4f5ae23172ba60fd7bc11ef671cca678842c7072",
+  "weight_url": "https://huggingface.co/depth-anything/Video-Depth-Anything-Small/resolve/main/video_depth_anything_vits.pth",
+  "weight_sha256": "13379300b739e659f076a59d52e9801bd8d38c541a7e71f73bbca4dcfb013609",
+  "weight_bytes": 116440756,
+  "gpu": "Tesla T4",
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "torch_cuda": "13.0",
+  "free_disk_gib": 235.4
+}
