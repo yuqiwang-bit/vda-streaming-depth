@@ -4,7 +4,7 @@
 
 ## 准备代码与附件
 
-1. 在 GitHub 仓库用 **Code → Download ZIP** 下载主分支代码。从[私有 Release](https://github.com/yuqiwang-bit/vda-streaming-depth/releases/tag/reproduction-assets-2026-12-02)下载 `B-b_002-predictions.zip`。
+1. 在 GitHub 仓库用 **Code → Download ZIP** 下载主分支代码。从[Release](https://github.com/yuqiwang-bit/vda-streaming-depth/releases/tag/reproduction-assets-2026-12-02)下载 `B-b_002-predictions.zip`。
 2. 在 Colab 选择 GPU 运行时，把两个 ZIP 上传到 Colab 的 `/content/` 目录。预留空间用于两段 Bonn 数据、源码和模型权重。
 3. 在 Colab 的 Bash 单元运行以下命令。把 `runtimes/ASSIGNED_ID` 替换为本次运行时标识。它会写入实验元数据。
 

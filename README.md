@@ -13,8 +13,8 @@
 
 ## 协作
 
-接受 GitHub 邀请后，可在 Issues 记录问题与结果，从 `main` 创建分支并提交 Pull Request。实验 PR 中附上改动的配置、运行命令、涉及的视频窗口及指标或核验产物。改动冻结协议时，请在 PR 中说明对既有结果可比性的影响。
+可在 Issues 记录问题与结果。提交改动时，Fork 本仓库，从 `main` 创建分支，再向本仓库发起 Pull Request。实验 PR 中附上改动的配置、运行命令、涉及的视频窗口及指标或核验产物。改动冻结协议时，请在 PR 中说明对既有结果可比性的影响。
 
-[B 组预测复现附件](https://github.com/yuqiwang-bit/vda-streaming-depth/releases/tag/reproduction-assets-2026-12-02)供已获得仓库访问权的成员下载。复跑入口从原始来源获取并校验模型权重和 Bonn 数据。优先把新增汇总指标和核验 JSON 放入仓库，大体积预测使用 Release 附件。
+[B 组预测复现附件](https://github.com/yuqiwang-bit/vda-streaming-depth/releases/tag/reproduction-assets-2026-12-02)可直接下载。复跑入口从原始来源获取并校验模型权重和 Bonn 数据。优先把新增汇总指标和核验 JSON 放入仓库，大体积预测使用 Release 附件。
 
 原始模型、数据及文献见 [Video Depth Anything](https://github.com/DepthAnything/Video-Depth-Anything/tree/4f5ae23172ba60fd7bc11ef671cca678842c7072)、[Bonn RGB-D Dynamic Dataset](https://www.ipb.uni-bonn.de/data/rgbd-dynamic-dataset/index.html)与[项目参考文献](references/vda_streaming_memory.bib)。
