@@ -1,9 +1,10 @@
 # Environment and official baseline reproduction
 
-Run these commands from the **team repository root**. They reference the existing upstream checkout and asset verifier. The CPU check reads only versioned files and uses the Python standard library.
+Run these commands from the **team repository root**. The saved-record check uses the standard library. The full suite also exercises the controller with CPU PyTorch, torchvision, NumPy and OpenCV. Without those packages the tensor test module reports a skip.
 
 ```bash
-python -m unittest discover -s tests -v
+python -B -m unittest discover -s tests -p test_baseline_records.py -v
+python -B -m unittest discover -s tests -v
 ```
 
 ## GPU reproduction
@@ -28,4 +29,26 @@ Preparation verifies the upstream commit and clean tracked source, checkpoint SH
 | `runs/` | Output of historical reproductions. |
 | `outputs/` | Reserved for the new team engine's uniquely named runs. |
 
-For a new GPU record, capture OS, driver, device and VRAM, Python, torch/torchvision/CUDA, package versions, available storage, checkpoint hash, source revision and the smoke-test command/result. The new engine's parity check is pending.
+## A's development machine · December 4, 2026
+
+| Probe | Observed result |
+| --- | --- |
+| OS / Python / Git | Windows 11 build 26100 (AMD64), Python 3.12.5, Git 2.43.0.windows.1. |
+| `nvidia-smi --query-gpu=count,name,memory.total,driver_version --format=csv,noheader` | One GeForce RTX 3050 6GB Laptop GPU, 6144 MiB, driver 560.81. |
+| `python -c "import torch,torchvision; print(torch.__version__,torchvision.__version__,torch.version.cuda,torch.cuda.is_available(),torch.cuda.device_count())"` | `2.7.0+cpu 0.22.0+cpu None False 0`. The local tests used the CPU. |
+| System resources and packages | 15.6 GiB visible RAM, 64.0 GiB free on the workspace drive at inspection. NumPy 2.2.5, OpenCV 4.11.0.86, SciPy 1.15.2. `einops`, `easydict` and `decord` were absent. |
+| Checkouts and inputs | The A branch started clean at shared scaffold `932c986`. No local `upstream/`, VDA-S weights or `data/` directory. The historical asset manifest and archived run agree on the upstream SHA and weight hash. A GitHub fetch probe could not resolve the host from this shell. |
+
+## Prepare only the E0 parity inputs
+
+On C's CUDA machine use its compatible PyTorch/torchvision installation and the VDA helper dependencies above. The existing asset-hash helper uses Python 3.11 or later. If C already has the pinned checkout and weight, proceed directly to the [parity command](BASELINES.md). For a fresh setup the following retrieves the official source and its Small checkpoint. The runner checks the full Git revision, tracked-source cleanliness and weight SHA-256 before loading.
+
+```bash
+git clone https://github.com/DepthAnything/Video-Depth-Anything.git upstream
+git -C upstream checkout --detach 4f5ae23172ba60fd7bc11ef671cca678842c7072
+python -c "from pathlib import Path; Path('upstream/checkpoints').mkdir(exist_ok=True)"
+curl -fL --retry 2 -o upstream/checkpoints/video_depth_anything_vits.pth https://huggingface.co/depth-anything/Video-Depth-Anything-Small/resolve/main/video_depth_anything_vits.pth
+python -m scripts.check_streaming_parity --upstream upstream --output outputs/e0-parity-001
+```
+
+The expected checkpoint SHA-256 is `13379300b739e659f076a59d52e9801bd8d38c541a7e71f73bbca4dcfb013609`. The synthetic input is generated locally. The runner can also replay C's own video using `--video`. C records the evaluation machine, access limits, data availability, software versions, command and observed parity result after confirming that environment with the human.
