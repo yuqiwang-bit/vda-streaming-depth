@@ -1,18 +1,18 @@
 # Adaptive Memory for Training-Free Streaming Video Depth
 
-We study how a frozen Video Depth Anything Small model should update its memory as a camera moves or a video cuts to a new shot. The official streaming baseline and earlier Bonn experiments are available today. The shared controller and four main comparison modes are planned work.
+We study how a frozen Video Depth Anything Small model should update its memory as a camera moves or a video cuts to a new shot. Member A's branch includes a fixed-reference streaming controller, shared descriptors and a before-prediction reset hook. CPU tests exercise their behavior. Comparison against the untouched model on the evaluation GPU is the next check.
 
 ## Start here
 
-Read [AGENTS.md](AGENTS.md) and [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md). The [project status](development/STATUS.md) gives the integration branch, milestone dependencies and current verification status. Develop from the revision containing this scaffold once it is shared.
+Read [AGENTS.md](AGENTS.md) and [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md). The shared scaffold is `932c986` on `vda-streaming-depth-ABCready`. The [project status](development/STATUS.md) distinguishes that revision from current member-branch work.
 
 | Member | First task |
 | --- | --- |
-| [A · shared engine and reference selection](development/member_A/HANDOFF.md) | Trace the pinned baseline, establish parity criteria and publish the callable policy interface. |
-| [B · hard cuts and reconstruction](development/member_B/HANDOFF.md) | Agree on the reset boundary with A and design the known-cut versus fresh-shot check. |
+| [A · shared engine and reference selection](development/member_A/HANDOFF.md) | Check fixed-reference parity with C before connecting candidate selection. |
+| [B · hard cuts and reconstruction](development/member_B/HANDOFF.md) | Review the callable reset hook and test oracle cuts against a fresh shot. |
 | [C · evaluation and integration](development/member_C/HANDOFF.md) | Ask the human about the testing GPU and wait. Then verify the environment and define the split, metrics and output reader. |
 
-Run the saved-baseline checks from the repository root with `python -m unittest discover -s tests -v`. For GPU reproduction, follow the [environment and commands](context_files/ENVIRONMENT.md). See [baseline definitions](context_files/BASELINES.md) for the distinction between the official control and the new E0 parity target.
+Run `python -m unittest discover -s tests -v` from the repository root. On a prepared GPU machine, run `python -m scripts.check_streaming_parity --output outputs/e0-parity-001` to compare 48 raw predictions and their ordered cache IDs. The default replay generates its RGB input locally. [Environment and setup](context_files/ENVIRONMENT.md) · [Parity acceptance and artifacts](context_files/BASELINES.md)
 
 The [interface contract](development/INTERFACE_CONTRACT.md) assigns code paths and describes the order of operations for A and B. The [decision record](development/DECISIONS.md) explains how this checkout differs from the original workshop layout.
 
@@ -33,7 +33,7 @@ At `k=35`, a compact cache reduced resident cache storage from **373,180,416 to 
 
 ## Contributing
 
-Use English in project documentation, issues, and pull requests. Start member branches from the shared scaffold revision listed in the project status once available. Coordinate changes to shared interfaces with the affected owners. For experiment changes, include the configuration, run command, video windows, and metrics or verification artifacts. Explain any changes to the frozen protocol that affect comparisons with earlier runs.
+Use English in project documentation, issues, and pull requests. Start member branches from the shared scaffold revision listed in the project status. Coordinate changes to shared interfaces with the affected owners. For experiment changes, include the configuration, run command, video windows, and metrics or verification artifacts. Explain any changes to the frozen protocol that affect comparisons with earlier runs.
 
 The reproduction scripts verify the model checkpoint and Bonn data against their recorded hashes. Keep summary metrics and verification JSON in Git and use release assets for large prediction files. [Method B reproduction archive](https://github.com/yuqiwang-bit/vda-streaming-depth/releases/tag/reproduction-assets-2026-12-02)
 

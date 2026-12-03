@@ -4,8 +4,8 @@
 **Team repository:** https://github.com/yuqiwang-bit/vda-streaming-depth  
 **Upstream:** https://github.com/DepthAnything/Video-Depth-Anything  
 **Submission deadline:** December 15, 2026 (iSpace; consult the handbook for exact submission requirements).  
-**Document version:** 1.1, December 3, 2026. Initial research scope retained. Repository layout and member startup instructions reconciled against team base `2d1c33e`.
-**Status:** The official baseline and historical probes are available. The shared adaptive engine, its GPU parity check, final evaluation split and E0–E6 comparison runs are pending. [Status](development/STATUS.md) tracks milestones. [Architecture decisions](development/DECISIONS.md) records changes affecting A, B and C.
+**Document version:** 1.2, December 4, 2026. Member A implemented the first controller interface on the shared scaffold at `932c986`.
+**Status:** The official baseline and historical probes are available. The A branch has a CPU-tested fixed-reference controller, before-head reset hook, shared descriptors and an executable E0 replay. Pretrained GPU parity, adaptive policies and scientific comparisons are pending. [Status](development/STATUS.md) · [Architecture decisions](development/DECISIONS.md)
 
 ## 0. START HERE — instructions for every new agent/session
 
@@ -175,7 +175,7 @@ vda-streaming-depth/
   references/                         existing bibliography
   adaptive_memory/                    A's engine and reference policies, B's cut/reset logic
   configs/                            A owns schema, C freezes experimental settings
-  scripts/                            A inference entry point, C experiment runner [planned]
+  scripts/                            A's E0 parity replay; C experiment runner [planned]
   evaluation/                         C's loaders, metrics and readers [planned]
   tests/                              saved baseline checks, then component and integration tests
   development/
@@ -189,11 +189,11 @@ vda-streaming-depth/
   outputs/                            [local team experiment runs, §8]
 ```
 
-The folders for new code initially reserve ownership. A will publish verified module names and signatures in the [interface contract](development/INTERFACE_CONTRACT.md). Candidate module names include `controller.py`, `descriptors.py` and `reference_selection.py` for A, plus `hard_cut_detection.py` and `cache_reconstruction.py` for B. Keep the old runners in place for reproduction. In particular, the old parallel A/B/C labels denote three second-reference methods. §3 contains the proposal and §12 the reference index. A and C maintain compact reproducibility metadata in Git and arrange separate transfer of large artifacts.
+Under `adaptive_memory/`, A's `upstream.py` loads pinned VDA-S, `controller.py` owns streaming state, and `descriptors.py` implements local and global matching. The [interface contract](development/INTERFACE_CONTRACT.md) gives callable signatures and evidence. `scripts/check_streaming_parity.py` runs an independent reference replay. Reference-selection policy and B's detector modules remain planned. Keep the old runners in place for reproduction. The old parallel A/B/C labels denote three second-reference methods. §3 contains the proposal and §12 the reference index.
 
 ### 5.3 Shared interface contract (A maintains, B/C review)
 
-Define exact types/function signatures from real code. The following specifies responsibilities, not implemented APIs. Prefer a minimal typed design, not an elaborate framework. A provides safe read-only access to pre-update state and one authorized mutating controller. B may implement reset helpers but must not independently corrupt or replace shared engine state. Avoid extra full-state copies or implicit device transfers.
+Contract 0.2 exposes `StreamingEngine.step(rgb)`, raw inverse depth and ordered IDs. B may supply a retry-safe `CutPolicy.decide(frame_index, current, history)` that returns a same-frame reset request. Descriptors use the last VDA-S patch output, float32 pooling and the midpoint median. D05–D06 describe ownership and verification. The table below defines the full target, including operations still under development. [Callable interface](development/INTERFACE_CONTRACT.md)
 
 | Interface / field | Meaning and invariant |
 |---|---|
@@ -213,7 +213,7 @@ Contract must specify head tensor dimensions, temporal axis, attention context l
 
 ### 5.4 Configurable modes
 
-Use one streaming entry point and a typed/validated config or CLI with independent reference and cut policies. Exact syntax chosen by A after inspecting repo. Avoid silently falling back to baseline when an option is unsupported; fail clearly or report a named unimplemented mode. Example only (unresolved parameters are intentionally null; resolve before experimental execution):
+The current E0 entry is `python -m scripts.check_streaming_parity --output outputs/e0-parity-001`. It defaults to 48 deterministic RGB frames at input size 518 and records both raw replays. Use the same streaming entry point for subsequent independently switchable policies. The following YAML is the target experiment configuration. Unresolved parameters need development calibration before experimental execution.
 
 ```yaml
 model:

@@ -1,16 +1,16 @@
 # Project status
 
-**December 3, 2026 · repository setup.** Local integration branch `vda-streaming-depth-ABCready`. The inspected team base was `2d1c33e02d4e69c25b6cd4c7d5ce1e6483dbc5dc`. At setup this branch and local `origin/main` pointed to that base. The onboarding files were added in the working tree. Record the shared scaffold SHA here when it is published.
+**December 4, 2026 · Member A.** The published scaffold is `932c9862ecc5a5129399b5b30ce3c48b25e81b10` on `vda-streaming-depth-ABCready`, following team base `2d1c33e`. The controller and parity runner described below are working-tree changes on `vda-streaming-depth-A`. [A's session and test evidence](member_A/sessions/2026-12-04_A_001.md)
 
 | Area | Evidence available | Next acceptance check |
 | --- | --- | --- |
-| Official baseline | [Pinned setup and historical GPU run](../context_files/ENVIRONMENT.md), 110 per-frame records and aggregate metrics. | A traces startup, cache IDs and eviction on the pinned revision and captures a fresh reference for parity. |
-| A · M1/M2 | Shared folders and a [draft integration contract](INTERFACE_CONTRACT.md). Historical probe demonstrates a single first-anchor intervention. | A documents actual tensor shapes and callable interfaces with B/C review, then demonstrates fixed + disabled parity on raw predictions and cache IDs. |
-| B · B1 | Reset responsibilities and the zero-based cut convention are defined. | Design the oracle/fresh-shot check with A. Integrate after the controller exposes its reset operation. |
-| C · C0 | Historical Colab T4 record. Human C's testing environment is pending. | Ask and wait first. Then verify that environment and write `context_files/DATASET_MANIFEST.md`, a machine-readable manifest and `development/EXPERIMENT_PROTOCOL.md`. |
+| Official baseline | [Historical GPU run and setup](../context_files/ENVIRONMENT.md), 110 frame records and two archived official pre-intervention cache snapshots. | Capture fresh pretrained raw arrays, encoder/head layouts and ordered IDs on C's evaluation backend. |
+| A · M1/M2 | [Contract 0.2](INTERFACE_CONTRACT.md) and fixed + disabled controller implemented locally. CPU checks reproduce both archived cache-ID snapshots and exercise descriptors and a same-frame reset. | B/C review the interface. C runs [E0 parity](../context_files/BASELINES.md). A investigates discrepancies before enabling adaptive anchors. |
+| B · B1 | Callable `CutPolicy.decide` boundary and read-only same-shot descriptors are available on A's branch. | B verifies its own oracle requests against fresh-shot predictions and reviews the reset contract. |
+| C · C0 | The human expects C to provide testing. The current evaluation environment, data manifest and protocol are unconfirmed in this checkout. | C confirms the environment with the human, runs E0, then records split and protocol. The parity diagnostic needs no labeled data. |
 | Integrated experiments · M3–M5 | Proposed modes and controls in [BASELINES.md](../context_files/BASELINES.md). | Oracle reset pilot, four-mode integration and final GPU comparisons remain pending. |
 
-The baseline JSON tests check saved evidence on CPU. A fresh official run, refactored parity, hard-cut behavior and final evaluator validation are separate checks. See [architecture decisions](DECISIONS.md) for upstream, path and output conventions. See PROJECT_CONTEXT.md §§9–10 for milestones and session templates.
+The CPU suite covers saved evidence, metadata, actual tensor ordering with a small fixture head, descriptor scoring and injected resets. Pretrained GPU parity, B's own cut policies and the evaluation pipeline have separate acceptance checks. [Architecture decisions](DECISIONS.md) · [Member A handoff](member_A/HANDOFF.md)
 
 ## Setup verification
 
