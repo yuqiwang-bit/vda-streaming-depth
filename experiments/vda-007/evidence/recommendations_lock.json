@@ -1,0 +1,29 @@
+{
+  "selected_h": 28,
+  "selected_k": 7,
+  "eligible_h": [
+    28,
+    31
+  ],
+  "eligible_k": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "near_k": [
+    7,
+    8
+  ],
+  "a_selection_sha256": "5efeb8555a1eec25d935f86043c25f1f73838af6af2a891b926bf7d058bfe51d",
+  "b_selection_sha256": "2c0a6312e91427c71cc1722d7b2fbbe2aedff03b4bc02944df27742ba4f18fd6",
+  "a_quality_sha256": "6e24ac9f2266e63899235a614557ab1bdadbd95f8b8938abf8ef4c4dedfd22ce",
+  "b_quality_sha256": "eb6f8fff23a2246d9b74df351a6841a015fc16e727eec0875f3457dcf6193a8d",
+  "development_frame_lock_sha256": "f41f4ca4197e2951226476dc7847d5bbc5ee31a91177864203cc01cd33cad3e6",
+  "locked_utc": "2026-12-06T07:13:35.887852+00:00"
+}

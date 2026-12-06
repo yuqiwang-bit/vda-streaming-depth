@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "sequences": [
+    {
+      "sequence": "rgbd_bonn_balloon",
+      "scored_frames": 86,
+      "scored_start": 60,
+      "scored_last": 145,
+      "available_pairs": 438,
+      "timestamp_pairs_before_png_check": 438,
+      "verified_cache_layers_per_join": 688,
+      "raw_archive_sha256": "edce0437561388030f74afb58e1258d52c77da5ee27f69882824bd00e272d2e3",
+      "dropped_rgb_index_rows": 0,
+      "dropped_depth_index_rows": 2
+    },
+    {
+      "sequence": "rgbd_bonn_placing_nonobstructing_box",
+      "scored_frames": 120,
+      "scored_start": 60,
+      "scored_last": 179,
+      "available_pairs": 720,
+      "timestamp_pairs_before_png_check": 720,
+      "verified_cache_layers_per_join": 960,
+      "raw_archive_sha256": "34d058a8b79ebdf10896ebafa0ec7c10c6e755dc161ffcd7d8b113cde0fbafcd",
+      "dropped_rgb_index_rows": 0,
+      "dropped_depth_index_rows": 3
+    }
+  ],
+  "evidence_files": 74,
+  "frozen_source_hashes": {
+    "acquire_gap_assets.py": "8302b79e446dcd7695c789bfcf171e0f283d6db65eb1687f4b1fb76cc1d310a8",
+    "acquire_holdout.py": "158748c6adee993a30218f57d6449d65bbe3147e6cffac633e33f211e1b57dee",
+    "benchmark.py": "d34cb75e488aa13a42e565fe79f7031a5d271b3b4c0b0ef831e16aebd5dcd611",
+    "cache_audit.py": "f71cc0c5875cdbb944dc82055bba9a91e5cde452c66b311afa090bcfbee73f91",
+    "fixed_stream.py": "b930a1c53da8c42ba24c0e772706e8b0d74527145c6aa08fe61a973db8145454",
+    "holdout_config.json": "0012e818f617bfbe5110db52fcfc1bd4dbd266f27afefca271dcc9190ed31ce0",
+    "lazy_history.py": "15422c9b21775ca298231193c8ff7355ae97e690536df06dabd108ea85491de4",
+    "parent_study_config.json": "fabdd62587d64ca3e6044258adb3f90f5ce275ac9f3d040dbd0be8b7946c5046",
+    "prepare_data.py": "ed119b858215fcc0514e31edcfaa37beeea12614cbee5ddefa2b3bb54a860f8b",
+    "protocol.json": "44177ba83d8571f2e48cd23c4a7323c81f38ca398afe7e5ebe3118fc25d3625c",
+    "run_anchor_probe.py": "b83408cbf85258f310df7390472a75b0f840360d0d221a4d3053d5935ff44b52",
+    "run_bonn_baseline.py": "a577627f978ec6e572877d93d2e86538aa94739e40bf1972be4a9e42e5cf3446",
+    "run_colab.py": "5819b269d80bff14731490796b2ed4d95d07059dace6f70884f995be9e69c1c9",
+    "run_study.py": "e69b49bcab9b7d541ab708df308fb334034c5f5e63f8f4ca11398c4ab542810d"
+  },
+  "shared_calibration": [
+    30,
+    59
+  ],
+  "paired_gpu": "NVIDIA L4",
+  "prototype_frozen_before_heldout": true,
+  "raw_rescore_exact": true
+}

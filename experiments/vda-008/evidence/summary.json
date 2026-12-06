@@ -1,0 +1,249 @@
+{
+  "status": "complete",
+  "experiment": "VDA-008",
+  "run_id": "run01",
+  "runtime": {
+    "colab_runtime_name": "runtimes/vda-007-run3-t4-6b475b11",
+    "gpu": "Tesla T4",
+    "gpu_total_mib": 14912.6875,
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "python": "3.13.16",
+    "numpy": "2.4.6",
+    "opencv": "4.14.0",
+    "xformers_installed": false,
+    "gpu_identity_and_driver": "GPU-ea821289-78ef-90b6-a408-3dffa794b4eb, 580.82.07"
+  },
+  "representatives": [
+    {
+      "arm": "A31",
+      "roles": [
+        "quality"
+      ],
+      "reasons": [
+        "Lowest worst of the two mean relative quality changes on the four-metric frontier."
+      ],
+      "metrics": {
+        "mean_absrel_delta_pct": 0.0,
+        "mean_temporal_delta_pct": 0.0,
+        "mean_ms": 80.26490331069337,
+        "max_peak_allocated_mib": 765.50341796875,
+        "worst_absrel_case": "tracking_to_box",
+        "worst_absrel_delta_pct": 0.0,
+        "worst_temporal_case": "tracking_to_box",
+        "worst_temporal_delta_pct": 0.0
+      },
+      "time_ms_vs_A31": 0.0,
+      "peak_mib_vs_A31": 0.0,
+      "speed_relation_to_A31": "tie"
+    },
+    {
+      "arm": "A08",
+      "roles": [
+        "speed"
+      ],
+      "reasons": [
+        "Best balanced quality among frontier arms tied with the lowest measured mean latency."
+      ],
+      "metrics": {
+        "mean_absrel_delta_pct": 20.391626250554847,
+        "mean_temporal_delta_pct": 13.360481973433401,
+        "mean_ms": 66.25406159467681,
+        "max_peak_allocated_mib": 670.8876953125,
+        "worst_absrel_case": "moving_box_to_balloon2",
+        "worst_absrel_delta_pct": 31.942787248961714,
+        "worst_temporal_case": "balloon2_to_moving_box",
+        "worst_temporal_delta_pct": 23.666428283487996
+      },
+      "time_ms_vs_A31": -14.010841716016557,
+      "peak_mib_vs_A31": -94.61572265625,
+      "speed_relation_to_A31": "faster"
+    },
+    {
+      "arm": "A18",
+      "roles": [
+        "balance"
+      ],
+      "reasons": [
+        "Nearest the latency midpoint with resolved timing differences to both endpoints."
+      ],
+      "metrics": {
+        "mean_absrel_delta_pct": 13.442368549521083,
+        "mean_temporal_delta_pct": 4.209127804833434,
+        "mean_ms": 73.35156792231247,
+        "max_peak_allocated_mib": 684.94580078125,
+        "worst_absrel_case": "moving_box_to_balloon2",
+        "worst_absrel_delta_pct": 50.26103382634963,
+        "worst_temporal_case": "moving_box_to_balloon2",
+        "worst_temporal_delta_pct": 7.736726685425288
+      },
+      "time_ms_vs_A31": -6.913335388380901,
+      "peak_mib_vs_A31": -80.5576171875,
+      "speed_relation_to_A31": "faster"
+    }
+  ],
+  "novel_cases": [
+    {
+      "id": "holdout_forward",
+      "prefix": "rgbd_bonn_person_tracking2",
+      "target": "rgbd_bonn_placing_nonobstructing_box2",
+      "hard": true
+    },
+    {
+      "id": "holdout_reverse",
+      "prefix": "rgbd_bonn_placing_nonobstructing_box2",
+      "target": "rgbd_bonn_person_tracking2",
+      "hard": true
+    },
+    {
+      "id": "holdout_natural_1",
+      "prefix": "rgbd_bonn_person_tracking2",
+      "target": "rgbd_bonn_person_tracking2",
+      "hard": false
+    },
+    {
+      "id": "holdout_natural_2",
+      "prefix": "rgbd_bonn_placing_nonobstructing_box2",
+      "target": "rgbd_bonn_placing_nonobstructing_box2",
+      "hard": false
+    }
+  ],
+  "verification": {
+    "status": "passed",
+    "a_budget_points": 24,
+    "a_new_trajectories": 12,
+    "b_new_trajectories": 108,
+    "b_timed_pairs": [
+      [
+        20,
+        0
+      ],
+      [
+        20,
+        1
+      ],
+      [
+        20,
+        2
+      ],
+      [
+        20,
+        3
+      ],
+      [
+        20,
+        7
+      ],
+      [
+        20,
+        8
+      ],
+      [
+        20,
+        9
+      ],
+      [
+        20,
+        10
+      ],
+      [
+        20,
+        11
+      ],
+      [
+        20,
+        12
+      ],
+      [
+        20,
+        20
+      ],
+      [
+        24,
+        0
+      ],
+      [
+        24,
+        20
+      ],
+      [
+        28,
+        0
+      ],
+      [
+        28,
+        15
+      ],
+      [
+        28,
+        16
+      ],
+      [
+        28,
+        17
+      ],
+      [
+        28,
+        18
+      ],
+      [
+        28,
+        19
+      ],
+      [
+        28,
+        20
+      ],
+      [
+        28,
+        28
+      ],
+      [
+        31,
+        0
+      ],
+      [
+        31,
+        18
+      ],
+      [
+        31,
+        19
+      ],
+      [
+        31,
+        20
+      ],
+      [
+        31,
+        21
+      ],
+      [
+        31,
+        22
+      ],
+      [
+        31,
+        31
+      ]
+    ],
+    "a31_official_exact_frames": 720,
+    "alpha1_a31_exact_frames": 720,
+    "held_quality_locked_before_execution": true,
+    "timing_gpu_identity_and_driver": "GPU-ea821289-78ef-90b6-a408-3dffa794b4eb, 580.82.07",
+    "development_replays": 822,
+    "holdout_replays": 36,
+    "development_resource_rows": 1592,
+    "holdout_resource_rows": 68,
+    "n_development_candidates": 276,
+    "n_holdout_candidates": 12,
+    "timing_rounds": 3,
+    "representatives": 3,
+    "novel_sources": [
+      "rgbd_bonn_person_tracking2",
+      "rgbd_bonn_placing_nonobstructing_box2"
+    ]
+  },
+  "development_frame_lock_sha256": "ed0463f36123b76b4c1b272bebab649c80e1b509cc8cd040ddda1a9f6ce50ab4",
+  "holdout_frame_lock_sha256": "41fb550bb5b07048111a9f20c8b648fca1bd0cba97af73db545e7cc92b3b2b7a"
+}

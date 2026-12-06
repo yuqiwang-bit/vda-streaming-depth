@@ -1,0 +1,22 @@
+{
+  "status": "ready_for_goal_completion",
+  "archive_members": 1147,
+  "evidence_sha256": "af74a51721f46f22f40ae0543ee271cc37672337d7247e90f03ecf3920a45fd2",
+  "same_device": "GPU-ea821289-78ef-90b6-a408-3dffa794b4eb, 580.82.07",
+  "a_quality_trajectories": 144,
+  "b_quality_rows": 1344,
+  "development_replays": 822,
+  "holdout_replays": 36,
+  "representatives": [
+    "A31",
+    "A08",
+    "A18"
+  ],
+  "held_sources": [
+    "rgbd_bonn_person_tracking2",
+    "rgbd_bonn_placing_nonobstructing_box2"
+  ],
+  "report_sha256": "291f312ccbc5eb5bfbceafdfccbb3bbf7439d81f8db9456e922a883fa4ef47c1",
+  "source_zip_sha256": "8138fa0093386734c74c7f9c55dc646a3bf870d368ebeffec59c860fcca91b19",
+  "git_commit": "0af2595b6a093880e113866a696bf90c0e54d3b9"
+}

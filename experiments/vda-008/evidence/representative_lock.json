@@ -1,0 +1,82 @@
+{
+  "selections": [
+    {
+      "arm": "A31",
+      "roles": [
+        "quality"
+      ],
+      "reasons": [
+        "Lowest worst of the two mean relative quality changes on the four-metric frontier."
+      ],
+      "metrics": {
+        "mean_absrel_delta_pct": 0.0,
+        "mean_temporal_delta_pct": 0.0,
+        "mean_ms": 80.26490331069337,
+        "max_peak_allocated_mib": 765.50341796875,
+        "worst_absrel_case": "tracking_to_box",
+        "worst_absrel_delta_pct": 0.0,
+        "worst_temporal_case": "tracking_to_box",
+        "worst_temporal_delta_pct": 0.0
+      },
+      "time_ms_vs_A31": 0.0,
+      "peak_mib_vs_A31": 0.0,
+      "speed_relation_to_A31": "tie"
+    },
+    {
+      "arm": "A08",
+      "roles": [
+        "speed"
+      ],
+      "reasons": [
+        "Best balanced quality among frontier arms tied with the lowest measured mean latency."
+      ],
+      "metrics": {
+        "mean_absrel_delta_pct": 20.391626250554847,
+        "mean_temporal_delta_pct": 13.360481973433401,
+        "mean_ms": 66.25406159467681,
+        "max_peak_allocated_mib": 670.8876953125,
+        "worst_absrel_case": "moving_box_to_balloon2",
+        "worst_absrel_delta_pct": 31.942787248961714,
+        "worst_temporal_case": "balloon2_to_moving_box",
+        "worst_temporal_delta_pct": 23.666428283487996
+      },
+      "time_ms_vs_A31": -14.010841716016557,
+      "peak_mib_vs_A31": -94.61572265625,
+      "speed_relation_to_A31": "faster"
+    },
+    {
+      "arm": "A18",
+      "roles": [
+        "balance"
+      ],
+      "reasons": [
+        "Nearest the latency midpoint with resolved timing differences to both endpoints."
+      ],
+      "metrics": {
+        "mean_absrel_delta_pct": 13.442368549521083,
+        "mean_temporal_delta_pct": 4.209127804833434,
+        "mean_ms": 73.35156792231247,
+        "max_peak_allocated_mib": 684.94580078125,
+        "worst_absrel_case": "moving_box_to_balloon2",
+        "worst_absrel_delta_pct": 50.26103382634963,
+        "worst_temporal_case": "moving_box_to_balloon2",
+        "worst_temporal_delta_pct": 7.736726685425288
+      },
+      "time_ms_vs_A31": -6.913335388380901,
+      "peak_mib_vs_A31": -80.5576171875,
+      "speed_relation_to_A31": "faster"
+    }
+  ],
+  "rules": {
+    "tolerance_guide_percent": 2,
+    "quality_priority": "Minimize larger of mean AbsRel and temporal percentage changes, then their sum, peak memory and measured time.",
+    "speed_priority": "Find the lowest mean latency. Among points tied with it by the paired range choose the best quality priority ordering.",
+    "middle": "Choose a point with resolved latency between quality and speed choices, nearest their midpoint. Omit it if such a point is absent. Deduplicate identical arms.",
+    "frontier": "Four-metric common-target hard-cut development frontier."
+  },
+  "development_frontier_sha256": "3018e0da1e9dc88603b92e8049a74f21b28c56352bf61115b01f9f73f9dfc665",
+  "paired_speed_sha256": "a6a56f582752167de7c6e5cd5efec0ec1e302d399b01e9c1ab80ca6e8cd95f7a",
+  "development_plot_sha256": "27b3118315a37bb9a8f40ff2351d2a5a1025b7e20d26519cdd47a74018bfd444",
+  "timing_lock_sha256": "b6a524050df6be795500b173c163fb13d9364636f9f1f0889efe822df904cd98",
+  "locked_utc": "2026-12-06T11:37:24.642278+00:00"
+}

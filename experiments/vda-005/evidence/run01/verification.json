@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "case": "tracking_to_box",
+      "audited_frames": 480,
+      "timing_replays": 16,
+      "parent_matched_frames": 240,
+      "old_read_frames_each_partial": 19,
+      "checked_offline_target_frames": 60,
+      "selector_picks_distinct": true
+    },
+    {
+      "case": "box_to_tracking",
+      "audited_frames": 480,
+      "timing_replays": 16,
+      "parent_matched_frames": 240,
+      "old_read_frames_each_partial": 19,
+      "checked_offline_target_frames": 60,
+      "selector_picks_distinct": true
+    },
+    {
+      "case": "box_natural",
+      "audited_frames": 480,
+      "timing_replays": 16,
+      "parent_matched_frames": 240,
+      "old_read_frames_each_partial": 19,
+      "checked_offline_target_frames": 60,
+      "selector_picks_distinct": false
+    },
+    {
+      "case": "tracking_natural",
+      "audited_frames": 480,
+      "timing_replays": 16,
+      "parent_matched_frames": 240,
+      "old_read_frames_each_partial": 19,
+      "checked_offline_target_frames": 60,
+      "selector_picks_distinct": false
+    }
+  ],
+  "checkerboard_disjoint_and_complete": true,
+  "positive_affine_self_check": true,
+  "initial_and_retirement_checks": true,
+  "score_and_timing_aggregation_checked": true
+}

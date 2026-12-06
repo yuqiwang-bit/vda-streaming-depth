@@ -1,0 +1,13 @@
+{
+  "status": "ready_for_goal_completion",
+  "source_sha256": "f68b3a37d2a21c1e146b8c27bc565acb5737cf342e55e9b19255e87c7cfde474",
+  "primary_evidence_sha256": "2c4f79f3340c081e3bcc46cd36a1b804d4d09cf88c26acb6ccd143ee8e95bf8e",
+  "report_sha256": "59b9515ea4cbb632651cfc6267ca085cd1914abee854f593f3eb63f0623705a0",
+  "colab_gpu": "NVIDIA L4",
+  "parent_exact_frames": 960,
+  "primary_four_arm_audit_rows": 1920,
+  "primary_separate_timing_replays": 64,
+  "confirmation_cases": 2,
+  "quality_gate_triggered": false,
+  "git_commit": "54648befbe23c472e547ffead297fb54c5822bc3"
+}

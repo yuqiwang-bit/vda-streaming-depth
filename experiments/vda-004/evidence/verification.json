@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "case": "tracking_to_box",
+      "arm_frame_rows": 480,
+      "timing_replays": 16,
+      "independent_reset_checked": true,
+      "matched_B_D_eval_whole_stream_frames": 120,
+      "matched_B_D_written_layers": 960
+    },
+    {
+      "case": "box_to_tracking",
+      "arm_frame_rows": 480,
+      "timing_replays": 16,
+      "independent_reset_checked": true,
+      "matched_B_D_eval_whole_stream_frames": 120,
+      "matched_B_D_written_layers": 960
+    },
+    {
+      "case": "box_natural",
+      "arm_frame_rows": 480,
+      "timing_replays": 0,
+      "independent_reset_checked": true,
+      "matched_B_D_eval_whole_stream_frames": 120,
+      "matched_B_D_written_layers": 960
+    },
+    {
+      "case": "tracking_natural",
+      "arm_frame_rows": 480,
+      "timing_replays": 0,
+      "independent_reset_checked": true,
+      "matched_B_D_eval_whole_stream_frames": 120,
+      "matched_B_D_written_layers": 960
+    }
+  ],
+  "frozen_frame_map": true,
+  "bytewise_audits_verified": true,
+  "quality_and_timing_aggregates_verified": true,
+  "detector_status": "not_triggered"
+}

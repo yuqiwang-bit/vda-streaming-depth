@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "experiment": "VDA-004",
+  "parent": "VDA-003/run02",
+  "parent_protocol_sha256": "44177ba83d8571f2e48cd23c4a7323c81f38ca398afe7e5ebe3118fc25d3625c",
+  "source_dataset": "https://www.ipb.uni-bonn.de/data/rgbd-dynamic-dataset/index.html",
+  "model": {
+    "checkpoint_sha256": "13379300b739e659f076a59d52e9801bd8d38c541a7e71f73bbca4dcfb013609",
+    "upstream_commit": "4f5ae23172ba60fd7bc11ef671cca678842c7072",
+    "input_size": 518,
+    "precision": "CUDA autocast FP16",
+    "interval": 41,
+    "capacity": 42,
+    "layers": 8
+  },
+  "sequences": [
+    "rgbd_bonn_kidnapping_box",
+    "rgbd_bonn_person_tracking"
+  ],
+  "pairing": {
+    "tolerance_ms": 20,
+    "stride": 3,
+    "use_present_original_pngs": true
+  },
+  "segments": {
+    "prefix": [
+      0,
+      59
+    ],
+    "target": [
+      60,
+      119
+    ],
+    "boundary": 60,
+    "artificial_hard_cuts": true
+  },
+  "cases": [
+    {
+      "id": "tracking_to_box",
+      "prefix": "rgbd_bonn_person_tracking",
+      "target": "rgbd_bonn_kidnapping_box",
+      "hard": true
+    },
+    {
+      "id": "box_to_tracking",
+      "prefix": "rgbd_bonn_kidnapping_box",
+      "target": "rgbd_bonn_person_tracking",
+      "hard": true
+    },
+    {
+      "id": "box_natural",
+      "prefix": "rgbd_bonn_kidnapping_box",
+      "target": "rgbd_bonn_kidnapping_box",
+      "hard": false
+    },
+    {
+      "id": "tracking_natural",
+      "prefix": "rgbd_bonn_person_tracking",
+      "target": "rgbd_bonn_person_tracking",
+      "hard": false
+    }
+  ],
+  "arms": {
+    "A": {
+      "reset": false,
+      "layerwise": false
+    },
+    "B": {
+      "reset": true,
+      "layerwise": false
+    },
+    "C": {
+      "reset": false,
+      "layerwise": true
+    },
+    "D": {
+      "reset": true,
+      "layerwise": true
+    }
+  },
+  "quality": {
+    "target_calibration_one_based": [
+      21,
+      50
+    ],
+    "natural_prefix_calibration_zero_based": [
+      30,
+      59
+    ],
+    "windows_one_based": [
+      [
+        1,
+        5
+      ],
+      [
+        6,
+        20
+      ],
+      [
+        1,
+        20
+      ]
+    ],
+    "temporal_assignment": "Ending frame. Omit transitions over artificial hard cuts. For the natural-prefix alternative fit include the real 59-to-60 transition.",
+    "required_drop_percent": 2,
+    "max_other_increase_percent": 2,
+    "gate": "Both artificial directions pass A versus B under the frozen shared target calibration, evaluated over target frames 1 to 20"
+  },
+  "performance": {
+    "timed_cases": "two artificial-cut directions",
+    "rounds": [
+      "ABDC",
+      "BCAD",
+      "CDBA",
+      "DACB"
+    ],
+    "scopes_zero_based_end_inclusive": {
+      "full_stream": [
+        0,
+        119
+      ],
+      "target_first20": [
+        60,
+        79
+      ],
+      "refilled_slots": [
+        71,
+        119
+      ],
+      "refilled_unique": [
+        102,
+        119
+      ]
+    },
+    "peak_metric": "Torch max allocated bytes within each frame call, including the live allocation at entry. Maximum across frames and four rounds.",
+    "latency": "Synchronized wall clock at each streaming call including reset bookkeeping at frame 60. Report pooled and per-round P50 and P95.",
+    "steady_frame_rule": "Use fixed absolute intervals for all configurations. At frame 71 B/D have 42 pre-read slots. At 102 B/D have 42 distinct pre-read IDs."
+  },
+  "detector": {
+    "condition": "run only after both known-cut A-to-B comparisons pass",
+    "source": "VDA-001/run01",
+    "resolution": [
+      64,
+      36
+    ],
+    "interpolation": "INTER_AREA",
+    "mean_abs_rgb_delta_strictly_greater_than": 0.22,
+    "match_cut_within_target_frames": 20,
+    "sequences": [
+      {
+        "name": "rgbd_bonn_balloon2",
+        "url": "https://www.ipb.uni-bonn.de/html/projects/rgbd_dynamic2019/rgbd_bonn_balloon2.zip"
+      },
+      {
+        "name": "rgbd_bonn_moving_obstructing_box",
+        "url": "https://www.ipb.uni-bonn.de/html/projects/rgbd_dynamic2019/rgbd_bonn_moving_obstructing_box.zip"
+      }
+    ],
+    "independent_cases": "two reverse artificial joins plus both natural continuations at fixed sample 60; use unchanged first 120 sampled frames"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "ready_for_goal_completion",
+  "pending": [],
+  "frozen_colab_source_sha256": "3ec2db48e13631ead81549de0a572940a6eeae885a5bfac065759e1075d5e97c",
+  "evidence_sha256": "1779efcbc2ccd197a87adebdc95877db562e42aa82d50deea4821eb50f0d2b5c",
+  "report_sha256": "62340d23b0cacf3cbe90489b81814f02a8d75ae17e67124549e2c4f34b7ad675",
+  "report_pages": 10,
+  "raw_verified": [
+    {
+      "file": "predictions/rgbd_bonn_balloon.npz",
+      "bytes": 207383177,
+      "sha256": "edce0437561388030f74afb58e1258d52c77da5ee27f69882824bd00e272d2e3"
+    },
+    {
+      "file": "predictions/rgbd_bonn_placing_nonobstructing_box.npz",
+      "bytes": 277911458,
+      "sha256": "34d058a8b79ebdf10896ebafa0ec7c10c6e755dc161ffcd7d8b113cde0fbafcd"
+    }
+  ],
+  "colab_examined_frames": 206,
+  "matching_new_layer_fingerprints_per_join": 1648,
+  "colab_rescore_exact": true,
+  "restored_archive_bitwise_match": true,
+  "git_commit": "5bff0a75efc7a55edcda6b290f30376dc8a833a8",
+  "git_branch": "codex/vda-003-holdout-cache"
+}

@@ -1,0 +1,16 @@
+{
+  "status": "ready_for_goal_completion",
+  "runtime": "runtimes/vda-004-cuts-l4",
+  "gpu": "NVIDIA L4",
+  "case_inputs": 4,
+  "audited_arm_frames": 1920,
+  "separate_timing_replays": 32,
+  "known_cut_gate": "not_passed",
+  "conditional_detector": "not_triggered",
+  "combined_peak_lower_and_exact_both": true,
+  "evidence_sha256": "1821e12f1041016ff5f6f212bf6fcc54fb449673dc277fd7ad0a916edc4e0289",
+  "source_sha256": "f8bbf2928b20776ecc2a1e5573f4ed0a460463b4c1b91faa0991d9fa24ae1bc5",
+  "report_sha256": "cf7f4207b1e00ae0f837d5b6c51aeafa12485b80bd9e64d096cadde758701655",
+  "curve_sha256": "e84a586af467e1fe5bc8212b1cdd191388bae0d2fe441b85bb9b027d522c3538",
+  "git_commit": "2c3dfeaaeaa6d47953dcb000cef61f8f103d5c64"
+}

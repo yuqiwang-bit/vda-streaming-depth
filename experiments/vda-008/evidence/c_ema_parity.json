@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "fixed_coefficient": 1.0,
+  "reference": "current same-card packed A31",
+  "verified_frames_by_case": {
+    "box_natural": 120,
+    "tracking_natural": 120,
+    "tracking_to_box": 120,
+    "box_to_tracking": 120,
+    "balloon2_to_moving_box": 120,
+    "moving_box_to_balloon2": 120
+  },
+  "checked": [
+    "raw output",
+    "read IDs",
+    "native slot order",
+    "eight writeback fingerprints",
+    "resident native capacity",
+    "exact shared-fit quality"
+  ]
+}

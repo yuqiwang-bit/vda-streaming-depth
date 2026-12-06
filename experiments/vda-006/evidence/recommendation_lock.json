@@ -1,0 +1,213 @@
+{
+  "directions": [
+    "tracking_to_box",
+    "box_to_tracking",
+    "balloon2_to_moving_box",
+    "moving_box_to_balloon2"
+  ],
+  "selection_window": "1-20",
+  "temporal_max_increase_percent": 2,
+  "depth_band_pp": 1,
+  "eligible_k": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "constrained_best_k": 21,
+  "eligible_near_minimum_k": [
+    20,
+    21
+  ],
+  "recommended_k": 20,
+  "unconstrained_depth_best_k": 22,
+  "constrained_best_delta_percent": {
+    "absrel": -19.452444608800157,
+    "temporal_change_mae_m": 1.2921351162483221
+  },
+  "recommended_delta_percent": {
+    "absrel": -18.958469193259546,
+    "temporal_change_mae_m": 0.7033091309669863
+  },
+  "unconstrained_best_delta_percent": {
+    "absrel": -19.965960389404376,
+    "temporal_change_mae_m": 2.2357657017501396
+  },
+  "per_direction": {
+    "tracking_to_box": {
+      "temporal_eligible_k": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "constrained_best_k": 16,
+      "near_minimum_k": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "unconstrained_depth_best_k": 16,
+      "range_pp": {
+        "absrel": 30.848623623089864,
+        "temporal_change_mae_m": 23.59180303997225
+      },
+      "recommended_delta_percent": {
+        "absrel": -29.11536352798032,
+        "temporal_change_mae_m": -4.085676985119225
+      }
+    },
+    "box_to_tracking": {
+      "temporal_eligible_k": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "constrained_best_k": 12,
+      "near_minimum_k": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "unconstrained_depth_best_k": 12,
+      "range_pp": {
+        "absrel": 21.06682155957078,
+        "temporal_change_mae_m": 18.1524757509409
+      },
+      "recommended_delta_percent": {
+        "absrel": -17.090449011886133,
+        "temporal_change_mae_m": -11.82558027015428
+      }
+    },
+    "balloon2_to_moving_box": {
+      "temporal_eligible_k": [
+        0
+      ],
+      "constrained_best_k": 0,
+      "near_minimum_k": [
+        0
+      ],
+      "unconstrained_depth_best_k": 13,
+      "range_pp": {
+        "absrel": 49.180000983991874,
+        "temporal_change_mae_m": 85.51071476809395
+      },
+      "recommended_delta_percent": {
+        "absrel": -37.71249753370122,
+        "temporal_change_mae_m": 17.819116106798095
+      }
+    },
+    "moving_box_to_balloon2": {
+      "temporal_eligible_k": [
+        0,
+        1,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "constrained_best_k": 28,
+      "near_minimum_k": [
+        28
+      ],
+      "unconstrained_depth_best_k": 31,
+      "range_pp": {
+        "absrel": 91.7330545389959,
+        "temporal_change_mae_m": 7.391075396307012
+      },
+      "recommended_delta_percent": {
+        "absrel": 8.084433300529481,
+        "temporal_change_mae_m": 0.9053776723433549
+      }
+    }
+  },
+  "common_direction_low_error_k": [],
+  "descriptive_pattern": "direction_specific_tradeoffs",
+  "grid_config_sha256": "8cf9130c2311548b2f531c585b38eb1f4b3a62acc13dbbde27ac35d2ac84bfe0",
+  "development_quality_sha256": "87fbd76318a5f645f8ca659ee10c88191e9f96bff53a2b5e2ba0b2c4610e4732",
+  "average_curve_sha256": "a1e51d996bab30f47fc5730af284bdf2565bbda395a68cdc459fa0d0565b567c",
+  "locked_utc": "2026-12-05T16:27:29.439843+00:00"
+}

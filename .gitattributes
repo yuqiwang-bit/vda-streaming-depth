@@ -3,3 +3,4 @@
 *.py -text
 *.sh text eol=lf
 experiments/second-reference-gap/results/fixed/metrics.csv -text
+experiments/vda-*/**/*.csv -text

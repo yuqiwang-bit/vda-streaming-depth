@@ -1,0 +1,136 @@
+{
+  "status": "passed",
+  "a_budget_points": 24,
+  "a_new_trajectories": 12,
+  "b_new_trajectories": 108,
+  "b_timed_pairs": [
+    [
+      20,
+      0
+    ],
+    [
+      20,
+      1
+    ],
+    [
+      20,
+      2
+    ],
+    [
+      20,
+      3
+    ],
+    [
+      20,
+      7
+    ],
+    [
+      20,
+      8
+    ],
+    [
+      20,
+      9
+    ],
+    [
+      20,
+      10
+    ],
+    [
+      20,
+      11
+    ],
+    [
+      20,
+      12
+    ],
+    [
+      20,
+      20
+    ],
+    [
+      24,
+      0
+    ],
+    [
+      24,
+      20
+    ],
+    [
+      28,
+      0
+    ],
+    [
+      28,
+      15
+    ],
+    [
+      28,
+      16
+    ],
+    [
+      28,
+      17
+    ],
+    [
+      28,
+      18
+    ],
+    [
+      28,
+      19
+    ],
+    [
+      28,
+      20
+    ],
+    [
+      28,
+      28
+    ],
+    [
+      31,
+      0
+    ],
+    [
+      31,
+      18
+    ],
+    [
+      31,
+      19
+    ],
+    [
+      31,
+      20
+    ],
+    [
+      31,
+      21
+    ],
+    [
+      31,
+      22
+    ],
+    [
+      31,
+      31
+    ]
+  ],
+  "a31_official_exact_frames": 720,
+  "alpha1_a31_exact_frames": 720,
+  "held_quality_locked_before_execution": true,
+  "timing_gpu_identity_and_driver": "GPU-ea821289-78ef-90b6-a408-3dffa794b4eb, 580.82.07",
+  "development_replays": 822,
+  "holdout_replays": 36,
+  "development_resource_rows": 1592,
+  "holdout_resource_rows": 68,
+  "n_development_candidates": 276,
+  "n_holdout_candidates": 12,
+  "timing_rounds": 3,
+  "representatives": 3,
+  "novel_sources": [
+    "rgbd_bonn_person_tracking2",
+    "rgbd_bonn_placing_nonobstructing_box2"
+  ]
+}

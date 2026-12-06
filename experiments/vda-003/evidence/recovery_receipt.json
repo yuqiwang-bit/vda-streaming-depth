@@ -1,0 +1,73 @@
+{
+  "run_id": "run03",
+  "phase": "complete",
+  "runtime_name": "runtimes/vda-bonn-l4-raw-recovery6",
+  "purpose": "recover the original run02 placing-box archive",
+  "model": {
+    "upstream_commit": "4f5ae23172ba60fd7bc11ef671cca678842c7072",
+    "weight_sha256": "13379300b739e659f076a59d52e9801bd8d38c541a7e71f73bbca4dcfb013609"
+  },
+  "runtime": {
+    "colab_runtime_name": "runtimes/vda-bonn-l4-raw-recovery6",
+    "gpu": "NVIDIA L4",
+    "gpu_total_mib": 22563.125,
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "python": "3.13.16",
+    "numpy": "2.4.6",
+    "opencv": "5.1.0",
+    "xformers_installed": false
+  },
+  "input_archive_sha256": "8eda7eabf1f71217d202d12f438201146a1488c1eb3664e21f490701934b9bcc",
+  "source_hashes": {
+    "acquire_gap_assets.py": "8302b79e446dcd7695c789bfcf171e0f283d6db65eb1687f4b1fb76cc1d310a8",
+    "acquire_holdout.py": "158748c6adee993a30218f57d6449d65bbe3147e6cffac633e33f211e1b57dee",
+    "benchmark.py": "d34cb75e488aa13a42e565fe79f7031a5d271b3b4c0b0ef831e16aebd5dcd611",
+    "cache_audit.py": "f71cc0c5875cdbb944dc82055bba9a91e5cde452c66b311afa090bcfbee73f91",
+    "fixed_stream.py": "b930a1c53da8c42ba24c0e772706e8b0d74527145c6aa08fe61a973db8145454",
+    "holdout_config.json": "0012e818f617bfbe5110db52fcfc1bd4dbd266f27afefca271dcc9190ed31ce0",
+    "lazy_history.py": "15422c9b21775ca298231193c8ff7355ae97e690536df06dabd108ea85491de4",
+    "parent_study_config.json": "fabdd62587d64ca3e6044258adb3f90f5ce275ac9f3d040dbd0be8b7946c5046",
+    "prepare_data.py": "ed119b858215fcc0514e31edcfaa37beeea12614cbee5ddefa2b3bb54a860f8b",
+    "protocol.json": "44177ba83d8571f2e48cd23c4a7323c81f38ca398afe7e5ebe3118fc25d3625c",
+    "run_anchor_probe.py": "b83408cbf85258f310df7390472a75b0f840360d0d221a4d3053d5935ff44b52",
+    "run_bonn_baseline.py": "a577627f978ec6e572877d93d2e86538aa94739e40bf1972be4a9e42e5cf3446",
+    "run_colab.py": "5819b269d80bff14731490796b2ed4d95d07059dace6f70884f995be9e69c1c9",
+    "run_study.py": "e69b49bcab9b7d541ab708df308fb334034c5f5e63f8f4ca11398c4ab542810d"
+  },
+  "original_npz_sha256": "34d058a8b79ebdf10896ebafa0ec7c10c6e755dc161ffcd7d8b113cde0fbafcd",
+  "original_npz_bytes": 277911458,
+  "raw": {
+    "name": "predictions.npz",
+    "bytes": 277911458,
+    "sha256": "34d058a8b79ebdf10896ebafa0ec7c10c6e755dc161ffcd7d8b113cde0fbafcd",
+    "arrays": [
+      "sample_indices",
+      "calibration_sample_indices",
+      "calibration_official",
+      "A_inverse_depth",
+      "B_inverse_depth"
+    ],
+    "C_reuses_B_bytes": true,
+    "D_reuses_A_bytes": false
+  },
+  "zip_bitwise_match": true,
+  "all_prediction_and_cache_fingerprints_match": true,
+  "complete_frames_per_arm": 180,
+  "eval_frames": 120,
+  "zlib": "1.3",
+  "launch_command": [
+    "/content/vda-003/recovery/restore_predictions.py",
+    "--root",
+    "/content/vda-003/recovery",
+    "--source",
+    "/content/vda-003/recovery/source",
+    "--evidence",
+    "/content/vda-003/recovery/evidence.zip",
+    "--runtime-name",
+    "runtimes/vda-bonn-l4-raw-recovery6"
+  ],
+  "supervisor_exit_code": 0,
+  "recovery_pid": 497,
+  "original_experiment": "VDA-003/run02"
+}

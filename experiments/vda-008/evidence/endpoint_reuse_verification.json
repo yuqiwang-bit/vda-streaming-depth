@@ -1,0 +1,860 @@
+{
+  "status": "passed",
+  "same_physical_device_as_007": true,
+  "gpu_identity_and_driver": "GPU-ea821289-78ef-90b6-a408-3dffa794b4eb, 580.82.07",
+  "a31_and_legacy_controls": {
+    "status": "passed",
+    "gpu_identity_and_driver": "GPU-ea821289-78ef-90b6-a408-3dffa794b4eb, 580.82.07",
+    "official_A31_frames_by_case": {
+      "tracking_to_box": 120,
+      "box_to_tracking": 120,
+      "balloon2_to_moving_box": 120,
+      "moving_box_to_balloon2": 120,
+      "box_natural": 120,
+      "tracking_natural": 120
+    },
+    "legacy_B31_frames_by_case_and_k": {
+      "tracking_to_box": {
+        "B31_K00": 120,
+        "B31_K01": 120,
+        "B31_K20": 120
+      },
+      "box_to_tracking": {
+        "B31_K00": 120,
+        "B31_K01": 120,
+        "B31_K20": 120
+      },
+      "balloon2_to_moving_box": {
+        "B31_K00": 120,
+        "B31_K01": 120,
+        "B31_K20": 120
+      },
+      "moving_box_to_balloon2": {
+        "B31_K00": 120,
+        "B31_K01": 120,
+        "B31_K20": 120
+      }
+    },
+    "checked": [
+      "raw inverse depth fingerprint",
+      "ordered read IDs",
+      "eight layer writeback fingerprints",
+      "cache writeback IDs",
+      "encoder and decoder calls"
+    ]
+  },
+  "existing_b_endpoints": {
+    "tracking_to_box": {
+      "B20_K00": {
+        "audited_frames": 120,
+        "matching_raw_depths": 120,
+        "window_absolute_differences": {
+          "1-5_absrel": 0.0,
+          "1-5_temporal_change_mae_m": 0.0,
+          "6-20_absrel": 0.0,
+          "6-20_temporal_change_mae_m": 0.0,
+          "1-20_absrel": 0.0,
+          "1-20_temporal_change_mae_m": 0.0,
+          "21-60_absrel": 0.0,
+          "21-60_temporal_change_mae_m": 0.0
+        },
+        "allowed_absolute_window_error": 0.0,
+        "structural_keys_checked": [
+          "read_ids",
+          "read_positions",
+          "current_position",
+          "committed_cache_ids",
+          "attention_qkv_lengths",
+          "ape_modules_verified",
+          "committed_layer_shapes",
+          "encoder_calls",
+          "decoder_calls",
+          "source_sequence",
+          "source_sample"
+        ]
+      },
+      "B20_K07": {
+        "audited_frames": 120,
+        "matching_raw_depths": 120,
+        "window_absolute_differences": {
+          "1-5_absrel": 0.0,
+          "1-5_temporal_change_mae_m": 0.0,
+          "6-20_absrel": 0.0,
+          "6-20_temporal_change_mae_m": 0.0,
+          "1-20_absrel": 0.0,
+          "1-20_temporal_change_mae_m": 0.0,
+          "21-60_absrel": 0.0,
+          "21-60_temporal_change_mae_m": 0.0
+        },
+        "allowed_absolute_window_error": 0.0,
+        "structural_keys_checked": [
+          "read_ids",
+          "read_positions",
+          "current_position",
+          "committed_cache_ids",
+          "attention_qkv_lengths",
+          "ape_modules_verified",
+          "committed_layer_shapes",
+          "encoder_calls",
+          "decoder_calls",
+          "source_sequence",
+          "source_sample"
+        ]
+      },
+      "B20_K20": {
+        "audited_frames": 120,
+        "matching_raw_depths": 120,
+        "window_absolute_differences": {
+          "1-5_absrel": 0.0,
+          "1-5_temporal_change_mae_m": 0.0,
+          "6-20_absrel": 0.0,
+          "6-20_temporal_change_mae_m": 0.0,
+          "1-20_absrel": 0.0,
+          "1-20_temporal_change_mae_m": 0.0,
+          "21-60_absrel": 0.0,
+          "21-60_temporal_change_mae_m": 0.0
+        },
+        "allowed_absolute_window_error": 0.0,
+        "structural_keys_checked": [
+          "read_ids",
+          "read_positions",
+          "current_position",
+          "committed_cache_ids",
+          "attention_qkv_lengths",
+          "ape_modules_verified",
+          "committed_layer_shapes",
+          "encoder_calls",
+          "decoder_calls",
+          "source_sequence",
+          "source_sample"
+        ]
+      },
+      "B24_K00": {
+        "audited_frames": 120,
+        "matching_raw_depths": 120,
+        "window_absolute_differences": {
+          "1-5_absrel": 0.0,
+          "1-5_temporal_change_mae_m": 0.0,
+          "6-20_absrel": 0.0,
+          "6-20_temporal_change_mae_m": 0.0,
+          "1-20_absrel": 0.0,
+          "1-20_temporal_change_mae_m": 0.0,
+          "21-60_absrel": 0.0,
+          "21-60_temporal_change_mae_m": 0.0
+        },
+        "allowed_absolute_window_error": 0.0,
+        "structural_keys_checked": [
+          "read_ids",
+          "read_positions",
+          "current_position",
+          "committed_cache_ids",
+          "attention_qkv_lengths",
+          "ape_modules_verified",
+          "committed_layer_shapes",
+          "encoder_calls",
+          "decoder_calls",
+          "source_sequence",
+          "source_sample"
+        ]
+      },
+      "B24_K20": {
+        "audited_frames": 120,
+        "matching_raw_depths": 120,
+        "window_absolute_differences": {
+          "1-5_absrel": 0.0,
+          "1-5_temporal_change_mae_m": 0.0,
+          "6-20_absrel": 0.0,
+          "6-20_temporal_change_mae_m": 0.0,
+          "1-20_absrel": 0.0,
+          "1-20_temporal_change_mae_m": 0.0,
+          "21-60_absrel": 0.0,
+          "21-60_temporal_change_mae_m": 0.0
+        },
+        "allowed_absolute_window_error": 0.0,
+        "structural_keys_checked": [
+          "read_ids",
+          "read_positions",
+          "current_position",
+          "committed_cache_ids",
+          "attention_qkv_lengths",
+          "ape_modules_verified",
+          "committed_layer_shapes",
+          "encoder_calls",
+          "decoder_calls",
+          "source_sequence",
+          "source_sample"
+        ]
+      },
+      "B28_K00": {
+        "audited_frames": 120,
+        "matching_raw_depths": 120,
+        "window_absolute_differences": {
+          "1-5_absrel": 0.0,
+          "1-5_temporal_change_mae_m": 0.0,
+          "6-20_absrel": 0.0,
+          "6-20_temporal_change_mae_m": 0.0,
+          "1-20_absrel": 0.0,
+          "1-20_temporal_change_mae_m": 0.0,
+          "21-60_absrel": 0.0,
+          "21-60_temporal_change_mae_m": 0.0
+        },
+        "allowed_absolute_window_error": 0.0,
+        "structural_keys_checked": [
+          "read_ids",
+          "read_positions",
+          "current_position",
+          "committed_cache_ids",
+          "attention_qkv_lengths",
+          "ape_modules_verified",
+          "committed_layer_shapes",
+          "encoder_calls",
+          "decoder_calls",
+          "source_sequence",
+          "source_sample"
+        ]
+      },
+      "B28_K20": {
+        "audited_frames": 120,
+        "matching_raw_depths": 120,
+        "window_absolute_differences": {
+          "1-5_absrel": 0.0,
+          "1-5_temporal_change_mae_m": 0.0,
+          "6-20_absrel": 0.0,
+          "6-20_temporal_change_mae_m": 0.0,
+          "1-20_absrel": 0.0,
+          "1-20_temporal_change_mae_m": 0.0,
+          "21-60_absrel": 0.0,
+          "21-60_temporal_change_mae_m": 0.0
+        },
+        "allowed_absolute_window_error": 0.0,
+        "structural_keys_checked": [
+          "read_ids",
+          "read_positions",
+          "current_position",
+          "committed_cache_ids",
+          "attention_qkv_lengths",
+          "ape_modules_verified",
+          "committed_layer_shapes",
+          "encoder_calls",
+          "decoder_calls",
+          "source_sequence",
+          "source_sample"
+        ]
+      },
+      "B31_K31": {
+        "audited_frames": 120,
+        "legacy_version": "VDA-006",
+        "same_gpu": "GPU-ea821289-78ef-90b6-a408-3dffa794b4eb, 580.82.07"
+      }
+    },
+    "box_to_tracking": {
+      "B20_K00": {
+        "audited_frames": 120,
+        "matching_raw_depths": 120,
+        "window_absolute_differences": {
+          "1-5_absrel": 0.0,
+          "1-5_temporal_change_mae_m": 0.0,
+          "6-20_absrel": 0.0,
+          "6-20_temporal_change_mae_m": 0.0,
+          "1-20_absrel": 0.0,
+          "1-20_temporal_change_mae_m": 0.0,
+          "21-60_absrel": 0.0,
+          "21-60_temporal_change_mae_m": 0.0
+        },
+        "allowed_absolute_window_error": 0.0,
+        "structural_keys_checked": [
+          "read_ids",
+          "read_positions",
+          "current_position",
+          "committed_cache_ids",
+          "attention_qkv_lengths",
+          "ape_modules_verified",
+          "committed_layer_shapes",
+          "encoder_calls",
+          "decoder_calls",
+          "source_sequence",
+          "source_sample"
+        ]
+      },
+      "B20_K07": {
+        "audited_frames": 120,
+        "matching_raw_depths": 120,
+        "window_absolute_differences": {
+          "1-5_absrel": 0.0,
+          "1-5_temporal_change_mae_m": 0.0,
+          "6-20_absrel": 0.0,
+          "6-20_temporal_change_mae_m": 0.0,
+          "1-20_absrel": 0.0,
+          "1-20_temporal_change_mae_m": 0.0,
+          "21-60_absrel": 0.0,
+          "21-60_temporal_change_mae_m": 0.0
+        },
+        "allowed_absolute_window_error": 0.0,
+        "structural_keys_checked": [
+          "read_ids",
+          "read_positions",
+          "current_position",
+          "committed_cache_ids",
+          "attention_qkv_lengths",
+          "ape_modules_verified",
+          "committed_layer_shapes",
+          "encoder_calls",
+          "decoder_calls",
+          "source_sequence",
+          "source_sample"
+        ]
+      },
+      "B20_K20": {
+        "audited_frames": 120,
+        "matching_raw_depths": 120,
+        "window_absolute_differences": {
+          "1-5_absrel": 0.0,
+          "1-5_temporal_change_mae_m": 0.0,
+          "6-20_absrel": 0.0,
+          "6-20_temporal_change_mae_m": 0.0,
+          "1-20_absrel": 0.0,
+          "1-20_temporal_change_mae_m": 0.0,
+          "21-60_absrel": 0.0,
+          "21-60_temporal_change_mae_m": 0.0
+        },
+        "allowed_absolute_window_error": 0.0,
+        "structural_keys_checked": [
+          "read_ids",
+          "read_positions",
+          "current_position",
+          "committed_cache_ids",
+          "attention_qkv_lengths",
+          "ape_modules_verified",
+          "committed_layer_shapes",
+          "encoder_calls",
+          "decoder_calls",
+          "source_sequence",
+          "source_sample"
+        ]
+      },
+      "B24_K00": {
+        "audited_frames": 120,
+        "matching_raw_depths": 120,
+        "window_absolute_differences": {
+          "1-5_absrel": 0.0,
+          "1-5_temporal_change_mae_m": 0.0,
+          "6-20_absrel": 0.0,
+          "6-20_temporal_change_mae_m": 0.0,
+          "1-20_absrel": 0.0,
+          "1-20_temporal_change_mae_m": 0.0,
+          "21-60_absrel": 0.0,
+          "21-60_temporal_change_mae_m": 0.0
+        },
+        "allowed_absolute_window_error": 0.0,
+        "structural_keys_checked": [
+          "read_ids",
+          "read_positions",
+          "current_position",
+          "committed_cache_ids",
+          "attention_qkv_lengths",
+          "ape_modules_verified",
+          "committed_layer_shapes",
+          "encoder_calls",
+          "decoder_calls",
+          "source_sequence",
+          "source_sample"
+        ]
+      },
+      "B24_K20": {
+        "audited_frames": 120,
+        "matching_raw_depths": 120,
+        "window_absolute_differences": {
+          "1-5_absrel": 0.0,
+          "1-5_temporal_change_mae_m": 0.0,
+          "6-20_absrel": 0.0,
+          "6-20_temporal_change_mae_m": 0.0,
+          "1-20_absrel": 0.0,
+          "1-20_temporal_change_mae_m": 0.0,
+          "21-60_absrel": 0.0,
+          "21-60_temporal_change_mae_m": 0.0
+        },
+        "allowed_absolute_window_error": 0.0,
+        "structural_keys_checked": [
+          "read_ids",
+          "read_positions",
+          "current_position",
+          "committed_cache_ids",
+          "attention_qkv_lengths",
+          "ape_modules_verified",
+          "committed_layer_shapes",
+          "encoder_calls",
+          "decoder_calls",
+          "source_sequence",
+          "source_sample"
+        ]
+      },
+      "B28_K00": {
+        "audited_frames": 120,
+        "matching_raw_depths": 120,
+        "window_absolute_differences": {
+          "1-5_absrel": 0.0,
+          "1-5_temporal_change_mae_m": 0.0,
+          "6-20_absrel": 0.0,
+          "6-20_temporal_change_mae_m": 0.0,
+          "1-20_absrel": 0.0,
+          "1-20_temporal_change_mae_m": 0.0,
+          "21-60_absrel": 0.0,
+          "21-60_temporal_change_mae_m": 0.0
+        },
+        "allowed_absolute_window_error": 0.0,
+        "structural_keys_checked": [
+          "read_ids",
+          "read_positions",
+          "current_position",
+          "committed_cache_ids",
+          "attention_qkv_lengths",
+          "ape_modules_verified",
+          "committed_layer_shapes",
+          "encoder_calls",
+          "decoder_calls",
+          "source_sequence",
+          "source_sample"
+        ]
+      },
+      "B28_K20": {
+        "audited_frames": 120,
+        "matching_raw_depths": 120,
+        "window_absolute_differences": {
+          "1-5_absrel": 0.0,
+          "1-5_temporal_change_mae_m": 0.0,
+          "6-20_absrel": 0.0,
+          "6-20_temporal_change_mae_m": 0.0,
+          "1-20_absrel": 0.0,
+          "1-20_temporal_change_mae_m": 0.0,
+          "21-60_absrel": 0.0,
+          "21-60_temporal_change_mae_m": 0.0
+        },
+        "allowed_absolute_window_error": 0.0,
+        "structural_keys_checked": [
+          "read_ids",
+          "read_positions",
+          "current_position",
+          "committed_cache_ids",
+          "attention_qkv_lengths",
+          "ape_modules_verified",
+          "committed_layer_shapes",
+          "encoder_calls",
+          "decoder_calls",
+          "source_sequence",
+          "source_sample"
+        ]
+      },
+      "B31_K31": {
+        "audited_frames": 120,
+        "legacy_version": "VDA-006",
+        "same_gpu": "GPU-ea821289-78ef-90b6-a408-3dffa794b4eb, 580.82.07"
+      }
+    },
+    "balloon2_to_moving_box": {
+      "B20_K00": {
+        "audited_frames": 120,
+        "matching_raw_depths": 120,
+        "window_absolute_differences": {
+          "1-5_absrel": 0.0,
+          "1-5_temporal_change_mae_m": 0.0,
+          "6-20_absrel": 0.0,
+          "6-20_temporal_change_mae_m": 0.0,
+          "1-20_absrel": 0.0,
+          "1-20_temporal_change_mae_m": 0.0,
+          "21-60_absrel": 0.0,
+          "21-60_temporal_change_mae_m": 0.0
+        },
+        "allowed_absolute_window_error": 0.0,
+        "structural_keys_checked": [
+          "read_ids",
+          "read_positions",
+          "current_position",
+          "committed_cache_ids",
+          "attention_qkv_lengths",
+          "ape_modules_verified",
+          "committed_layer_shapes",
+          "encoder_calls",
+          "decoder_calls",
+          "source_sequence",
+          "source_sample"
+        ]
+      },
+      "B20_K07": {
+        "audited_frames": 120,
+        "matching_raw_depths": 120,
+        "window_absolute_differences": {
+          "1-5_absrel": 0.0,
+          "1-5_temporal_change_mae_m": 0.0,
+          "6-20_absrel": 0.0,
+          "6-20_temporal_change_mae_m": 0.0,
+          "1-20_absrel": 0.0,
+          "1-20_temporal_change_mae_m": 0.0,
+          "21-60_absrel": 0.0,
+          "21-60_temporal_change_mae_m": 0.0
+        },
+        "allowed_absolute_window_error": 0.0,
+        "structural_keys_checked": [
+          "read_ids",
+          "read_positions",
+          "current_position",
+          "committed_cache_ids",
+          "attention_qkv_lengths",
+          "ape_modules_verified",
+          "committed_layer_shapes",
+          "encoder_calls",
+          "decoder_calls",
+          "source_sequence",
+          "source_sample"
+        ]
+      },
+      "B20_K20": {
+        "audited_frames": 120,
+        "matching_raw_depths": 120,
+        "window_absolute_differences": {
+          "1-5_absrel": 0.0,
+          "1-5_temporal_change_mae_m": 0.0,
+          "6-20_absrel": 0.0,
+          "6-20_temporal_change_mae_m": 0.0,
+          "1-20_absrel": 0.0,
+          "1-20_temporal_change_mae_m": 0.0,
+          "21-60_absrel": 0.0,
+          "21-60_temporal_change_mae_m": 0.0
+        },
+        "allowed_absolute_window_error": 0.0,
+        "structural_keys_checked": [
+          "read_ids",
+          "read_positions",
+          "current_position",
+          "committed_cache_ids",
+          "attention_qkv_lengths",
+          "ape_modules_verified",
+          "committed_layer_shapes",
+          "encoder_calls",
+          "decoder_calls",
+          "source_sequence",
+          "source_sample"
+        ]
+      },
+      "B24_K00": {
+        "audited_frames": 120,
+        "matching_raw_depths": 120,
+        "window_absolute_differences": {
+          "1-5_absrel": 0.0,
+          "1-5_temporal_change_mae_m": 0.0,
+          "6-20_absrel": 0.0,
+          "6-20_temporal_change_mae_m": 0.0,
+          "1-20_absrel": 0.0,
+          "1-20_temporal_change_mae_m": 0.0,
+          "21-60_absrel": 0.0,
+          "21-60_temporal_change_mae_m": 0.0
+        },
+        "allowed_absolute_window_error": 0.0,
+        "structural_keys_checked": [
+          "read_ids",
+          "read_positions",
+          "current_position",
+          "committed_cache_ids",
+          "attention_qkv_lengths",
+          "ape_modules_verified",
+          "committed_layer_shapes",
+          "encoder_calls",
+          "decoder_calls",
+          "source_sequence",
+          "source_sample"
+        ]
+      },
+      "B24_K20": {
+        "audited_frames": 120,
+        "matching_raw_depths": 120,
+        "window_absolute_differences": {
+          "1-5_absrel": 0.0,
+          "1-5_temporal_change_mae_m": 0.0,
+          "6-20_absrel": 0.0,
+          "6-20_temporal_change_mae_m": 0.0,
+          "1-20_absrel": 0.0,
+          "1-20_temporal_change_mae_m": 0.0,
+          "21-60_absrel": 0.0,
+          "21-60_temporal_change_mae_m": 0.0
+        },
+        "allowed_absolute_window_error": 0.0,
+        "structural_keys_checked": [
+          "read_ids",
+          "read_positions",
+          "current_position",
+          "committed_cache_ids",
+          "attention_qkv_lengths",
+          "ape_modules_verified",
+          "committed_layer_shapes",
+          "encoder_calls",
+          "decoder_calls",
+          "source_sequence",
+          "source_sample"
+        ]
+      },
+      "B28_K00": {
+        "audited_frames": 120,
+        "matching_raw_depths": 120,
+        "window_absolute_differences": {
+          "1-5_absrel": 0.0,
+          "1-5_temporal_change_mae_m": 0.0,
+          "6-20_absrel": 0.0,
+          "6-20_temporal_change_mae_m": 0.0,
+          "1-20_absrel": 0.0,
+          "1-20_temporal_change_mae_m": 0.0,
+          "21-60_absrel": 0.0,
+          "21-60_temporal_change_mae_m": 0.0
+        },
+        "allowed_absolute_window_error": 0.0,
+        "structural_keys_checked": [
+          "read_ids",
+          "read_positions",
+          "current_position",
+          "committed_cache_ids",
+          "attention_qkv_lengths",
+          "ape_modules_verified",
+          "committed_layer_shapes",
+          "encoder_calls",
+          "decoder_calls",
+          "source_sequence",
+          "source_sample"
+        ]
+      },
+      "B28_K20": {
+        "audited_frames": 120,
+        "matching_raw_depths": 120,
+        "window_absolute_differences": {
+          "1-5_absrel": 0.0,
+          "1-5_temporal_change_mae_m": 0.0,
+          "6-20_absrel": 0.0,
+          "6-20_temporal_change_mae_m": 0.0,
+          "1-20_absrel": 0.0,
+          "1-20_temporal_change_mae_m": 0.0,
+          "21-60_absrel": 0.0,
+          "21-60_temporal_change_mae_m": 0.0
+        },
+        "allowed_absolute_window_error": 0.0,
+        "structural_keys_checked": [
+          "read_ids",
+          "read_positions",
+          "current_position",
+          "committed_cache_ids",
+          "attention_qkv_lengths",
+          "ape_modules_verified",
+          "committed_layer_shapes",
+          "encoder_calls",
+          "decoder_calls",
+          "source_sequence",
+          "source_sample"
+        ]
+      },
+      "B31_K31": {
+        "audited_frames": 120,
+        "legacy_version": "VDA-006",
+        "same_gpu": "GPU-ea821289-78ef-90b6-a408-3dffa794b4eb, 580.82.07"
+      }
+    },
+    "moving_box_to_balloon2": {
+      "B20_K00": {
+        "audited_frames": 120,
+        "matching_raw_depths": 120,
+        "window_absolute_differences": {
+          "1-5_absrel": 0.0,
+          "1-5_temporal_change_mae_m": 0.0,
+          "6-20_absrel": 0.0,
+          "6-20_temporal_change_mae_m": 0.0,
+          "1-20_absrel": 0.0,
+          "1-20_temporal_change_mae_m": 0.0,
+          "21-60_absrel": 0.0,
+          "21-60_temporal_change_mae_m": 0.0
+        },
+        "allowed_absolute_window_error": 0.0,
+        "structural_keys_checked": [
+          "read_ids",
+          "read_positions",
+          "current_position",
+          "committed_cache_ids",
+          "attention_qkv_lengths",
+          "ape_modules_verified",
+          "committed_layer_shapes",
+          "encoder_calls",
+          "decoder_calls",
+          "source_sequence",
+          "source_sample"
+        ]
+      },
+      "B20_K07": {
+        "audited_frames": 120,
+        "matching_raw_depths": 120,
+        "window_absolute_differences": {
+          "1-5_absrel": 0.0,
+          "1-5_temporal_change_mae_m": 0.0,
+          "6-20_absrel": 0.0,
+          "6-20_temporal_change_mae_m": 0.0,
+          "1-20_absrel": 0.0,
+          "1-20_temporal_change_mae_m": 0.0,
+          "21-60_absrel": 0.0,
+          "21-60_temporal_change_mae_m": 0.0
+        },
+        "allowed_absolute_window_error": 0.0,
+        "structural_keys_checked": [
+          "read_ids",
+          "read_positions",
+          "current_position",
+          "committed_cache_ids",
+          "attention_qkv_lengths",
+          "ape_modules_verified",
+          "committed_layer_shapes",
+          "encoder_calls",
+          "decoder_calls",
+          "source_sequence",
+          "source_sample"
+        ]
+      },
+      "B20_K20": {
+        "audited_frames": 120,
+        "matching_raw_depths": 120,
+        "window_absolute_differences": {
+          "1-5_absrel": 0.0,
+          "1-5_temporal_change_mae_m": 0.0,
+          "6-20_absrel": 0.0,
+          "6-20_temporal_change_mae_m": 0.0,
+          "1-20_absrel": 0.0,
+          "1-20_temporal_change_mae_m": 0.0,
+          "21-60_absrel": 0.0,
+          "21-60_temporal_change_mae_m": 0.0
+        },
+        "allowed_absolute_window_error": 0.0,
+        "structural_keys_checked": [
+          "read_ids",
+          "read_positions",
+          "current_position",
+          "committed_cache_ids",
+          "attention_qkv_lengths",
+          "ape_modules_verified",
+          "committed_layer_shapes",
+          "encoder_calls",
+          "decoder_calls",
+          "source_sequence",
+          "source_sample"
+        ]
+      },
+      "B24_K00": {
+        "audited_frames": 120,
+        "matching_raw_depths": 120,
+        "window_absolute_differences": {
+          "1-5_absrel": 0.0,
+          "1-5_temporal_change_mae_m": 0.0,
+          "6-20_absrel": 0.0,
+          "6-20_temporal_change_mae_m": 0.0,
+          "1-20_absrel": 0.0,
+          "1-20_temporal_change_mae_m": 0.0,
+          "21-60_absrel": 0.0,
+          "21-60_temporal_change_mae_m": 0.0
+        },
+        "allowed_absolute_window_error": 0.0,
+        "structural_keys_checked": [
+          "read_ids",
+          "read_positions",
+          "current_position",
+          "committed_cache_ids",
+          "attention_qkv_lengths",
+          "ape_modules_verified",
+          "committed_layer_shapes",
+          "encoder_calls",
+          "decoder_calls",
+          "source_sequence",
+          "source_sample"
+        ]
+      },
+      "B24_K20": {
+        "audited_frames": 120,
+        "matching_raw_depths": 120,
+        "window_absolute_differences": {
+          "1-5_absrel": 0.0,
+          "1-5_temporal_change_mae_m": 0.0,
+          "6-20_absrel": 0.0,
+          "6-20_temporal_change_mae_m": 0.0,
+          "1-20_absrel": 0.0,
+          "1-20_temporal_change_mae_m": 0.0,
+          "21-60_absrel": 0.0,
+          "21-60_temporal_change_mae_m": 0.0
+        },
+        "allowed_absolute_window_error": 0.0,
+        "structural_keys_checked": [
+          "read_ids",
+          "read_positions",
+          "current_position",
+          "committed_cache_ids",
+          "attention_qkv_lengths",
+          "ape_modules_verified",
+          "committed_layer_shapes",
+          "encoder_calls",
+          "decoder_calls",
+          "source_sequence",
+          "source_sample"
+        ]
+      },
+      "B28_K00": {
+        "audited_frames": 120,
+        "matching_raw_depths": 120,
+        "window_absolute_differences": {
+          "1-5_absrel": 0.0,
+          "1-5_temporal_change_mae_m": 0.0,
+          "6-20_absrel": 0.0,
+          "6-20_temporal_change_mae_m": 0.0,
+          "1-20_absrel": 0.0,
+          "1-20_temporal_change_mae_m": 0.0,
+          "21-60_absrel": 0.0,
+          "21-60_temporal_change_mae_m": 0.0
+        },
+        "allowed_absolute_window_error": 0.0,
+        "structural_keys_checked": [
+          "read_ids",
+          "read_positions",
+          "current_position",
+          "committed_cache_ids",
+          "attention_qkv_lengths",
+          "ape_modules_verified",
+          "committed_layer_shapes",
+          "encoder_calls",
+          "decoder_calls",
+          "source_sequence",
+          "source_sample"
+        ]
+      },
+      "B28_K20": {
+        "audited_frames": 120,
+        "matching_raw_depths": 120,
+        "window_absolute_differences": {
+          "1-5_absrel": 0.0,
+          "1-5_temporal_change_mae_m": 0.0,
+          "6-20_absrel": 0.0,
+          "6-20_temporal_change_mae_m": 0.0,
+          "1-20_absrel": 0.0,
+          "1-20_temporal_change_mae_m": 0.0,
+          "21-60_absrel": 0.0,
+          "21-60_temporal_change_mae_m": 0.0
+        },
+        "allowed_absolute_window_error": 0.0,
+        "structural_keys_checked": [
+          "read_ids",
+          "read_positions",
+          "current_position",
+          "committed_cache_ids",
+          "attention_qkv_lengths",
+          "ape_modules_verified",
+          "committed_layer_shapes",
+          "encoder_calls",
+          "decoder_calls",
+          "source_sequence",
+          "source_sample"
+        ]
+      },
+      "B31_K31": {
+        "audited_frames": 120,
+        "legacy_version": "VDA-006",
+        "same_gpu": "GPU-ea821289-78ef-90b6-a408-3dffa794b4eb, 580.82.07"
+      }
+    }
+  }
+}

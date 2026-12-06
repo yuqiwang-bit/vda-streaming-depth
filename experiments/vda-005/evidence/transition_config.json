@@ -1,0 +1,216 @@
+{
+  "experiment": "VDA-005",
+  "version": 1,
+  "parent": "VDA-004/run01",
+  "parent_evidence_sha256": "1821e12f1041016ff5f6f212bf6fcc54fb449673dc277fd7ad0a916edc4e0289",
+  "parent_protocol_sha256": "44177ba83d8571f2e48cd23c4a7323c81f38ca398afe7e5ebe3118fc25d3625c",
+  "model": {
+    "upstream_commit": "4f5ae23172ba60fd7bc11ef671cca678842c7072",
+    "weights_sha256": "13379300b739e659f076a59d52e9801bd8d38c541a7e71f73bbca4dcfb013609",
+    "input_size": 518,
+    "precision": "CUDA autocast FP16",
+    "interval": 41,
+    "cache_slots": 42,
+    "cache_layers": 8
+  },
+  "main_cases": [
+    "tracking_to_box",
+    "box_to_tracking",
+    "box_natural",
+    "tracking_natural"
+  ],
+  "prefix_zero_based": [
+    0,
+    59
+  ],
+  "target_zero_based": [
+    60,
+    119
+  ],
+  "pairing": {
+    "tolerance_ms": 20,
+    "stride": 3,
+    "use_present_original_pngs": true
+  },
+  "arms": {
+    "A": "official_history",
+    "B": "full_reset",
+    "C": "keep_last_at_reset",
+    "D": "select_one_at_reset"
+  },
+  "schedule": {
+    "reset_at": 60,
+    "temporary_second_slot_zero_based": 1,
+    "selected_read_target_frames_one_based": [
+      2,
+      20
+    ],
+    "retire_at": 80,
+    "active_old_records": 1,
+    "candidate_ids_zero_based": [
+      0,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59
+    ],
+    "prefix_descriptors": "D only. Store one per physical live prefix ID.",
+    "selector": {
+      "feature": "Last exposed frozen DINOv2 intermediate-layer patch tokens without class token, from the frame's single encoder call",
+      "grid": [
+        4,
+        4
+      ],
+      "pooling": "adaptive average pooling in preprocessed patch coordinates",
+      "normalization": "per region L2 FP32",
+      "ranking": "median of 16 corresponding region cosines, two middle entries averaged, tie to greatest global frame ID",
+      "coverage_cosine_ge": 0.5,
+      "coverage_role": "record only, never used to exclude candidates"
+    }
+  },
+  "quality": {
+    "bins_one_based": [
+      [
+        1,
+        5
+      ],
+      [
+        6,
+        20
+      ],
+      [
+        1,
+        20
+      ],
+      [
+        21,
+        60
+      ]
+    ],
+    "main_calibration": "exact VDA-004 independent official natural-stream fit, samples 80 through 109",
+    "natural_alternative": "exact VDA-004 common prefix fit, samples 30 through 59, including true 59 to 60 pair",
+    "primary_metrics": [
+      "AbsRel",
+      "adjacent depth change MAE in meters"
+    ],
+    "temporal_binning": "ending-frame bin, exclude synthetic cut boundary",
+    "two_percent_reference": 2,
+    "expansion_rule": "Original two-direction full-window gate against A is one gain of at least 2% and other worsening no more than 2%. Record the same test against B in frames 6 to 20 as a recovery criterion."
+  },
+  "diagnostic": {
+    "tile_size_in_original_pixels": 8,
+    "train_parity": 0,
+    "test_parity": 1,
+    "min_train_pixels": 1024,
+    "min_inverse_truth_p95_minus_p05": 0.02,
+    "min_raw_p95_minus_p05": 0.0001,
+    "invalid_fit": "No reported coefficient if support or positive-slope test fails. Compare the two arms on the same identifiable held-out frames.",
+    "fitting": "Positive affine regression from raw inverse depth to 1/(sensor depth+1e-8). Keep the VDA-004 clipping and mask for AbsRel.",
+    "fixed_fit_train_target_frames": [
+      1,
+      5
+    ],
+    "fixed_fit_test_target_frames": [
+      6,
+      20
+    ],
+    "per_frame_diagnosis_target_frames": [
+      1,
+      60
+    ],
+    "signed_gap": "reset B minus retain A",
+    "reported_diagnostics": [
+      "AbsRel",
+      "MAE of unclipped affine inverse depth in inverse meters",
+      "signed inverse residual"
+    ]
+  },
+  "performance": {
+    "rounds": [
+      "ABDC",
+      "BCAD",
+      "CDBA",
+      "DACB"
+    ],
+    "scopes_zero_based_end_inclusive": {
+      "whole": [
+        0,
+        119
+      ],
+      "prefix": [
+        0,
+        59
+      ],
+      "boundary": [
+        60,
+        60
+      ],
+      "active": [
+        61,
+        79
+      ],
+      "after_retirement": [
+        80,
+        119
+      ]
+    },
+    "peak": "PyTorch max allocated bytes, includes live entry allocations; separate from audit",
+    "time": "Wall-clock CUDA-synchronized frame latency, including descriptor maintenance, cut match, clear, replacement and retire"
+  },
+  "confirmation": {
+    "policy": "When schedule and Colab permit after the core export, repeat the frozen analysis and four arms on both new directions. Report positive, close or adverse findings. The 2% gate remains the criterion for claiming a quality candidate.",
+    "sequences": [
+      {
+        "name": "rgbd_bonn_balloon2",
+        "url": "https://www.ipb.uni-bonn.de/html/projects/rgbd_dynamic2019/rgbd_bonn_balloon2.zip"
+      },
+      {
+        "name": "rgbd_bonn_moving_obstructing_box",
+        "url": "https://www.ipb.uni-bonn.de/html/projects/rgbd_dynamic2019/rgbd_bonn_moving_obstructing_box.zip"
+      }
+    ],
+    "cuts_zero_based": 60,
+    "model_and_selectors": "unchanged",
+    "cases": [
+      "balloon2_to_moving_box",
+      "moving_box_to_balloon2"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "h31_official_audit_frames": 720,
+  "h31_legacy_audit_frames": 1440,
+  "a_budget_points": 22,
+  "b_new_trajectories": 100,
+  "b_new_target_frame_evaluations": 6000,
+  "audited_development_frames": 29280,
+  "audited_holdout_frames": 1920,
+  "holdout_hard_cases": [
+    "new_crowd_to_moving_box",
+    "new_moving_box_to_crowd"
+  ],
+  "holdout_natural_cases": [
+    "new_crowd_natural",
+    "new_moving_box_natural"
+  ],
+  "actual_attention_lengths_and_position_rows_checked": true,
+  "writeback_and_reference_release_checked": true,
+  "slot_displacement_against_actual_matched_reset_checked": true,
+  "holdout_started_after_lock": true,
+  "quality_and_shared_fit_checked": true,
+  "timed_replays": 96,
+  "timed_cases": 4,
+  "arm_count": 6,
+  "timing_rounds": 4,
+  "resource_rows": 136
+}

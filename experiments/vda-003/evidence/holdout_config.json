@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "experiment_id": "VDA-003",
+  "purpose": "Held-out compact-cache validation in frozen streaming VDA-S",
+  "parent": {
+    "protocol_sha256": "44177ba83d8571f2e48cd23c4a7323c81f38ca398afe7e5ebe3118fc25d3625c",
+    "study_sha256": "fabdd62587d64ca3e6044258adb3f90f5ce275ac9f3d040dbd0be8b7946c5046",
+    "development_route": "stop_fixed_interval_expansion",
+    "source": "VDA-002/run01"
+  },
+  "model": {
+    "name": "VDA-S relative depth",
+    "input_size": 518,
+    "precision": "CUDA autocast FP16",
+    "checkpoint_sha256": "13379300b739e659f076a59d52e9801bd8d38c541a7e71f73bbca4dcfb013609",
+    "upstream_commit": "4f5ae23172ba60fd7bc11ef671cca678842c7072"
+  },
+  "held_out": {
+    "sequences": [
+      {
+        "name": "rgbd_bonn_balloon",
+        "url": "https://www.ipb.uni-bonn.de/html/projects/rgbd_dynamic2019/rgbd_bonn_balloon.zip"
+      },
+      {
+        "name": "rgbd_bonn_placing_nonobstructing_box",
+        "url": "https://www.ipb.uni-bonn.de/html/projects/rgbd_dynamic2019/rgbd_bonn_placing_nonobstructing_box.zip"
+      }
+    ],
+    "start_sample": 60,
+    "max_frames": 120,
+    "stride": 3,
+    "rgb_depth_tolerance_ms": 20,
+    "calibration_samples_inclusive": [
+      30,
+      59
+    ],
+    "include_first_boundary_in_temporal_metric": true
+  },
+  "arms": {
+    "A": {
+      "name": "Official",
+      "second_reference_age": 41,
+      "capacity": 42
+    },
+    "B": {
+      "name": "Fixed 35",
+      "second_reference_age": 35,
+      "capacity": 42
+    },
+    "C": {
+      "name": "Compact 35",
+      "second_reference_age": 35,
+      "capacity": 36
+    }
+  },
+  "controls": {
+    "official_prefix_frames": 60,
+    "recent_frames": 29,
+    "expected_history_layers": 8,
+    "expected_reads_steady": 31,
+    "forward_calls_per_frame": {
+      "encoder": 1,
+      "decoder": 1
+    },
+    "quality_tolerance_percent": 2,
+    "expected_resident_byte_ratio": [
+      36,
+      42
+    ],
+    "trajectory_equivalence": [
+      "pair_index",
+      "read_ids",
+      "inverse_depth_float32_bytes",
+      "eight_committed_layer_fingerprints"
+    ],
+    "memory_success": "Strict steady-state peak allocated reduction on each held-out window",
+    "timing_order": [
+      "ABC",
+      "BCA",
+      "CAB"
+    ],
+    "timing_summary": "Synchronized wall time per streaming call, paired repeated order. Pooled frame percentiles and per-round quantiles. Allocated peak is the maximum across rounds.",
+    "measurement_excludes": [
+      "model loading",
+      "image decoding from ZIP",
+      "fingerprinting",
+      "quality scoring"
+    ]
+  },
+  "prototype": {
+    "name": "D",
+    "strategy": "Materialize one packed historical layer on indexing by its attention block",
+    "second_reference_age": 41,
+    "capacity": 42,
+    "development_sequence_names": [
+      "rgbd_bonn_kidnapping_box",
+      "rgbd_bonn_person_tracking"
+    ],
+    "development_deadline_seconds": 86400,
+    "development_order": [
+      "AD",
+      "DA"
+    ],
+    "pass_rule": "Full warmup and evaluated frames exactly match official predictions, read IDs, and all eight committed states. Strict steady-state allocated peak decrease in both development windows.",
+    "heldout_order": [
+      "AD",
+      "DA"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "status": "ready_for_goal_completion",
+  "gpu": "Tesla T4",
+  "selected_h": 28,
+  "selected_k": 7,
+  "b_new_targets": 6000,
+  "archived_targets": 7680,
+  "timed_replays": 96,
+  "source_zip_sha256": "7ac8ee07a4fd612afdb2d379024cef66d6b5bbd67e08dd8f30020046444ec9d3",
+  "verified_archive_sha256": "fa71f8a925c8439a4f2bb9fa4d8873c7f232740c79aa79130c6c850e151e26a6",
+  "report_sha256": "19f5e88e099a0b2cc42603e0dc8c7ed75a0c4cb9ad889047affa7f9a0ed3de83",
+  "git_commit": "52281dfa14b6b8a430fe3e3d6e551f19626f1482"
+}

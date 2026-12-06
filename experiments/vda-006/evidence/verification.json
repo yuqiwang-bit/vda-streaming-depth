@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "grid_target_frame_replays": 7680,
+  "audited_full_stream_frames": {
+    "development": 16320,
+    "holdout": 960,
+    "natural": 960
+  },
+  "parent_exact_prediction_frames_by_arm": {
+    "A": 0,
+    "K00": 0,
+    "K01": 0
+  },
+  "parent_exact_eight_layer_writeback_frames_by_arm": {
+    "A": 0,
+    "K00": 0,
+    "K01": 0
+  },
+  "verified_equivalent_endpoint_frames_by_arm": {
+    "A": 480,
+    "K00": 480,
+    "K01": 480
+  },
+  "same_device_legacy_endpoint_replays": 12,
+  "per_frame_actual_read_ids_and_releases_checked": true,
+  "all_reset_first_frames_exact": true,
+  "priority_finished_before_remaining_grid": true,
+  "common_calibration_and_window_aggregation_checked": true,
+  "recommended_k": 20,
+  "holdout_bound_to_recommendation": true,
+  "holdout_cases": [
+    "crowd2_to_removing_box",
+    "removing_box_to_crowd2"
+  ],
+  "natural_cases": [
+    "box_natural",
+    "tracking_natural"
+  ],
+  "timing_scopes": 120
+}

@@ -1,0 +1,97 @@
+{
+  "experiment": "VDA-008",
+  "version": 1,
+  "parent007": {
+    "git_commit": "52281dfa14b6b8a430fe3e3d6e551f19626f1482",
+    "evidence_sha256": "fa71f8a925c8439a4f2bb9fa4d8873c7f232740c79aa79130c6c850e151e26a6",
+    "source_zip_sha256": "7ac8ee07a4fd612afdb2d379024cef66d6b5bbd67e08dd8f30020046444ec9d3",
+    "source_manifest_sha256": "7bcf8fea7eec2264087e00b02564384d2b9782018de4f13c4efe7e6cd28ba2b7",
+    "config_sha256": "8db1d38dac5fb18ce3cc2f0b5198f1eab86228d3ed72d3aebc72cb915c41810e"
+  },
+  "a": {
+    "min_h": 8,
+    "max_h": 31,
+    "new_h": [
+      29,
+      30
+    ],
+    "comparison_h": 28
+  },
+  "b": {
+    "new_h": 28,
+    "archive_k": [
+      0,
+      20
+    ],
+    "new_traces": 108,
+    "timing_fixed": {
+      "20": [
+        0,
+        7,
+        20
+      ],
+      "24": [
+        0,
+        20
+      ],
+      "28": [
+        0,
+        20,
+        28
+      ],
+      "31": [
+        0,
+        20,
+        31
+      ]
+    },
+    "timing_rule": "Time every within-H nondominated point in the two equally weighted development quality means, plus the fixed reset, bridge, all-old and VDA-007 B20/K7 controls. Preserve quality for every untimed candidate."
+  },
+  "c": {
+    "h": 31,
+    "alphas": [
+      0,
+      0.9,
+      1
+    ],
+    "source": "https://arxiv.org/html/2512.04678v2#S3.SS2"
+  },
+  "timing": {
+    "rounds": 3,
+    "warmup_frames_per_shape": 51,
+    "order_seed": "VDA-008",
+    "reference_scope": "common_target_history",
+    "secondary_scope": "whole",
+    "speed_rule": "Within each case and round pair segment mean CUDA-synchronized latencies. Combine cases with equal weight at each round. A speed difference is resolved only if the complete paired range is strictly on one side of zero. Otherwise compare it as a speed tie."
+  },
+  "selection": {
+    "tolerance_guide_percent": 2,
+    "quality_priority": "Minimize larger of mean AbsRel and temporal percentage changes, then their sum, peak memory and measured time.",
+    "speed_priority": "Find the lowest mean latency. Among points tied with it by the paired range choose the best quality priority ordering.",
+    "middle": "Choose a point with resolved latency between quality and speed choices, nearest their midpoint. Omit it if such a point is absent. Deduplicate identical arms.",
+    "frontier": "Four-metric common-target hard-cut development frontier."
+  },
+  "holdout": {
+    "dataset": "https://www.ipb.uni-bonn.de/data/rgbd-dynamic-dataset/",
+    "source": "https://www.ipb.uni-bonn.de/html/projects/rgbd_dynamic2019",
+    "pairs": [
+      [
+        "rgbd_bonn_person_tracking2",
+        "rgbd_bonn_balloon_tracking2"
+      ],
+      [
+        "rgbd_bonn_placing_nonobstructing_box2",
+        "rgbd_bonn_placing_nonobstructing_box3"
+      ]
+    ],
+    "hard_ids": [
+      "holdout_forward",
+      "holdout_reverse"
+    ],
+    "natural_ids": [
+      "holdout_natural_1",
+      "holdout_natural_2"
+    ],
+    "selection_lock": "Freeze on the full development measurement set before any holdout metrics or predictions."
+  }
+}

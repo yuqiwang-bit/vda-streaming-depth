@@ -1,0 +1,12 @@
+{
+  "status": "ready_for_goal_completion",
+  "grid_targets": 7680,
+  "recommendation": 20,
+  "held_out_directions": 2,
+  "natural_cases": 2,
+  "timing_replays": 144,
+  "gpu": "Tesla T4",
+  "verified_archive_sha256": "47ac2b69ed14e919634b7a4f9d6c9154ed48a5f7573f01c42d3c84b9adbb5495",
+  "report_sha256": "4a25d3459400fe1e734ae828fe20fb82cab0d79eb58517378816efece9848255",
+  "git_commit": "6bbce5f26b91dc1c33053d3a172969ed4f32395e"
+}

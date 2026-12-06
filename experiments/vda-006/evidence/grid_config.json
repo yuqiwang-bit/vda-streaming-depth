@@ -1,0 +1,171 @@
+{
+  "version": 1,
+  "experiment": "VDA-006",
+  "parent": {
+    "protocol_sha256": "44177ba83d8571f2e48cd23c4a7323c81f38ca398afe7e5ebe3118fc25d3625c",
+    "transition_config_sha256": "62c818f373a01f2950eca2e32e0021e416a63c8717503c650a7b7ec020c1aecf",
+    "primary_evidence_sha256": "2c4f79f3340c081e3bcc46cd36a1b804d4d09cf88c26acb6ccd143ee8e95bf8e",
+    "additional_evidence_sha256": "7d5a3d7330383335ef1a23c1cbae6af2c143a52b5da6155e5db2832dd3a27580",
+    "endpoint_arms": {
+      "A": "A",
+      "K00": "B",
+      "K01": "C"
+    },
+    "archived_gpu": "NVIDIA L4",
+    "endpoint_policy": "Compare all inputs, reads, prediction hashes and written tensors with VDA-005. On another GPU, or on any archived hash difference, replay the unchanged VDA-005 endpoint on the allocated GPU and require exact new-versus-legacy parity. Report archived drift separately."
+  },
+  "model": {
+    "upstream_commit": "4f5ae23172ba60fd7bc11ef671cca678842c7072",
+    "checkpoint_sha256": "13379300b739e659f076a59d52e9801bd8d38c541a7e71f73bbca4dcfb013609",
+    "input_size": 518,
+    "precision": "CUDA autocast FP16",
+    "encoder_decoders_per_frame": [
+      1,
+      1
+    ]
+  },
+  "pairing": {
+    "tolerance_ms": 20,
+    "stride": 3,
+    "use_present_original_pngs": true
+  },
+  "schedule": {
+    "prefix_zero_based": [
+      0,
+      59
+    ],
+    "target_zero_based": [
+      60,
+      119
+    ],
+    "reset_at": 60,
+    "retire_at": 80,
+    "active_target_frames_one_based": [
+      2,
+      20
+    ],
+    "history_slots": 31,
+    "replacement": "K1 through K30 use zero-based slots 1 through K; K31 uses 0 through 30. Old IDs ascend. Preserve all other upstream positions."
+  },
+  "grid": {
+    "min_k": 0,
+    "max_k": 31,
+    "priority_k": [
+      0,
+      1,
+      4,
+      8,
+      12,
+      16,
+      24,
+      31
+    ],
+    "repetition_control_k": 8,
+    "case_order": [
+      "tracking_to_box",
+      "box_to_tracking",
+      "balloon2_to_moving_box",
+      "moving_box_to_balloon2"
+    ],
+    "natural_case_order": [
+      "box_natural",
+      "tracking_natural"
+    ]
+  },
+  "quality": {
+    "windows_one_based": [
+      [
+        1,
+        5
+      ],
+      [
+        6,
+        20
+      ],
+      [
+        1,
+        20
+      ],
+      [
+        21,
+        60
+      ]
+    ],
+    "selection_window": "1-20",
+    "target_fit_samples_zero_based": [
+      80,
+      109
+    ],
+    "natural_prefix_fit_samples_zero_based": [
+      30,
+      59
+    ],
+    "common_calibration": "exact VDA-005 target and natural-prefix fits on development sources; same fit windows on independent official holdout replays",
+    "relative_baselines": [
+      "A",
+      "K00"
+    ],
+    "temporal_max_increase_percent": 2,
+    "depth_band_pp": 1,
+    "tie_break": "smallest K",
+    "aggregation": "equal mean of the four direction-wise percentage changes relative to K00",
+    "descriptor_only": "For interpreting the grid, report per-direction ranges and each direction’s own K set within 1 pp of its best depth change, subject to the same 2% temporal bound. The intersection and the full ranges describe convergence, divergence or low impact."
+  },
+  "performance": {
+    "fixed_arms": [
+      "A",
+      "K00",
+      "K01",
+      "K08",
+      "K31"
+    ],
+    "include_recommendation": true,
+    "order": "all cyclic shifts of a mixed base, each group appears once at every position",
+    "scopes": {
+      "whole": [
+        0,
+        119
+      ],
+      "prefix": [
+        0,
+        59
+      ],
+      "boundary": [
+        60,
+        60
+      ],
+      "active": [
+        61,
+        79
+      ],
+      "retired": [
+        80,
+        119
+      ]
+    },
+    "units": "Latency in synchronized wall-clock milliseconds. Actual PyTorch allocated peak in bytes. Audit uses deduplicated underlying old-cache storage, including native old records in A."
+  },
+  "holdout": {
+    "sequences": [
+      {
+        "name": "rgbd_bonn_crowd2",
+        "url": "https://www.ipb.uni-bonn.de/html/projects/rgbd_dynamic2019/rgbd_bonn_crowd2.zip"
+      },
+      {
+        "name": "rgbd_bonn_removing_nonobstructing_box",
+        "url": "https://www.ipb.uni-bonn.de/html/projects/rgbd_dynamic2019/rgbd_bonn_removing_nonobstructing_box.zip"
+      }
+    ],
+    "case_ids": [
+      "crowd2_to_removing_box",
+      "removing_box_to_crowd2"
+    ],
+    "arms": [
+      "A",
+      "K00",
+      "K01",
+      "recommended"
+    ],
+    "release": "Read outcome only after recommendation_lock.json is written; never use holdout to select K."
+  }
+}

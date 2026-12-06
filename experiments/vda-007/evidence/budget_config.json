@@ -1,0 +1,176 @@
+{
+  "experiment": "VDA-007",
+  "version": 1,
+  "parent": {
+    "evidence_sha256": "47ac2b69ed14e919634b7a4f9d6c9154ed48a5f7573f01c42d3c84b9adbb5495",
+    "source_sha256": "c6b68540cfb0e87e497d6f5ada26c177de5e3b59b7744e821a8e668aa99711b7",
+    "config_sha256": "8cf9130c2311548b2f531c585b38eb1f4b3a62acc13dbbde27ac35d2ac84bfe0",
+    "source_git_commit": "6bbce5f26b91dc1c33053d3a172969ed4f32395e",
+    "archive_grid_traces": 128,
+    "archive_grid_target_frames": 7680,
+    "same_card_legacy_k": [
+      0,
+      1,
+      20
+    ],
+    "archive_use": "Use full H31 grid as separately labeled archive; all numerical comparisons across H use the current-card H31 rows."
+  },
+  "model": {
+    "upstream_commit": "4f5ae23172ba60fd7bc11ef671cca678842c7072",
+    "checkpoint_sha256": "13379300b739e659f076a59d52e9801bd8d38c541a7e71f73bbca4dcfb013609",
+    "input_size": 518,
+    "precision": "CUDA autocast FP16",
+    "resident_native_cap": 42,
+    "temporal_attention_layers": 8
+  },
+  "pairing": {
+    "tolerance_ms": 20,
+    "stride": 3,
+    "use_present_original_pngs": true
+  },
+  "schedule": {
+    "prefix": [
+      0,
+      59
+    ],
+    "target": [
+      60,
+      119
+    ],
+    "boundary": 60,
+    "retire_at": 80,
+    "active_target_frames_one_based": [
+      2,
+      20
+    ],
+    "official_history_positions": 31,
+    "history_slots": "Keep ordered positions 0,1 and the most recent H-2 of the pinned 31-slot list. Position 31 for the current frame, position 0 on an independent first frame.",
+    "replacement": "In the shortened list replace slots 1 through K inclusive, or all slots when K=H. Fill ascending chronological old IDs and preserve their destination position indices."
+  },
+  "cases": {
+    "development_hard": [
+      "tracking_to_box",
+      "box_to_tracking",
+      "balloon2_to_moving_box",
+      "moving_box_to_balloon2"
+    ],
+    "development_natural": [
+      "box_natural",
+      "tracking_natural"
+    ]
+  },
+  "a": {
+    "coarse_h": [
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      31
+    ],
+    "refine_pp": 2,
+    "tolerance_percent": 2
+  },
+  "b": {
+    "main_h": 20,
+    "bridge_h": [
+      24,
+      28,
+      31
+    ],
+    "bridge_k": 20,
+    "temporal_cap_percent": 2,
+    "depth_band_pp": 1
+  },
+  "quality": {
+    "windows_one_based": [
+      [
+        1,
+        5
+      ],
+      [
+        6,
+        20
+      ],
+      [
+        1,
+        20
+      ],
+      [
+        21,
+        60
+      ]
+    ],
+    "primary_window": "1-20",
+    "target_calibration_zero_based": [
+      80,
+      109
+    ],
+    "natural_calibration_zero_based": [
+      30,
+      59
+    ]
+  },
+  "holdout": {
+    "pairs": [
+      [
+        "rgbd_bonn_crowd3",
+        "rgbd_bonn_crowd"
+      ],
+      [
+        "rgbd_bonn_moving_nonobstructing_box2",
+        "rgbd_bonn_moving_nonobstructing_box"
+      ]
+    ],
+    "source": "https://www.ipb.uni-bonn.de/html/projects/rgbd_dynamic2019",
+    "previous_sources": [
+      "rgbd_bonn_balloon",
+      "rgbd_bonn_balloon2",
+      "rgbd_bonn_crowd2",
+      "rgbd_bonn_kidnapping_box",
+      "rgbd_bonn_moving_obstructing_box",
+      "rgbd_bonn_person_tracking",
+      "rgbd_bonn_placing_nonobstructing_box",
+      "rgbd_bonn_removing_nonobstructing_box"
+    ],
+    "unlock": "Only inspect held-out metadata after both recommendations are frozen. Fallback is next unused candidate for the same role, determined by download, archive and original pairing metadata before quality.",
+    "hard_ids": [
+      "new_crowd_to_moving_box",
+      "new_moving_box_to_crowd"
+    ],
+    "natural_ids": [
+      "new_crowd_natural",
+      "new_moving_box_natural"
+    ]
+  },
+  "timing": {
+    "rounds": 4,
+    "warm_history_frames_per_shape": 8,
+    "case_set": "all four development hard cuts",
+    "scopes": {
+      "whole": [
+        0,
+        119
+      ],
+      "target_all": [
+        60,
+        119
+      ],
+      "common_target_history": [
+        61,
+        119
+      ],
+      "active": [
+        61,
+        79
+      ],
+      "retired": [
+        80,
+        119
+      ]
+    },
+    "allocated": "CUDA peak allocated bytes, reset each timed frame; use the audit to obtain resident cache storage without timing these checks.",
+    "milliseconds": "Wall clock synchronized before and after each frame. Run the first independent frame and exactly eight history frames for every arm warmup, before each case's timed rounds."
+  }
+}

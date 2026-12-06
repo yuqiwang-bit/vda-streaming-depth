@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "case": "balloon2_to_moving_box",
+      "audited_frames": 480,
+      "timing_replays": 0,
+      "parent_matched_frames": 0,
+      "old_read_frames_each_partial": 19,
+      "checked_offline_target_frames": 60,
+      "selector_picks_distinct": true
+    },
+    {
+      "case": "moving_box_to_balloon2",
+      "audited_frames": 480,
+      "timing_replays": 0,
+      "parent_matched_frames": 0,
+      "old_read_frames_each_partial": 19,
+      "checked_offline_target_frames": 60,
+      "selector_picks_distinct": true
+    }
+  ],
+  "checkerboard_disjoint_and_complete": true,
+  "positive_affine_self_check": true,
+  "initial_and_retirement_checks": true,
+  "score_and_timing_aggregation_checked": true
+}

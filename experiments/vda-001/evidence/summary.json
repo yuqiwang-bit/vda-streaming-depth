@@ -1,0 +1,116 @@
+{
+  "checkpoint": {
+    "source": "https://huggingface.co/depth-anything/Video-Depth-Anything-Small/resolve/main/video_depth_anything_vits.pth",
+    "sha256": "13379300b739e659f076a59d52e9801bd8d38c541a7e71f73bbca4dcfb013609"
+  },
+  "upstream_commit": "4f5ae23172ba60fd7bc11ef671cca678842c7072",
+  "settings": {
+    "model": "Video Depth Anything Small (relative depth)",
+    "input_size": 224,
+    "device": "cpu",
+    "dtype": "FP32",
+    "source_resize": [
+      480,
+      270
+    ],
+    "sampling_fps": 6,
+    "torch": "2.5.1+cpu"
+  },
+  "footage": {
+    "walkway": {
+      "file": "vtest.avi",
+      "url": "https://github.com/opencv/opencv/blob/master/samples/data/vtest.avi",
+      "sha256": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf",
+      "fps": 10.0,
+      "source_indices_zero_based": [
+        50,
+        52,
+        53,
+        55,
+        57,
+        58,
+        60,
+        62,
+        63,
+        65,
+        67,
+        68,
+        70,
+        72,
+        73,
+        75,
+        77,
+        78
+      ]
+    },
+    "coaster": {
+      "file": "davis_rollercoaster.mp4",
+      "url": "https://github.com/DepthAnything/Video-Depth-Anything/blob/main/assets/example_videos/davis_rollercoaster.mp4",
+      "sha256": "7268cbecd9806a1e90a416de50dc02e50b4ae01428d5971837cf679dd0c87cb8",
+      "fps": 24.0,
+      "source_indices_zero_based": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        64
+      ]
+    }
+  },
+  "clip_frame_counts": {
+    "coaster": 17,
+    "joined": 35
+  },
+  "reset_test": {
+    "constructed_cut_frame_one_based": 19,
+    "cut_rule": "Mean absolute RGB change after resizing adjacent frames to 64x36, divided by 255",
+    "cut_threshold": 0.22,
+    "cut_frame_change": 0.2914732098579407,
+    "detected_resets_one_based": [
+      19
+    ],
+    "periodic_resets_one_based": [
+      25
+    ],
+    "reference": "The same coaster frames processed in an independent fresh official streaming run",
+    "disagreement_relative_inverse_depth_units": {
+      "official_stream": {
+        "first_frame_mae": 0.7737760543823242,
+        "first_six_frames_mae": 0.6214724183082581
+      },
+      "periodic_reset": {
+        "first_frame_mae": 0.7737760543823242,
+        "first_six_frames_mae": 0.6214724183082581
+      },
+      "cut_reset": {
+        "first_frame_mae": 0.0,
+        "first_six_frames_mae": 0.0
+      }
+    }
+  },
+  "limit": "Unlabeled examples, including one constructed hard cut. Differences are against the same model in a fresh stream, not ground-truth accuracy or TAE.",
+  "video_baselines": {
+    "p02": 0.0,
+    "p98": 3.4603069639205914,
+    "playback_fps": 3.0,
+    "frames": 17
+  },
+  "video_resets": {
+    "p02": 0.0,
+    "p98": 6.520359992980957,
+    "playback_fps": 6,
+    "frames": 35
+  }
+}
