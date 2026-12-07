@@ -1,0 +1,138 @@
+{
+  "scope": "Frozen selector follows two independently locked hard-cut directions.",
+  "primary_window": "2-20",
+  "panels": {
+    "binary": {
+      "dual": {
+        "summary": {
+          "mean_absrel": 0.16663210856146476,
+          "mean_temporal_mae_m": 0.07306219855472229,
+          "mean_d": 0.0,
+          "mean_t": 0.0,
+          "mean_J": 0.0,
+          "event_count": 2,
+          "target_count": 2,
+          "trigger_count": 0,
+          "baseline_fixed_mean_J": 0.0,
+          "oracle_mean_J": -16.548397541668347,
+          "regret_to_oracle_J": 16.548397541668347,
+          "recovered_fraction": -0.0,
+          "harmful_trigger_count": 0,
+          "harmful_trigger_max_loss_J": 0.0,
+          "missed_gain_when_unchanged_J": 16.548397541668347,
+          "missed_gain_max_unchanged_J": 26.54248914324556,
+          "worst_regret_J": 26.54248914324556,
+          "baseline_fixed_comparison": "Selected using development training data only"
+        },
+        "events": [
+          {
+            "case": "novel_balloon_tracking2_to_placing_box3",
+            "prefix": "rgbd_bonn_balloon_tracking2",
+            "target": "rgbd_bonn_placing_nonobstructing_box3",
+            "action": "A28",
+            "oracle_action": "R0",
+            "oracle_J": -26.54248914324556,
+            "absrel": 0.1554965688645145,
+            "temporal_change_mae_m": 0.03687695299890305,
+            "d": 0.0,
+            "t": 0.0,
+            "J": 0.0,
+            "best_fixed_action": "A28",
+            "baseline_fixed_J": 0.0,
+            "J_vs_development_fixed": 0.0,
+            "triggered": false,
+            "harmful_trigger": false,
+            "regret_J": 26.54248914324556,
+            "missed_gain_when_unchanged_J": 26.54248914324556,
+            "obtainable_gain_J": 26.54248914324556,
+            "recovered_fraction": -0.0,
+            "predicted_J": {
+              "A28": 0.0,
+              "R0": 1.737591813121937
+            },
+            "threshold_J": 5.0,
+            "predicted_best": "A28",
+            "features": {
+              "patch_dispersion": 1.7704041004180908,
+              "recent_cosine": 0.8697489500045776,
+              "long_cosine": 0.8807281851768494,
+              "affine_scale_delta": -0.38047295850980356,
+              "affine_offset_normalized": 0.07238324454671219,
+              "aligned_mae_normalized": 0.01823828736088941
+            },
+            "feature_diagnostics": {
+              "reference_input_indices": {
+                "recent": 59,
+                "long": 0
+              },
+              "prefix_descriptor_bytes": 3072,
+              "affine_joint_finite_pixels": 307200,
+              "affine_total_pixels": 307200,
+              "affine_fallback": null
+            },
+            "feature_fallback": null,
+            "live_selected_frames_verified": 120,
+            "encoder_calls_first_frame": 1,
+            "decoder_calls_first_frame": 2,
+            "first_frame_latency_ms": 106.10261399991334,
+            "decision_latency_ms": 105.96065733322273,
+            "first_frame_peak_allocated_mib": 739.60888671875
+          },
+          {
+            "case": "novel_placing_box3_to_balloon_tracking2",
+            "prefix": "rgbd_bonn_placing_nonobstructing_box3",
+            "target": "rgbd_bonn_balloon_tracking2",
+            "action": "A28",
+            "oracle_action": "R0",
+            "oracle_J": -6.554305940091133,
+            "absrel": 0.17776764825841507,
+            "temporal_change_mae_m": 0.10924744411054152,
+            "d": 0.0,
+            "t": 0.0,
+            "J": 0.0,
+            "best_fixed_action": "A28",
+            "baseline_fixed_J": 0.0,
+            "J_vs_development_fixed": 0.0,
+            "triggered": false,
+            "harmful_trigger": false,
+            "regret_J": 6.554305940091133,
+            "missed_gain_when_unchanged_J": 6.554305940091133,
+            "obtainable_gain_J": 6.554305940091133,
+            "recovered_fraction": -0.0,
+            "predicted_J": {
+              "A28": 0.0,
+              "R0": 27.131106461584537
+            },
+            "threshold_J": 5.0,
+            "predicted_best": "A28",
+            "features": {
+              "patch_dispersion": 1.745398998260498,
+              "recent_cosine": 0.8601638078689575,
+              "long_cosine": 0.884964644908905,
+              "affine_scale_delta": -0.06549042079362133,
+              "affine_offset_normalized": 0.2147045256666623,
+              "aligned_mae_normalized": 0.08633142904392646
+            },
+            "feature_diagnostics": {
+              "reference_input_indices": {
+                "recent": 59,
+                "long": 0
+              },
+              "prefix_descriptor_bytes": 3072,
+              "affine_joint_finite_pixels": 307200,
+              "affine_total_pixels": 307200,
+              "affine_fallback": null
+            },
+            "feature_fallback": null,
+            "live_selected_frames_verified": 120,
+            "encoder_calls_first_frame": 1,
+            "decoder_calls_first_frame": 2,
+            "first_frame_latency_ms": 108.94709633324358,
+            "decision_latency_ms": 108.77249233317343,
+            "first_frame_peak_allocated_mib": 739.60888671875
+          }
+        ]
+      }
+    }
+  }
+}

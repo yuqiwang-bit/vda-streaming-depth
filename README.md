@@ -2,9 +2,9 @@
 
 This project studies training-free cache updates in a frozen Video Depth Anything Small (VDA-S) model. We measure depth accuracy, temporal depth-change error, latency, and GPU memory under shared evaluation protocols.
 
-## Latest results through VDA-008
+## Latest results through VDA-010
 
-VDA-008 benchmarked the quality–cost frontier and re-evaluated three locked points on independent Bonn footage. On the development cuts, A31 was the quality point at **80.26 ms/frame**, A08 was the speed point at **66.25 ms/frame**, and A18 was the intermediate timing point at **73.35 ms/frame**. A18 remained faster than A31 on the independent cuts, with AbsRel and temporal MAE increasing by **24.01%** and **9.35%**, respectively. [VDA-008 results and evidence](experiments/vda-008/RESULTS.md)
+The three-frame probe and the first-frame ablation both kept A28 on all four independent hard-cut directions and tied it at **0.00 J**. The three-frame probe added **5.19 ms/frame** of mean work relative to A28. On four natural streams with forced decision boundaries, each delayed probe made one harmful switch. [VDA-010 results](experiments/vda-010/RESULTS.md)
 
 | Goal | Verified finding |
 | --- | --- |
@@ -16,6 +16,8 @@ VDA-008 benchmarked the quality–cost frontier and re-evaluated three locked po
 | [VDA-006](experiments/vda-006/RESULTS.md) | The development rule selected K=20 from a complete K=0–31 sweep. Its development gain failed to replicate on the independent pair. |
 | [VDA-007](experiments/vda-007/RESULTS.md) | The development locks were H=28 for natural updates and K=7 at H=20 for post-reset retention. The latter increased both errors on the two independent cuts relative to same-budget natural updates. |
 | [VDA-008](experiments/vda-008/RESULTS.md) | Compared 54 candidates with all four main measurements on development cuts. The locked A31, A08, and A18 points show the measured quality and cost tradeoffs on new footage. |
+| [VDA-009](experiments/vda-009/RESULTS.md) | Changing the prefix changed the best action for three of four targets. The locked first-frame probe kept A28 on both held-out cuts. |
+| [VDA-010](experiments/vda-010/RESULTS.md) | Observing three frames did not improve J over A28 or the first-frame ablation on four independent hard-cut directions. |
 
 ## Earlier Bonn benchmarks
 

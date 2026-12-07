@@ -1,0 +1,121 @@
+{
+  "status": "passed",
+  "experiment": "VDA-009",
+  "run_id": "run01",
+  "gpu_identity_and_driver": "GPU-b16b78b4-2f32-da3d-6408-3b21b84915d2, 580.82.07",
+  "completed_utc": "2026-12-06T16:52:57.745518+00:00",
+  "verified_utc": "2026-12-06T16:53:01.120940+00:00",
+  "manifest": {
+    "runtime_source_files": 49,
+    "runtime_source_manifest_sha256": "4a4d298be7cfa4fc83e2d13af0c7547efc9717b3bf88a7a8f84a62a76fd9990b",
+    "evidence_manifest_members": 461,
+    "evidence_manifest_sha256": "9c44e03e2a88138476a2f4e8295dea69835448b76c89e10ed9dd0b5f219b15d6"
+  },
+  "freeze_sha256": {
+    "probe_policy_lock_sha256": "b435c0930e4c1c026c4325de54d0b193c0b836ed6a837c1a0b987edaa9fb8266",
+    "holdout_frame_lock_sha256": "7751a2719849d8b52b50b5e5075339666dfa31630c55cca2b641da792c2c5346"
+  },
+  "recovery": {
+    "initial_policy_sha256": "e3282fed4ae9be19525222f531e91ac6514fd7fb8ecff2c382ed74b020cc7f8e",
+    "initial_policy_locked_utc": "2026-12-06T13:45:36.472139+00:00",
+    "initial_source_manifest_sha256": "bce4fe96055b7810fc02fcd1965f6c19063be41db27141def6c063f06adf9c14",
+    "replacement_development_agreement": {
+      "primary_panel": true,
+      "allowed_actions": true,
+      "family": true,
+      "model": true,
+      "development_best_fixed_action": true
+    },
+    "source": "First VDA-009 Colab T4 attempt"
+  },
+  "fixed": {
+    "fixed_events": 18,
+    "fixed_trajectories": 54,
+    "fixed_frame_hashes": 6480,
+    "fixed_layer_hashes": 51840,
+    "crossed_reset_frame_comparisons": 480,
+    "crossed_reset_writeback_layer_comparisons": 3840
+  },
+  "policy_and_probes": {
+    "forced_action_combinations": 6,
+    "forced_action_parity_frames": 720,
+    "forced_action_parity_layers": 5760,
+    "learned_probe_trajectories": 16,
+    "learned_probe_receipt_frames": 1920,
+    "learned_probe_receipt_layers": 15360,
+    "learned_full_trace_trajectories": 16,
+    "development_offline_rule_evaluations": 24,
+    "development_live_and_timed_cases": [
+      "box_to_tracking",
+      "tracking_to_box",
+      "moving_box_to_balloon2",
+      "balloon2_to_moving_box"
+    ],
+    "nested_outer_source_folds_per_family_and_panel": 4,
+    "frozen_primary_panel": "binary",
+    "frozen_primary_family": "dual"
+  },
+  "timing": {
+    "development": {
+      "timed_replays": 72,
+      "quality_cost_windows": 96,
+      "probe_phase_measurements": 360,
+      "gpu_identity_and_driver": "GPU-ccd0ef00-72cf-1293-25ad-32e31d5188bc, 580.82.07"
+    },
+    "migration": {
+      "timed_replays": 18,
+      "quality_cost_windows": 24,
+      "probe_phase_measurements": 0,
+      "gpu_identity_and_driver": "GPU-ccd0ef00-72cf-1293-25ad-32e31d5188bc, 580.82.07"
+    },
+    "holdout": {
+      "timed_replays": 24,
+      "quality_cost_windows": 32,
+      "probe_phase_measurements": 84,
+      "gpu_identity_and_driver": "GPU-b16b78b4-2f32-da3d-6408-3b21b84915d2, 580.82.07"
+    },
+    "natural": {
+      "timed_replays": 24,
+      "quality_cost_windows": 32,
+      "probe_phase_measurements": 84,
+      "gpu_identity_and_driver": "GPU-b16b78b4-2f32-da3d-6408-3b21b84915d2, 580.82.07"
+    }
+  },
+  "independent_timing": {
+    "stages": [
+      "development",
+      "migration"
+    ],
+    "gpu_identity_and_driver": "GPU-ccd0ef00-72cf-1293-25ad-32e31d5188bc, 580.82.07",
+    "core_gpu_identity_and_driver": "GPU-b16b78b4-2f32-da3d-6408-3b21b84915d2, 580.82.07",
+    "fixed_replica_trajectories": 18,
+    "learned_replica_trajectories": 12,
+    "migration_fixed_replica_trajectories": 6,
+    "canonical_frames_checked": 3600,
+    "canonical_writebacks_checked": 28800,
+    "timing_runtime_lock_sha256": "d1abf855a393bc850bf2e9c04e9fedab6a135a207a4ba9692c16cc104095b245"
+  },
+  "archived_timing": {
+    "archive": "VDA-008/run01",
+    "archived_gpu": "GPU-ea821289-78ef-90b6-a408-3dffa794b4eb, 580.82.07",
+    "direct_window_timings": 464,
+    "documented_missing_window_timings": 896
+  },
+  "ema": {
+    "cases": 6,
+    "audited_frames": 2880,
+    "timed_replays": 72,
+    "quality_cost_windows": 72,
+    "causal_summary_updates": 1650,
+    "first_target_contributor_one_based_frames": {
+      "C31_RECENT": 43,
+      "C31_EMA09": 43,
+      "C31_EMA09_IMMEDIATE": 2
+    },
+    "device_scope": "separate Colab runtime for E only",
+    "core_gpu_identity_and_driver": "GPU-b16b78b4-2f32-da3d-6408-3b21b84915d2, 580.82.07",
+    "ema_runtime_lock_sha256": "d10c19ab5346b004e573c2b2268f7f2b1b223f2443126f38a1fd189a86ad459c",
+    "gpu_identity_and_driver": "GPU-b973c76e-be08-7c5d-3f40-baa049b90ff3, 580.82.07"
+  },
+  "verification_scope": "Saved frame and per-layer fingerprints, scores, causal state receipts, policy/source locks, and replay statistics. The verifier does not run the model."
+}

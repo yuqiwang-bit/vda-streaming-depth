@@ -1,0 +1,220 @@
+{
+  "experiment": "VDA-009",
+  "primary_panel": "binary",
+  "allowed_actions": [
+    "A28",
+    "R0"
+  ],
+  "family": "dual",
+  "model": {
+    "columns": [
+      "patch_dispersion",
+      "recent_cosine",
+      "long_cosine",
+      "affine_scale_delta",
+      "affine_offset_normalized",
+      "aligned_mae_normalized"
+    ],
+    "actions": [
+      "A28",
+      "R0"
+    ],
+    "means": [
+      1.697594404220581,
+      0.7336670160293579,
+      0.7686774830023447,
+      0.22917314010303372,
+      0.06839755462831103,
+      0.08162974508217541
+    ],
+    "stds": [
+      0.010525772121847542,
+      0.10785566656230357,
+      0.10515922649080896,
+      0.4758659727762371,
+      0.16604003142294946,
+      0.031700115862515636
+    ],
+    "scales": [
+      0.010525772121847542,
+      0.10785566656230357,
+      0.10515922649080896,
+      0.4758659727762371,
+      0.16604003142294946,
+      0.031700115862515636
+    ],
+    "stable_columns": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "intercepts": {
+      "R0": 6.288621809323204
+    },
+    "weights": {
+      "R0": [
+        1.9386177870678745,
+        1.6039361980278755,
+        7.159176906974991,
+        9.669425199013638,
+        8.039350752292627,
+        7.710175395934706
+      ]
+    },
+    "ridge_l2_on_slopes": 4.0,
+    "train_cases": [
+      "box_to_tracking",
+      "balloon2_to_tracking",
+      "moving_box_to_tracking",
+      "tracking_to_box",
+      "balloon2_to_box",
+      "moving_box_to_box",
+      "tracking_to_balloon2",
+      "box_to_balloon2",
+      "moving_box_to_balloon2",
+      "tracking_to_moving_box",
+      "box_to_moving_box",
+      "balloon2_to_moving_box"
+    ],
+    "threshold_J": 5.0
+  },
+  "threshold_control": {
+    "inner_source_folds": [
+      {
+        "left_out_in_both_roles": "rgbd_bonn_balloon2",
+        "fit_cases": [
+          "box_to_tracking",
+          "moving_box_to_tracking",
+          "tracking_to_box",
+          "moving_box_to_box",
+          "tracking_to_moving_box",
+          "box_to_moving_box"
+        ],
+        "test_cases": [
+          "tracking_to_balloon2",
+          "box_to_balloon2",
+          "moving_box_to_balloon2"
+        ]
+      },
+      {
+        "left_out_in_both_roles": "rgbd_bonn_kidnapping_box",
+        "fit_cases": [
+          "balloon2_to_tracking",
+          "moving_box_to_tracking",
+          "tracking_to_balloon2",
+          "moving_box_to_balloon2",
+          "tracking_to_moving_box",
+          "balloon2_to_moving_box"
+        ],
+        "test_cases": [
+          "tracking_to_box",
+          "balloon2_to_box",
+          "moving_box_to_box"
+        ]
+      },
+      {
+        "left_out_in_both_roles": "rgbd_bonn_moving_obstructing_box",
+        "fit_cases": [
+          "box_to_tracking",
+          "balloon2_to_tracking",
+          "tracking_to_box",
+          "balloon2_to_box",
+          "tracking_to_balloon2",
+          "box_to_balloon2"
+        ],
+        "test_cases": [
+          "tracking_to_moving_box",
+          "box_to_moving_box",
+          "balloon2_to_moving_box"
+        ]
+      },
+      {
+        "left_out_in_both_roles": "rgbd_bonn_person_tracking",
+        "fit_cases": [
+          "balloon2_to_box",
+          "moving_box_to_box",
+          "box_to_balloon2",
+          "moving_box_to_balloon2",
+          "box_to_moving_box",
+          "balloon2_to_moving_box"
+        ],
+        "test_cases": [
+          "box_to_tracking",
+          "balloon2_to_tracking",
+          "moving_box_to_tracking"
+        ]
+      }
+    ],
+    "threshold_mean_J": {
+      "0.0": -0.2910655526891112,
+      "2.0": -0.2910655526891112,
+      "5.0": -0.2910655526891112
+    },
+    "chosen_threshold_J": 5.0
+  },
+  "development_best_fixed_action": "A28",
+  "out_of_fold_family_mean_J": {
+    "new": 5.104196425707842,
+    "similarity": 4.315308236121691,
+    "dual": -0.2910655526891112
+  },
+  "recovery": {
+    "initial_policy_sha256": "e3282fed4ae9be19525222f531e91ac6514fd7fb8ecff2c382ed74b020cc7f8e",
+    "initial_policy_locked_utc": "2026-12-06T13:45:36.472139+00:00",
+    "initial_source_manifest_sha256": "bce4fe96055b7810fc02fcd1965f6c19063be41db27141def6c063f06adf9c14",
+    "replacement_development_agreement": {
+      "primary_panel": true,
+      "allowed_actions": true,
+      "family": true,
+      "model": true,
+      "development_best_fixed_action": true
+    },
+    "source": "First VDA-009 Colab T4 attempt"
+  },
+  "development_gate": {
+    "allowed": false,
+    "eligible_actions": [
+      "A28",
+      "R0"
+    ],
+    "strict_R18_targets": [
+      "rgbd_bonn_kidnapping_box"
+    ],
+    "strict_R18_events": {
+      "tracking_to_box": "rgbd_bonn_kidnapping_box"
+    },
+    "binary_pair_oracle_mean_J": -7.675610795020718,
+    "three_way_pair_oracle_mean_J": -7.692687324769171,
+    "J_improvement": 0.01707652974845253
+  },
+  "development_frame_lock_sha256": "c13525cb6d578d91fa7aa82fa13eb9d27ed76694b9583c80a7362bae85a01301",
+  "development_models_sha256": "3ee6539c51f59d773aef36c1b049657ecfef0b9cebbff84a99cadf01e49f5994",
+  "development_features_sha256": "bd949ac38873868c7c7eda1929c62dacf2111306e45988688ed20085398266e3",
+  "development_oracles_sha256": "11703eecd1335e51a3823808b7ab50e07dcf42cafd506254d1439d0d5e0bd403",
+  "source_manifest_sha256": "4a4d298be7cfa4fc83e2d13af0c7547efc9717b3bf88a7a8f84a62a76fd9990b",
+  "first_frame_config_sha256": "d1ca301a2adfa4edaf529976d5a40e863b02e9e43702eb4942b6d3d585ce1ec0",
+  "inference_path_sha256": {
+    "probe_stream.py": "51757716f33e4df22fb8d3da833e64bc5c5d7cbd2b5961de2c92d718de38c721",
+    "first_frame_policy.py": "51f14b2b71dab649dcbd3b6cd2407586b1b475d0597924eae38184106173ad58",
+    "budget_stream.py": "b13c1ca1c930d113640d948036fe8262eb3b9cc83ce979fd630a3eaff313ba44",
+    "fixed_actions.py": "df37040934f72af9a90d921cbf4e7fe645b96f64a447e090254e20ec931c36bd",
+    "protocol.json": "44177ba83d8571f2e48cd23c4a7323c81f38ca398afe7e5ebe3118fc25d3625c",
+    "first_frame_study.py": "efc3a89a64930c3a69278dc27f5509fb2dba34e40d32bdd73e25cf8e66ffe067"
+  },
+  "feature_definitions": {
+    "layer": "VDA-S DINOv2 block 11 (zero-based), encoder-normalized patch tokens, excluding CLS",
+    "patch_dispersion": "FP32 square root of mean channelwise population variance over spatial tokens",
+    "cosines": "Dot product of FP32 unit vectors of spatial patch-token means, acquired at prefix frames 60 and 1",
+    "zero_norm": "Clamp vector normalization denominator at 1e-12, so a zero vector gives cosine zero",
+    "affine": "Fit restart inverse depth to A28 inverse depth on the jointly finite output pixels",
+    "affine_scale_delta": "Fitted slope minus one",
+    "affine_offset_normalized": "Fitted intercept divided by max(mean(abs(A28)), 1e-6) on the finite mask",
+    "aligned_mae_normalized": "Pixel mean absolute residual divided by the same inverse-depth scale",
+    "affine_fallback": "Use slope 1 and match means if either variance <= 1e-12 * max(square of mean, 1). Use zero features if there are no jointly finite pixels. Record the reason."
+  },
+  "freeze_before": "Novel source RGB/depth frame locks, calibration inference and scoring",
+  "locked_utc": "2026-12-06T14:55:40.478191+00:00"
+}

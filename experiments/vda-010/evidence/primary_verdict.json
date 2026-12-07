@@ -1,0 +1,35 @@
+{
+  "window": "1-20",
+  "F1_mean_J": 0.0,
+  "F3_mean_J": 0.0,
+  "A28_mean_J": 0.0,
+  "F3_beats_both": false,
+  "event_count": 4,
+  "directions_beating_both": 0,
+  "events": [
+    {
+      "case": "novel_p1_balloon_tracking_to_crowd",
+      "F1_J": 0.0,
+      "F3_J": 0.0,
+      "F3_beats_both": false
+    },
+    {
+      "case": "novel_p1_crowd_to_balloon_tracking",
+      "F1_J": 0.0,
+      "F3_J": 0.0,
+      "F3_beats_both": false
+    },
+    {
+      "case": "novel_p2_kidnapping_box2_to_moving_nonobstructing_box",
+      "F1_J": 0.0,
+      "F3_J": 0.0,
+      "F3_beats_both": false
+    },
+    {
+      "case": "novel_p2_moving_nonobstructing_box_to_kidnapping_box2",
+      "F1_J": 0.0,
+      "F3_J": 0.0,
+      "F3_beats_both": false
+    }
+  ]
+}
